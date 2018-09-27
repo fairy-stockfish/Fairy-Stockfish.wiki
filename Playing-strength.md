@@ -1,3 +1,6 @@
+## General
+Due to the less specialized (more generic) search, evaluation, and move generation code, this fork usually has a lower performance compared to Stockfish forks specialized for certain (sets of) variants. The Elo differences are in the range of 0 to 700 Elo. However, it outperforms most chess variant engines that are not derived from Stockfish.
+
 ### Chess
 For standard chess, functionality is almost identical with official or multi-variant Stockfish, but the the slowdown (2-3x) due to overhead for fairy pieces and variants leads to 150-200 Elo weaker performance.
 
@@ -14,11 +17,14 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |---|---|---|
 | chess  | [-149.89 +-10.9](http://35.161.250.236:6543/tests/view/5b6b65246e23db0fbab0dc58)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | [-663.25 +-77.2](http://35.161.250.236:6543/tests/view/5b917e5d6e23db0fbab0dd4e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| giveaway  | [-680.57 +-81.4](http://35.161.250.236:6543/tests/view/5b917e9e6e23db0fbab0dd52)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| losers  | [-485.85 +-46.8](http://35.161.250.236:6543/tests/view/5b919fa66e23db0fbab0dd5a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| giveaway  | [-534.80 +-52.2](http://35.161.250.236:6543/tests/view/5bab3dda6e23db0fbab0ddd7)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| losers  | [-368.59 +-34.6](http://35.161.250.236:6543/tests/view/5bab55676e23db0fbab0ddda)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [-377.87 +-35.6](http://35.161.250.236:6543/tests/view/5b917ea86e23db0fbab0dd54)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| king of the hill  | [-360.55 +-32.4](http://35.161.250.236:6543/tests/view/5b919f986e23db0fbab0dd58)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| racing kings  | [-223.43 +-24.6](http://35.161.250.236:6543/tests/view/5b9176c06e23db0fbab0dd4b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| extinction  | [-392.58 +-36.7](http://35.161.250.236:6543/tests/view/5bab55706e23db0fbab0dddc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
-| shatranj  | -300 | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+| shatranj  | [-436.43 +-30.0](http://35.161.250.236:6543/tests/view/5b9e68666e23db0fbab0dd91) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | makruk  | -200  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 | minishogi  | 0  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | minishogi  | +200   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
