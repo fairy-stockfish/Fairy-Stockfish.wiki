@@ -21,10 +21,10 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | losers  | [-368.59 +-34.6](http://35.161.250.236:6543/tests/view/5bab55676e23db0fbab0ddda)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [-377.87 +-35.6](http://35.161.250.236:6543/tests/view/5b917ea86e23db0fbab0dd54)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-360.55 +-32.4](http://35.161.250.236:6543/tests/view/5b919f986e23db0fbab0dd58)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| racing kings  | [-223.43 +-24.6](http://35.161.250.236:6543/tests/view/5b9176c06e23db0fbab0dd4b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| racing kings  | [-417.32 +-33.5](http://35.161.250.236:6543/tests/view/5bad0c766e23db0fbab0dde4)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [-392.58 +-36.7](http://35.161.250.236:6543/tests/view/5bab55706e23db0fbab0dddc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
-| shatranj  | [-436.43 +-30.0](http://35.161.250.236:6543/tests/view/5b9e68666e23db0fbab0dd91) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+| shatranj  | [-364.50 +-26.1](http://35.161.250.236:6543/tests/view/5bad0d5d6e23db0fbab0dde7) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | makruk  | -200  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 | minishogi  | 0  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | minishogi  | +200   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
