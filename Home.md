@@ -1,1 +1,9 @@
-Welcome to the Fairy-Stockfish wiki!
+## Welcome to the Fairy-Stockfish wiki
+
+Fairy-Stockfish is a Stockfish fork supporting a variety of chess variants and related abstract strategy board games. The goal of the project is to create a chess variant engine supporting a large variety of chess variants equipped with the powerful search of Stockfish, so that it can reach a high level of playing strength in various games without much variant/game-specific optimizations.
+
+See the subpages of this wiki for details:
+- [Playing-strength](https://github.com/ianfab/Fairy-Stockfish/wiki/Playing-strength)
+- [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
+
+For feature suggestions and bug reports, see the [Issues](https://github.com/ianfab/Fairy-Stockfish/issues) tab.
