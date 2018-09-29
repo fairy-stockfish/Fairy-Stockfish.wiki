@@ -13,6 +13,7 @@ The playing strength for fairy chess variants (shatranj, makruk, minishogi, etc.
 ## Measurements
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
 
+### Normal version
 |  variant | relative elo | reference engine  |
 |---|---|---|
 | chess  | [-149.89 +-10.9](http://35.161.250.236:6543/tests/view/5b6b65246e23db0fbab0dc58)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
@@ -26,5 +27,10 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |   |   |   |
 | shatranj  | [-371.33 +-24.7](http://35.161.250.236:6543/tests/view/5bad0d5d6e23db0fbab0dde7) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | makruk  | -300  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
-| minishogi  | 0  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | minishogi  | +200   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
+| minishogi  | 0  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+
+### Large board version
+|  variant | relative elo | reference engine  |
+|---|---|---|
+| shogi  | -150  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
