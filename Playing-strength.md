@@ -34,3 +34,5 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |  variant | relative elo | reference engine  |
 |---|---|---|
 | shogi  | -150  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+| shogi  | +200  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| capablanca  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
