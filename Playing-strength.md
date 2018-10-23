@@ -33,7 +33,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 ### Large board version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| shogi  | ?  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
-| shogi  | ?  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
-| shogi  | ?  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| shogi  | -200  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+| shogi  | 0  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
+| shogi  | 0  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | capablanca  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
