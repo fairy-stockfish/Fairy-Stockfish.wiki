@@ -8,7 +8,7 @@ For standard chess, functionality is almost identical with official or multi-var
 For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 300-600 Elo below multi-variant Stockfish, but mostly above all other variant engines.
 
 ### Fairy chess variants
-The playing strength for fairy chess variants (shatranj, makruk, minishogi, etc.) seems to be above most other engines (e.g., Sjaak, FairyMax) and on par with the best engines in the respective variant, e.g., Shokidoki (minishogi).
+The playing strength for fairy chess variants (shatranj, makruk, minishogi, etc.) seems to be above most other engines (e.g., Sjaak, FairyMax) and on par with the best engines in the respective variant (except for Shogi), e.g., Shokidoki (minishogi).
 
 ## Measurements
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
@@ -33,7 +33,8 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 ### Large board version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| shogi  | -200  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
-| shogi  | 0  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
-| shogi  | 0  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| shogi  | <-500  | [Bonanza](http://hgm.nubati.net/bonanza.html)  |
+| shogi  | 0  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+| shogi  | +200  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
+| shogi  | +200  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | capablanca  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
