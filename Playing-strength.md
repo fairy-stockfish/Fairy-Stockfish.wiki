@@ -27,13 +27,13 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |   |   |   |
 | shatranj  | [-371.33 +-24.7](http://35.161.250.236:6543/tests/view/5bad0d5d6e23db0fbab0dde7) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | makruk  | -300  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
-| minishogi  | +200   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
-| minishogi  | 0  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+| minishogi  | +300   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
+| minishogi  | +100  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 
 ### Large board version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| shogi  | <-500  | [Bonanza](http://hgm.nubati.net/bonanza.html)  |
+| shogi  | <-400  | [Bonanza](http://hgm.nubati.net/bonanza.html)  |
 | shogi  | 0  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | shogi  | +200  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | shogi  | +200  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
