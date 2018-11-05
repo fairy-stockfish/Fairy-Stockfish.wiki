@@ -29,7 +29,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | shatranj  | [-371.33 +-24.7](http://35.161.250.236:6543/tests/view/5bad0d5d6e23db0fbab0dde7) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | makruk  | -200  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 | ASEAN  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| sittuyin  | ?  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| sittuyin  | >+400 | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatar  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | losalamos  | +300  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | minishogi  | +300   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
@@ -44,4 +44,4 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | shogi  | +200  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | shogi  | +200  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | capablanca  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| courier  | ?  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| courier  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
