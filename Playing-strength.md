@@ -25,8 +25,13 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | racing kings  | [-417.32 +-33.5](http://35.161.250.236:6543/tests/view/5bad0c766e23db0fbab0dde4)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [-392.58 +-36.7](http://35.161.250.236:6543/tests/view/5bab55706e23db0fbab0dddc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
+| placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | shatranj  | [-371.33 +-24.7](http://35.161.250.236:6543/tests/view/5bad0d5d6e23db0fbab0dde7) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | makruk  | -300  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
+| ASEAN  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| sittuyin  | ?  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| shatar  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| losalamos  | +300  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | minishogi  | +300   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | minishogi  | +200  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | euroshogi  | +400  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
@@ -39,3 +44,4 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | shogi  | +200  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | shogi  | +200  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | capablanca  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| courier  | ?  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
