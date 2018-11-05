@@ -39,7 +39,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 ### Large board version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| shogi  | <-400  | [Bonanza](http://hgm.nubati.net/bonanza.html)  |
+| shogi  | <-400  | [Bonanza](http://hgm.nubati.net/bonanza.html) ([Linux](https://github.com/ianfab/bonanza))  |
 | shogi  | 0  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | shogi  | +200  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | shogi  | +200  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
