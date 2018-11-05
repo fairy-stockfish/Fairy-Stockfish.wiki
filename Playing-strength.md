@@ -27,7 +27,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |   |   |   |
 | placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | shatranj  | [-371.33 +-24.7](http://35.161.250.236:6543/tests/view/5bad0d5d6e23db0fbab0dde7) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
-| makruk  | -300  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
+| makruk  | -200  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 | ASEAN  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | sittuyin  | ?  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatar  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
