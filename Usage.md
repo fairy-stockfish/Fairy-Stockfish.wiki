@@ -9,3 +9,6 @@ For usage with [XBoard/WinBoard](http://hgm.nubati.net), currently a [modified U
 
 ### PyChess
 [PyChess](http://pychess.org/download/) also supports some of the variants, including Crazyhouse, Losers, Giveaway, Three-check, King of the Hill, ASEAN, Makruk, and Sittuyin.
+
+### gShogi
+Fairy-Stockfish can be used in [gShogi](http://johncheetham.com/projects/gshogi/) to play Shogi by adding it as a USI engine. Just make sure in the engine configuration that the option `UCI_Variant` is set to `shogi`.
