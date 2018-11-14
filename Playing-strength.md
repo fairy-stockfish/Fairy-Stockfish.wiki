@@ -18,7 +18,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |---|---|---|
 | chess  | [-149.89 +-10.9](http://35.161.250.236:6543/tests/view/5b6b65246e23db0fbab0dc58)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | [-518.96 +-51.3](http://35.161.250.236:6543/tests/view/5beb5cd46e23db7639060c8a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| giveaway  | [-534.80 +-52.2](http://35.161.250.236:6543/tests/view/5bab3dda6e23db0fbab0ddd7)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| giveaway  | [-481.10 +-45.0](http://35.161.250.236:6543/tests/view/5bebe7046e23db7639060c8e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | losers  | [-368.59 +-34.6](http://35.161.250.236:6543/tests/view/5bab55676e23db0fbab0ddda)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [-377.87 +-35.6](http://35.161.250.236:6543/tests/view/5b917ea86e23db0fbab0dd54)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-360.55 +-32.4](http://35.161.250.236:6543/tests/view/5b919f986e23db0fbab0dd58)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
