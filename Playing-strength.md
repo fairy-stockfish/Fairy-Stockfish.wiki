@@ -16,12 +16,12 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 ### Normal version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| chess  | [-149.89 +-10.9](http://35.161.250.236:6543/tests/view/5b6b65246e23db0fbab0dc58)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| chess  | [-141.44 +-15.5](http://35.161.250.236:6543/tests/view/5beb49906e23db7639060c87)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | [-518.96 +-51.3](http://35.161.250.236:6543/tests/view/5beb5cd46e23db7639060c8a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | giveaway  | [-481.10 +-45.0](http://35.161.250.236:6543/tests/view/5bebe7046e23db7639060c8e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | losers  | [-399.81 +-37.2](http://35.161.250.236:6543/tests/view/5bebe7266e23db7639060c92)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| 3check  | [-377.87 +-35.6](http://35.161.250.236:6543/tests/view/5b917ea86e23db0fbab0dd54)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| king of the hill  | [-360.55 +-32.4](http://35.161.250.236:6543/tests/view/5b919f986e23db0fbab0dd58)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| 3check  | [-348.60 +-32.8](http://35.161.250.236:6543/tests/view/5bebe7316e23db7639060c94)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| king of the hill  | [-356.21 +-32.2](http://35.161.250.236:6543/tests/view/5bebe7456e23db7639060c96)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | racing kings  | [-417.32 +-33.5](http://35.161.250.236:6543/tests/view/5bad0c766e23db0fbab0dde4)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [-392.58 +-36.7](http://35.161.250.236:6543/tests/view/5bab55706e23db0fbab0dddc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
