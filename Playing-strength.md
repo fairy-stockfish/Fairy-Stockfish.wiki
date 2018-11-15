@@ -22,7 +22,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | losers  | [-399.81 +-37.2](http://35.161.250.236:6543/tests/view/5bebe7266e23db7639060c92)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [-348.60 +-32.8](http://35.161.250.236:6543/tests/view/5bebe7316e23db7639060c94)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-356.21 +-32.2](http://35.161.250.236:6543/tests/view/5bebe7456e23db7639060c96)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| racing kings  | [-417.32 +-33.5](http://35.161.250.236:6543/tests/view/5bad0c766e23db0fbab0dde4)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| racing kings  | [-425.46 +-34.0](http://35.161.250.236:6543/tests/view/5beb5d186e23db7639060c8c)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [-392.58 +-36.7](http://35.161.250.236:6543/tests/view/5bab55706e23db0fbab0dddc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
 | placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
