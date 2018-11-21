@@ -39,7 +39,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | minishogi  | +200  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | euroshogi  | +400  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 
-### Large board version
+### Large-board version
 For variants that are also supported by the normal version (i.e., variants on boards <= 8x8), using the version for large boards decreases playing strength by 50-250 Elo due to lower speed and a few functional differences. Playing strength estimates for variants with large boards are given below.
 
 |  variant | relative elo | reference engine  |
