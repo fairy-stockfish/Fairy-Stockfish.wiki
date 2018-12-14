@@ -49,7 +49,7 @@ For variants that are also supported by the normal version (i.e., variants on bo
 | shogi  | <-600 | [YaneuraOu](https://github.com/yaneurao/YaneuraOu) (using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view))
 | shogi  | <-500 | [apery](https://github.com/HiraokaTakuya/apery) (using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view))
 | shogi  | <-400  | [Bonanza](http://hgm.nubati.net/bonanza.html) ([for Linux](https://github.com/ianfab/bonanza))  |
-| shogi  | 0  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+| shogi  | +100  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | shogi  | +200  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | shogi  | +200  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | capablanca  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
