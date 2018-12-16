@@ -5,13 +5,13 @@ Due to the less specialized (more generic) search, evaluation, and move generati
 For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (2-3x) due to overhead for fairy pieces and variants leads to 150-200 Elo weaker performance.
 
 ### Popular/lichess variants
-For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 300-500 Elo below multi-variant Stockfish, but mostly above all other variant engines.
+For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 300-400 Elo below multi-variant Stockfish, but mostly above all other variant engines.
 
 ### Fairy chess variants
 For most fairy chess variants (e.g., shatranj, makruk, sittuyin, etc.), the playing strength is above most other engines (e.g., Sjaak II, FairyMax) and usually at least on par with the best engines in the respective variant, e.g., Shokidoki (minishogi).
 
 ### Shogi
-In shogi, playing strength is comparable to Shokidoki and more than 500 Elo below top engines. It takes at least rook odds for Fairy-Stockfish to have an even match against apery using elmo evaluation. In shogi variants (minishogi, euroshogi, judkins shogi), however, it seems to be among the strongest available engines.
+In shogi, playing strength is above Shokidoki, but more than 500 Elo below top engines. It takes at least rook odds for Fairy-Stockfish to have an even match against apery using elmo evaluation. In shogi variants (minishogi, euroshogi, judkins shogi), however, it seems to be among the strongest available engines.
 
 ## Measurements
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
@@ -35,8 +35,10 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | sittuyin  | >+400 | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatar  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | losalamos  | +300  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| minishogi  | +300   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
+| minishogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| minishogi  | +400   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | minishogi  | +200  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+| euroshogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | euroshogi  | +400  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 |   |   |   |
 | breakthrough  | >+400  | [GameMaster 2.0](https://dke.maastrichtuniversity.nl/m.winands/loa/download.html)  |
@@ -49,8 +51,8 @@ For variants that are also supported by the normal version (i.e., variants on bo
 | shogi  | <-600 | [YaneuraOu](https://github.com/yaneurao/YaneuraOu) (using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view))
 | shogi  | <-500 | [apery](https://github.com/HiraokaTakuya/apery) (using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view))
 | shogi  | <-400  | [Bonanza](http://hgm.nubati.net/bonanza.html) ([for Linux](https://github.com/ianfab/bonanza))  |
-| shogi  | +100  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
-| shogi  | +200  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
-| shogi  | +200  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| shogi  | +200  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+| shogi  | >+400  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
+| shogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | capablanca  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | courier  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
