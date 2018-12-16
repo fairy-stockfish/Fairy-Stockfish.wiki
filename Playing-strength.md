@@ -34,7 +34,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | ASEAN  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | sittuyin  | >+400 | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatar  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| losalamos  | +300  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| losalamos  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | minishogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | minishogi  | +400   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | minishogi  | +200  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
