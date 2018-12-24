@@ -1,17 +1,17 @@
 ## General
-Due to the less specialized (more generic) search, evaluation, and move generation code, this fork usually has a lower performance compared to Stockfish forks specialized for certain (sets of) variants. The Elo differences are in the range of 0 to 500 Elo. However, it outperforms most chess variant engines that are not derived from Stockfish, usually by a margin of several hundred Elo.
+Due to the less specialized (more generic) search, evaluation, and move generation code, this fork usually has a lower performance compared to Stockfish forks specialized for certain (sets of) variants. The Elo differences are in the range of 0 to 500 Elo. However, it outperforms almost all chess variant engines that are not derived from Stockfish, usually even by a margin of several hundred Elo.
 
 ### Chess
 For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (2-3x) due to overhead for fairy pieces and variants leads to 150-200 Elo weaker performance.
 
 ### Popular/lichess variants
-For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 300-400 Elo below multi-variant Stockfish, but mostly above all other variant engines.
+For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 300-400 Elo below multi-variant Stockfish, but above other variant engines.
 
 ### Fairy chess variants
-For most fairy chess variants (e.g., shatranj, makruk, sittuyin, etc.), the playing strength is above most other engines (e.g., Sjaak II, FairyMax) and usually at least on par with the best engines in the respective variant, e.g., Shokidoki (minishogi).
+For most chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above most other engines (e.g., Sjaak II, FairyMax) and usually at least on par with the best engines in the respective variant, e.g., Shokidoki (minishogi).
 
 ### Shogi
-In shogi, playing strength is above Shokidoki, but more than 500 Elo below top engines. It takes at least rook odds for Fairy-Stockfish to have an even match against apery using elmo evaluation. In shogi variants (minishogi, euroshogi, judkins shogi), however, it seems to be among the strongest available engines.
+In shogi, playing strength is above Shokidoki, but more than 500 Elo below top engines. It takes at least rook odds for Fairy-Stockfish to have an even match against YaneuraOu or apery using elmo evaluation. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be among the strongest available engines.
 
 ## Measurements
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
@@ -19,18 +19,22 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 ### Normal version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| chess  | [-141.44 +-15.5](http://35.161.250.236:6543/tests/view/5beb49906e23db7639060c87)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| crazyhouse  | [-518.96 +-51.3](http://35.161.250.236:6543/tests/view/5beb5cd46e23db7639060c8a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| giveaway  | [-481.10 +-45.0](http://35.161.250.236:6543/tests/view/5bebe7046e23db7639060c8e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| losers  | [-399.81 +-37.2](http://35.161.250.236:6543/tests/view/5bebe7266e23db7639060c92)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| 3check  | [-348.60 +-32.8](http://35.161.250.236:6543/tests/view/5bebe7316e23db7639060c94)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| king of the hill  | [-356.21 +-32.2](http://35.161.250.236:6543/tests/view/5bebe7456e23db7639060c96)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| racing kings  | [-425.46 +-34.0](http://35.161.250.236:6543/tests/view/5beb5d186e23db7639060c8c)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| extinction  | [-388.56 +-36.2](http://35.161.250.236:6543/tests/view/5bebe71e6e23db7639060c90)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-|   |   |   |
+| chess  | [-159.36 +-10.7](http://35.161.250.236:6543/tests/view/5c1e80c16e23db24728955ec)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | [-415.61 +-27.4](http://35.161.250.236:6543/tests/view/5c1e8d186e23db24728955f4)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| giveaway  | [-461.74 +-29.3](http://35.161.250.236:6543/tests/view/5c1e8d0b6e23db24728955f2)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| losers  | [-342.04 +-22.8](http://35.161.250.236:6543/tests/view/5c1e8d366e23db24728955fa)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| 3check  | [-360.99 +-23.9](http://35.161.250.236:6543/tests/view/5c1e8d4b6e23db24728955fe)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| king of the hill  | [-363.64 +-23.0](http://35.161.250.236:6543/tests/view/5c1e8d2b6e23db24728955f8)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| racing kings  | [-385.10 +-22.2](http://35.161.250.236:6543/tests/view/5c1e8d3f6e23db24728955fc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| extinction  | [](http://35.161.250.236:6543/tests/view/5c1e8d226e23db24728955f6)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| loop  | [-393.60 +-26.0](http://35.161.250.236:6543/tests/view/5c2021fe6e23db2472895602)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| shatranj  | [-371.33 +-24.7](http://35.161.250.236:6543/tests/view/5bad0d5d6e23db0fbab0dde7) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+|   |   |   |
+| shatranj  | [-327.94 +-15.7](http://35.161.250.236:6543/tests/view/5c1e822e6e23db24728955ef) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+| shatranj  |   | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | makruk  | -200  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
+| makruk  |   | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+|   |   |   |
 | ASEAN  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | sittuyin  | >+400 | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatar  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
