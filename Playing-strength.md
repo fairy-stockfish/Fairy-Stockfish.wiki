@@ -31,14 +31,14 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
 | shatranj  | [-327.94 +-15.7](http://35.161.250.236:6543/tests/view/5c1e822e6e23db24728955ef) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
-| shatranj  |   | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| makruk  | -200  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
-| makruk  |   | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-|   |   |   |
+| shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| makruk  | -27.85 +-58.10  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
+| makruk  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | ASEAN  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | sittuyin  | >+400 | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatar  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | losalamos  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+|   |   |   |
 | minishogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | minishogi  | +400   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | minishogi  | +200  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
