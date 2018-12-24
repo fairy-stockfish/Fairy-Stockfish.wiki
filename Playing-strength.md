@@ -32,7 +32,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |   |   |   |
 | shatranj  | [-327.94 +-15.7](http://35.161.250.236:6543/tests/view/5c1e822e6e23db24728955ef) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| makruk  | -27.85 +-58.10  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
+| makruk  | -48.96 +-44.14  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 | makruk  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | ASEAN  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | sittuyin  | >+400 | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
