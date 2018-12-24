@@ -8,7 +8,7 @@ For standard chess, functionality is almost identical with [official](https://gi
 For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 300-400 Elo below multi-variant Stockfish, but above other variant engines.
 
 ### Fairy chess variants
-For most chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above most other engines (e.g., Sjaak II, FairyMax) and usually at least on par with the best engines in the respective variant, e.g., Shokidoki (minishogi).
+For most chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above most other engines (e.g., Sjaak II, FairyMax) and usually at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi).
 
 ### Shogi
 In shogi, playing strength is above Shokidoki, but more than 500 Elo below top engines. It takes at least rook odds for Fairy-Stockfish to have an even match against YaneuraOu or apery using elmo evaluation. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be among the strongest available engines.
@@ -31,8 +31,12 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
 | shatranj  | [-327.94 +-15.7](http://35.161.250.236:6543/tests/view/5c1e822e6e23db24728955ef) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+| shatranj  | >+400  | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
 | shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| shatranj  | >+400  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
 | makruk  | -48.96 +-44.14  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
+| makruk  | +300 +-100  | [Bilis v1.0](https://sites.google.com/site/deuteriumengine/files/makruk)  |
+| makruk  | +400 +-100  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
 | makruk  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | ASEAN  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | sittuyin  | >+400 | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
