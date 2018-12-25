@@ -26,6 +26,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | losers  | [-342.04 +-22.8](http://35.161.250.236:6543/tests/view/5c1e8d366e23db24728955fa)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [-360.99 +-23.9](http://35.161.250.236:6543/tests/view/5c1e8d4b6e23db24728955fe)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-363.64 +-23.0](http://35.161.250.236:6543/tests/view/5c1e8d2b6e23db24728955f8)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| king of the hill  | +600  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | racing kings  | [-385.10 +-22.2](http://35.161.250.236:6543/tests/view/5c1e8d3f6e23db24728955fc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [-359.68 +-23.9](http://35.161.250.236:6543/tests/view/5c1e8d226e23db24728955f6)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | loop  | [-393.60 +-26.0](http://35.161.250.236:6543/tests/view/5c2021fe6e23db2472895602)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
