@@ -21,6 +21,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |---|---|---|
 | chess  | [-159.36 +-10.7](http://35.161.250.236:6543/tests/view/5c1e80c16e23db24728955ec)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | [-415.61 +-27.4](http://35.161.250.236:6543/tests/view/5c1e8d186e23db24728955f4)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | 463.16 +-168.96  | [Imortal v2.0](https://sites.google.com/site/deuteriumengine/files/crazyhouse)  |
 | giveaway  | [-461.74 +-29.3](http://35.161.250.236:6543/tests/view/5c1e8d0b6e23db24728955f2)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | losers  | [-342.04 +-22.8](http://35.161.250.236:6543/tests/view/5c1e8d366e23db24728955fa)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [-360.99 +-23.9](http://35.161.250.236:6543/tests/view/5c1e8d4b6e23db24728955fe)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
