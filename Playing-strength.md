@@ -11,7 +11,7 @@ For variants that are also supported by multi-variant Stockfish (Crazyhouse, ant
 For most chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above most other engines (e.g., Sjaak II, FairyMax) and usually at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi).
 
 ### Shogi
-In shogi, playing strength is above Shokidoki, but more than 500 Elo below top engines. It takes at least rook odds for Fairy-Stockfish to have an even match against YaneuraOu or apery using elmo evaluation. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be among the strongest available engines.
+In shogi, playing strength is above Shokidoki, but around 1000 Elo below top engines. It takes at least rook odds for Fairy-Stockfish to have an even match against YaneuraOu or apery using elmo evaluation. Its playing strength should correspond to around 3100 in the [shogi engine rating list](https://www.qhapaq.org/shogi/). In shogi variants (minishogi, euroshogi, etc.), however, it seems to be among the strongest available engines.
 
 ## Measurements
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
@@ -58,9 +58,10 @@ For variants that are also supported by the normal version (i.e., variants on bo
 
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| shogi  | <-600 | [YaneuraOu](https://github.com/yaneurao/YaneuraOu) (using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view))
-| shogi  | <-500 | [apery](https://github.com/HiraokaTakuya/apery) (using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view))
-| shogi  | <-400  | [Bonanza](http://hgm.nubati.net/bonanza.html) ([for Linux](https://github.com/ianfab/bonanza))  |
+| shogi  | <-600 | [YaneuraOu](https://github.com/yaneurao/YaneuraOu) using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view)
+| shogi  | <-500 | [apery](https://github.com/HiraokaTakuya/apery) using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view)
+| shogi  | -200 | [apery wcsc26](https://github.com/HiraokaTakuya/apery/releases)
+| shogi  | +100 | [apery](https://github.com/HiraokaTakuya/apery) |
 | shogi  | +200  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | shogi  | >+400  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | shogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
