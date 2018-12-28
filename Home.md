@@ -6,5 +6,6 @@ See the subpages of this wiki for details:
 - [Compiling Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish)
 - [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
 - [Playing-strength](https://github.com/ianfab/Fairy-Stockfish/wiki/Playing-strength)
+- [Contributing](https://github.com/ianfab/Fairy-Stockfish/wiki/Contributing)
 
 For feature requests and bug reports, see the [Issues](https://github.com/ianfab/Fairy-Stockfish/issues) tab.
