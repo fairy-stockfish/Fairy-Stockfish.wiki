@@ -2,7 +2,7 @@
 Due to the less specialized (more generic) search, evaluation, and move generation code, this fork usually has a lower performance compared to Stockfish forks specialized for certain (sets of) variants. The Elo differences are in the range of 0 to 450 Elo. However, it outperforms almost all chess variant engines that are not derived from Stockfish, usually even by a margin of several hundred Elo.
 
 ### Chess
-For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (1.5-2x) due to overhead for fairy pieces and variants leads to 150-200 Elo weaker performance.
+For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (1.5-2x) due to overhead for fairy pieces and variants leads to around 150 Elo weaker performance.
 
 ### Popular/lichess variants
 For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 300-400 Elo below multi-variant Stockfish, but above other variant engines.
@@ -37,7 +37,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | shatranj  | >+400  | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
 | shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatranj  | >+400  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
-| makruk  | -48.96 +-44.14  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
+| makruk  | -27.85 +-35.93  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 | makruk  | +300 +-100  | [Bilis v1.0](https://sites.google.com/site/deuteriumengine/files/makruk)  |
 | makruk  | +400 +-100  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
 | makruk  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
