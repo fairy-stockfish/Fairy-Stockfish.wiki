@@ -66,7 +66,7 @@ For variants that are also supported by the normal version (i.e., variants on bo
 | shogi  | <-1000 | [YaneuraOu](https://github.com/yaneurao/YaneuraOu) using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view)
 | shogi  | <-1000 | [apery](https://github.com/HiraokaTakuya/apery) using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view)
 | shogi  | -400 | [apery wcsc26](https://github.com/HiraokaTakuya/apery/releases)
-| shogi  | +200 | [apery (no eval file)](https://github.com/HiraokaTakuya/apery) |
+| shogi  | +300 | [apery (no eval file)](https://github.com/HiraokaTakuya/apery) |
 | shogi  | +300  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | shogi  | >+400  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | shogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
