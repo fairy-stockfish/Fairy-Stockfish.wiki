@@ -8,10 +8,10 @@ For standard chess, functionality is almost identical with [official](https://gi
 For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 200-400 Elo below multi-variant Stockfish, but above other variant engines.
 
 ### Fairy chess variants
-For most chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above most other engines (e.g., Sjaak II, FairyMax) and usually at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Lima (minishogi).
+For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Lima (minishogi).
 
 ### Shogi
-In shogi, playing strength is above Shokidoki, but around 1000 Elo below top engines. It takes at least rook odds for Fairy-Stockfish to have an even match against YaneuraOu or apery using elmo evaluation. Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) should be around 2500. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be among the strongest available engines.
+In shogi, playing strength is above Shokidoki, but around 1000 Elo below top engines. It takes at least rook odds for Fairy-Stockfish to have an even match against YaneuraOu or apery using elmo evaluation. Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) should be around 2500. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be the strongest available engine.
 
 ## Measurements
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
