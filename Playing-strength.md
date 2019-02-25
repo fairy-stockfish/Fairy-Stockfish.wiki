@@ -19,7 +19,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 ### Normal version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| chess  | [-159.36 +-10.7](http://35.161.250.236:6543/tests/view/5c1e80c16e23db24728955ec)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| chess  | [-141.44 +-10.4](http://35.161.250.236:6543/tests/view/5c55d97e6e23db07348e863f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | [-273.61 +-20.1](http://35.161.250.236:6543/tests/view/5c55d9956e23db07348e8642)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | 463.16 +-168.96  | [Imortal v2.0](https://sites.google.com/site/deuteriumengine/files/crazyhouse)  |
 | giveaway  | [-444.74 +-26.7](http://35.161.250.236:6543/tests/view/5c312ebc6e23db07348e857d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
