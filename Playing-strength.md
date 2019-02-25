@@ -33,7 +33,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | loop  | [-393.60 +-26.0](http://35.161.250.236:6543/tests/view/5c2021fe6e23db2472895602)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
-| shatranj  | [-327.94 +-15.7](http://35.161.250.236:6543/tests/view/5c1e822e6e23db24728955ef) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+| shatranj  | [-125.39 +-8.9](http://35.161.250.236:6543/tests/view/5c7070c56e23db07348e86f8) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | shatranj  | >+400  | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
 | shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatranj  | >+400  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
