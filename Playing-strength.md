@@ -22,14 +22,14 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | chess  | [-141.44 +-10.4](http://35.161.250.236:6543/tests/view/5c55d97e6e23db07348e863f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | [-273.61 +-20.1](http://35.161.250.236:6543/tests/view/5c55d9956e23db07348e8642)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | 463.16 +-168.96  | [Imortal v2.0](https://sites.google.com/site/deuteriumengine/files/crazyhouse)  |
-| giveaway  | [-444.74 +-26.7](http://35.161.250.236:6543/tests/view/5c312ebc6e23db07348e857d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| losers  | [-330.61 +-22.2](http://35.161.250.236:6543/tests/view/5c312ee66e23db07348e8583)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| giveaway  | [-471.18 +-28.5](http://35.161.250.236:6543/tests/view/5c5a8a6d6e23db07348e8659)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| losers  | [-302.70 +-20.8](http://35.161.250.236:6543/tests/view/5c5a8aa26e23db07348e865f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [-250.20 +-19.2](http://35.161.250.236:6543/tests/view/5c55d9c56e23db07348e8644)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| king of the hill  | [-371.33 +-23.4](http://35.161.250.236:6543/tests/view/5c3684ac6e23db07348e859c)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| king of the hill  | [-378.82 +-23.8](http://35.161.250.236:6543/tests/view/5c5a8a8b6e23db07348e865d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | +600  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | racing kings  | [-334.10 +-20.0](http://35.161.250.236:6543/tests/view/5c55d9e86e23db07348e8646)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| horde  | [-449.35 +-29.9](http://35.161.250.236:6543/tests/view/5c312edb6e23db07348e8581)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| extinction  | [-384.61 +-25.2](http://35.161.250.236:6543/tests/view/5c345f366e23db07348e8595)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| horde  | [-432.10 +-28.7](http://35.161.250.236:6543/tests/view/5c5a8a7f6e23db07348e865b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| extinction  | [-344.07 +-23.0](http://35.161.250.236:6543/tests/view/5c6091956e23db07348e8687)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | loop  | [-393.60 +-26.0](http://35.161.250.236:6543/tests/view/5c2021fe6e23db2472895602)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
