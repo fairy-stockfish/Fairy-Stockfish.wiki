@@ -5,7 +5,7 @@ Due to the less specialized (more generic) search, evaluation, and move generati
 For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (1.5-2x) due to overhead for fairy pieces and variants leads to around 100 Elo weaker performance.
 
 ### Popular/lichess variants
-For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 200-400 Elo below multi-variant Stockfish, but above other variant engines.
+For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 100-500 Elo below multi-variant Stockfish, but above other variant engines.
 
 ### Fairy chess variants
 For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi).
@@ -19,12 +19,12 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 ### Normal version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| chess  | [-110.22 +-10.1](http://35.161.250.236:6543/tests/view/5c73d1936e23db07348e8724)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| crazyhouse  | [-240.28 +-18.9](http://35.161.250.236:6543/tests/view/5c7461bb6e23db07348e8731)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| chess  | [-91.15 +-9.4](http://35.161.250.236:6543/tests/view/5c8e4c446e23db76ed252617)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | [-254.16 +-19.4](http://35.161.250.236:6543/tests/view/5c8e4c606e23db76ed25261b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | 463.16 +-168.96  | [Imortal v2.0](https://sites.google.com/site/deuteriumengine/files/crazyhouse)  |
 | giveaway  | [-471.18 +-28.5](http://35.161.250.236:6543/tests/view/5c5a8a6d6e23db07348e8659)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | losers  | [-295.61 +-20.5](http://35.161.250.236:6543/tests/view/5c75762b6e23db07348e873d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| 3check  | [-244.92 +-19.1](http://35.161.250.236:6543/tests/view/5c7541ea6e23db07348e873a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| 3check  | [-179.90 +-17.2](http://35.161.250.236:6543/tests/view/5c8e4c556e23db76ed252619)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-332.55 +-21.4](http://35.161.250.236:6543/tests/view/5c7541c06e23db07348e8737)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | +600  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | racing kings  | [-346.94 +-20.3](http://35.161.250.236:6543/tests/view/5c746e296e23db07348e8733)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
