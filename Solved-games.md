@@ -62,7 +62,7 @@ info depth 40 seldepth 35 multipv 15 score mate -17 nodes 52290435219 nps 135903
 info depth 40 seldepth 35 multipv 16 score mate -17 nodes 52290435219 nps 1359031 hashfull 1000 tbhits 0 time 38476253 pv a2a3 b7b5 e2e4 g7g5 d2d3 a7a5 d3d4 h7h5 f2f3 f7f6 e4e5 f6e5 d4e5 a5a4 g2g3 e7e6 h2h3 h5h4 g3h4 g5h4 b2b4 a4b3 c2b3 c7c5 a3a4 b5a4 b3a4 c5c4 a4a5 c4c3 a5a6 c3c2 f3f4 c2c1
 ```
 
-### Garner's minichess
+### Gardner's minichess
 https://github.com/ianfab/Fairy-Stockfish/tree/gardner
 ```
 setoption name hash value 1024
