@@ -19,8 +19,8 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 ### Normal version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| chess  | [-91.15 +-9.4](http://35.161.250.236:6543/tests/view/5c8e4c446e23db76ed252617)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| crazyhouse  | [-254.16 +-19.4](http://35.161.250.236:6543/tests/view/5c8e4c606e23db76ed25261b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| chess  | [-90.59 +-9.7](http://35.161.250.236:6543/tests/view/5c9fa41f6e23db76ed252680)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | [-251.89 +-19.4](http://35.161.250.236:6543/tests/view/5c9fa43e6e23db76ed252683)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | 463.16 +-168.96  | [Imortal v2.0](https://sites.google.com/site/deuteriumengine/files/crazyhouse)  |
 | giveaway  | [-471.18 +-28.5](http://35.161.250.236:6543/tests/view/5c5a8a6d6e23db07348e8659)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | losers  | [-295.61 +-20.5](http://35.161.250.236:6543/tests/view/5c75762b6e23db07348e873d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
