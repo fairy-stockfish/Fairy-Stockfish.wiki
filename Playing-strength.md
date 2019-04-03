@@ -1,5 +1,5 @@
 ## General
-Due to the less specialized (more generic) search, evaluation, and move generation code, this fork usually has a lower performance compared to Stockfish forks specialized for certain (sets of) variants. The Elo differences are in the range of 0 to 400 Elo. However, it outperforms almost all chess variant engines that are not derived from Stockfish, usually even by a margin of several hundred Elo.
+Due to the less specialized (more generic) search, evaluation, and move generation code, this fork usually has a slightly lower performance compared to Stockfish forks specialized for certain (sets of) variants. The Elo differences are in the range of +400 to -400 Elo. However, it outperforms almost all chess variant engines that are not derived from Stockfish, usually even by a margin of several hundred Elo.
 
 ### Chess
 For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (1.5-2x) due to overhead for fairy pieces and variants leads to around 100 Elo weaker performance.
@@ -11,7 +11,7 @@ For variants that are also supported by multi-variant Stockfish (Crazyhouse, ant
 For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi).
 
 ### Shogi
-In shogi, playing strength is above Shokidoki, but around 1000 Elo below top engines (such as YaneuraOu or apery using elmo evaluation). Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)) should be around 2500. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be the strongest available engine, e.g., winning the [11th UEC cup in minishogi](http://minerva.cs.uec.ac.jp/~uec55shogi/wiki.cgi?page=%C2%E811%B2%F3UEC%C7%D5+in+GAT%A3%B5%B8%DE%BE%AD%B4%FD%C2%E7%B2%F1).
+In shogi, playing strength is above Shokidoki, but more than 1000 Elo below top engines (such as YaneuraOu or apery using elmo evaluation). Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)) should be around 2500. Compared to human players it should be on the level of a strong amateur to weak professional. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be the strongest available engine, e.g., winning the [11th UEC cup in minishogi](http://minerva.cs.uec.ac.jp/~uec55shogi/wiki.cgi?page=%C2%E811%B2%F3UEC%C7%D5+in+GAT%A3%B5%B8%DE%BE%AD%B4%FD%C2%E7%B2%F1).
 
 ## Measurements
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
