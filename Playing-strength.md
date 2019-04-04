@@ -24,16 +24,16 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | crazyhouse  | 463.16 +-168.96  | [Imortal v2.0](https://sites.google.com/site/deuteriumengine/files/crazyhouse)  |
 | giveaway  | [-437.06 +-26.1](http://35.161.250.236:6543/tests/view/5c9ff7c16e23db76ed252693)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | losers  | [-314.63 +-21.3](http://35.161.250.236:6543/tests/view/5c9ff77c6e23db76ed25268f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| 3check  | [-179.90 +-17.2](http://35.161.250.236:6543/tests/view/5c8e4c556e23db76ed252619)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| 3check  | [-214.35 +-18.0](http://35.161.250.236:6543/tests/view/5c9fac9b6e23db76ed252687)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-299.97 +-20.0](http://35.161.250.236:6543/tests/view/5c9ff76f6e23db76ed25268d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | +600  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | racing kings  | [-339.23 +-20.3](http://35.161.250.236:6543/tests/view/5c9fc2a26e23db76ed25268b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| horde  | [-472.67 +-31.8](http://35.161.250.236:6543/tests/view/5c73b89b6e23db07348e8722)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| horde  | [-439.59 +-29.2](http://35.161.250.236:6543/tests/view/5c9ff78e6e23db76ed252691)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [-344.07 +-23.0](http://35.161.250.236:6543/tests/view/5c9fc2956e23db76ed252689)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | loop  | [-253.59 +-19.4](http://35.161.250.236:6543/tests/view/5c76c4c06e23db07348e8743)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
-| shatranj  | [-79.53 +-8.1](http://35.161.250.236:6543/tests/view/5c8bb1406e23db76ed252602) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+| shatranj  | [-82.10 +-8.0](http://35.161.250.236:6543/tests/view/5c9fac866e23db76ed252685) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | shatranj  | >+400  | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
 | shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatranj  | >+400  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
