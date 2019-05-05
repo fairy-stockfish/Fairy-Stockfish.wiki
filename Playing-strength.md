@@ -28,7 +28,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | king of the hill  | [-299.97 +-20.0](http://35.161.250.236:6543/tests/view/5c9ff76f6e23db76ed25268d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | +600  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | racing kings  | [-339.23 +-20.3](http://35.161.250.236:6543/tests/view/5c9fc2a26e23db76ed25268b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| horde  | [-439.59 +-29.2](http://35.161.250.236:6543/tests/view/5c9ff78e6e23db76ed252691)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| horde  | [-387.07 +-25.6](http://35.161.250.236:6543/tests/view/5ccd48916e23db76ed2527c1)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [-344.07 +-23.0](http://35.161.250.236:6543/tests/view/5c9fc2956e23db76ed252689)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | loop  | [-253.59 +-19.4](http://35.161.250.236:6543/tests/view/5c76c4c06e23db07348e8743)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
