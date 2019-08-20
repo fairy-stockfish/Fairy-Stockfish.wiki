@@ -31,8 +31,9 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | horde  | [-318.98 +-22.0](http://35.161.250.236:6543/tests/view/5d065bd66e23db34f4206be2)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [-332.55 +-22.5](http://35.161.250.236:6543/tests/view/5d07e5796e23db34f4206bec)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | loop  | [-253.59 +-19.4](http://35.161.250.236:6543/tests/view/5c76c4c06e23db07348e8743)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| placement  | >+400 | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| placement  | [+682.85 +-56.2](http://35.161.250.236:6543/tests/view/5d59466c6e23db247f6b64f7) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
+| seirawan  | [-161.49 +-14.4](http://35.161.250.236:6543/tests/view/5d4db8c96e23db34f4206d6e) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
 | shatranj  | [-82.10 +-8.0](http://35.161.250.236:6543/tests/view/5c9fac866e23db76ed252685) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | shatranj  | >+400  | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
 | shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
