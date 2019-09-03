@@ -1,3 +1,6 @@
+## Loading variant configuration
+You can either provide the configuration file at startup, e.g., "./stockfish load variants.ini", or you can load it at runtime by setting the "VariantPath" UCI option to the path of your configuration file.
+
 ## Variant configuration collection
 This is a collection of variant configurations. Feel free to add sections for variants you configured.
 
