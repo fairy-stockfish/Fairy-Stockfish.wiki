@@ -29,7 +29,7 @@ castling = false
 ### Grand-house chess
 ```
 # Hybrid variant of Grand-chess and crazyhouse, using Grand-chess as a template
-[grand-house:grand]
+[grandhouse:grand]
 startFen = r8r/1nbqkcabn1/pppppppppp/10/10/10/10/PPPPPPPPPP/1NBQKCABN1/R8R[] w - - 0 1
 pieceDrops = true
 capturesToHand = true
