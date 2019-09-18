@@ -1,5 +1,12 @@
 This page gives an overview over games Fairy-Stockfish can practically solve (without claiming a game-theoretical proof).
 
+- Dobutsu shogi: Gote wins
+- Dobutsu shogi without promotion rule: Draw
+- Pawns-only chess: White wins with 1.b4/c4/f4/g4
+- Gardner's minichess: Draw
+- 3check-crazyhouse: White wins with 1.e3
+
+
 ### Dobutsu shogi
 ```
 setoption name multipv value 4
@@ -82,10 +89,8 @@ info depth 42 seldepth 51 multipv 7 score mate -25 nodes 8350042573 nps 691800 h
 ```
 
 ### 3check-crazyhouse
-https://github.com/ianfab/Fairy-Stockfish/tree/3check_crazyhouse
-
-1. e3 wins:
 ```
+setoption name VariantPath value variants.ini
 setoption name hash value 2048
 setoption name multipv value 20
 setoption name UCI_Variant value 3check-crazyhouse
