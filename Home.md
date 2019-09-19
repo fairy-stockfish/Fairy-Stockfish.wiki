@@ -5,6 +5,7 @@ Fairy-Stockfish is a Stockfish fork supporting a variety of chess variants and r
 See the subpages of this wiki for details:
 - [Compiling Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish)
 - [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
+- [Variant configuration](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration)
 - [Playing-strength](https://github.com/ianfab/Fairy-Stockfish/wiki/Playing-strength)
 - [Solved games](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games)
 - [Contributing](https://github.com/ianfab/Fairy-Stockfish/wiki/Contributing)
