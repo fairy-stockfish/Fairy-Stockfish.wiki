@@ -1,8 +1,10 @@
+User-defined variants can be added via an INI-style configuration file and be loaded at runtime without needing to recompile the program. See the [variants.ini](https://github.com/ianfab/Fairy-Stockfish/blob/master/src/variants.ini) in the repository as an example for such a variant configuration file.
+
 ## Loading variant configuration
 You can either provide the configuration file at startup, e.g., "./stockfish load variants.ini", or you can load it at runtime by setting the "VariantPath" UCI option to the path of your configuration file.
 
 ## Variant configuration collection
-This is a collection of variant configurations. Feel free to add sections for variants you configured.
+This is a collection of variant configurations. Feel free to add sections for variants you configured in order to share them with other users.
 
 ### Indian great chess
 ```
