@@ -13,7 +13,21 @@ For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), p
 ### Shogi
 In shogi, playing strength is above Shokidoki, but more than 1000 Elo below top engines (such as YaneuraOu or apery using elmo evaluation). Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)) should be around 2500. Compared to human players it should be on the level of a strong amateur to weak professional. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be the strongest available engine, e.g., winning the [11th UEC cup in minishogi](http://minerva.cs.uec.ac.jp/~uec55shogi/wiki.cgi?page=%C2%E811%B2%F3UEC%C7%D5+in+GAT%A3%B5%B8%DE%BE%AD%B4%FD%C2%E7%B2%F1), and is able to practically solve small-sized shogi variants such as dobutsu, micro, and kyoto shogi.
 
-## Measurements
+## Compared to human opponents
+In chess, the levels used below would correspond to:
+expert: 2000+,
+master: 2200+,
+elite: 2500+,
+superhuman: 2800+
+
+|  variant | level  |
+|---|---|
+| chess | superhuman |
+| crazyhouse | superhuman |
+| shogi | master |
+
+
+## Compared to engine opponents
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
 
 ### Normal version
@@ -77,3 +91,4 @@ For variants that are also supported by the normal version (i.e., variants on bo
 | capablanca  | +700  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | courier  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | embassy  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+
