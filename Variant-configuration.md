@@ -4,7 +4,7 @@ User-defined variants can be added via an INI-style configuration file and be lo
 You can either provide the configuration file at startup, e.g., "./stockfish load variants.ini", or you can load it at runtime by setting the "VariantPath" UCI option to the path of your configuration file.
 
 ## Variant configuration collection
-This is a collection of variant configurations. Feel free to add sections for variants you configured in order to share them with other users.
+This is a collection of variant configurations. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
 
 ### Indian great chess
 ```
