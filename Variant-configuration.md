@@ -36,3 +36,26 @@ startFen = r8r/1nbqkcabn1/pppppppppp/10/10/10/10/PPPPPPPPPP/1NBQKCABN1/R8R[] w -
 pieceDrops = true
 capturesToHand = true
 ```
+
+### Shogun chess
+Incomplete implementation of the rules from https://www.reddit.com/r/chessvariants/comments/dexlao/shogun_chess_a_new_variant/.
+```
+[shogun:crazyhouse]
+
+archbishop = a
+chancellor = c
+commoner = g
+
+promotionRank = 7
+promotionLimit = q:1 a:1 c:1
+promotionPieceTypes = g
+promotedPieceType = r:c b:a n:a
+
+pocketSize = 9
+
+flagPiece = k
+whiteFlag = d8 e8
+blackFlag = d1 e1
+
+# TODO: Restrict Queen drops to the throne room. Prevent pawn drops onto files with a pawn already present. 
+``` 
