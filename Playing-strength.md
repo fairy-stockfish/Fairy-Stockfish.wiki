@@ -37,7 +37,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | crazyhouse  | [-220.38 +-18.3](http://www.variantfishtest.org:6543/tests/view/5dada29c6e23db3768ec0976)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | 463.16 +-168.96  | [Imortal v2.0](https://sites.google.com/site/deuteriumengine/files/crazyhouse)  |
 | giveaway  | [-311.77 +-19.9](http://www.variantfishtest.org:6543/tests/view/5dada2a66e23db3768ec0978)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| losers  | [-220.23 +-21.4](http://www.variantfishtest.org:6543/tests/view/5daff2406e23db1ffe4a264d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| losers  | [-227.30 +-18.2](http://www.variantfishtest.org:6543/tests/view/5daff2406e23db1ffe4a264d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [-158.72 +-16.6](http://www.variantfishtest.org:6543/tests/view/5dada2cb6e23db3768ec0980)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-324.91 +-20.9](http://www.variantfishtest.org:6543/tests/view/5dada2ba6e23db3768ec097c)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | +600  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
