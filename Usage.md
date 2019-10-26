@@ -5,10 +5,12 @@ On [Pychess-variants](https://pychess-variants.herokuapp.com/) you can play vari
 ## GUIs
 
 ### XBoard/WinBoard
-For usage with [XBoard/WinBoard](http://hgm.nubati.net), currently a [modified UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used in order to properly parse the long list of supported variants. Variants with custom boards (e.g., board sizes other than 8x8 or with drop rules) should also work, but there might be a few exceptions (in which case the variant can only be played when using Fairy-Stockfish as the second engine and the first engine has to define the board).
+For usage with [WinBoard](http://hgm.nubati.net), it is recommended to use the [WinBoard version with enlarged buffer size](http://hgm.nubati.net/WinBoard-AA.zip) that is able to process long variant lists, since [otherwise WinBoard might crash](http://talkchess.com/forum3/viewtopic.php?f=2&t=72152&start=30#p816859). For XBoard you can use a [modified UCI2WB adapter](https://github.com/ianfab/uci2wb) to properly parse the long variant list.
+
+Variants with custom boards (e.g., board sizes other than 8x8 or with drop rules) should also work, but there are some exceptions in which case the variant can only be played when using Fairy-Stockfish as the second engine and the first engine has to define the board.
 
 ### Cutechess
-[Cutechess](https://github.com/cutechess/cutechess) supports almost all of the variants supported by Fairy-Stockfish, except for Shogi variants.
+[Cutechess](https://github.com/cutechess/cutechess) supports almost all of the variants supported by Fairy-Stockfish, except for Shogi variants. It is very well suited for playing games (engine/human), but analysis functionality is very limited.
 
 ### PyChess
 [PyChess](http://pychess.org/download/) also supports some of the variants, including Crazyhouse, Losers, Giveaway, Three-check, King of the Hill, ASEAN, Makruk, and Sittuyin.
