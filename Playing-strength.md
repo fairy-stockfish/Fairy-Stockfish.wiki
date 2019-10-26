@@ -45,7 +45,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | horde  | [-343.67 +-23.3](http://www.variantfishtest.org:6543/tests/view/5dada2af6e23db3768ec097a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [-358.81 +-23.6](http://www.variantfishtest.org:6543/tests/view/5daff2526e23db1ffe4a264f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | loop  | [-257.59 +-19.5](http://35.161.250.236:6543/tests/view/5d51dfe66e23db34f4206d8a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| placement  | [+714.76 +-75.2](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
 | seirawan  | [-161.49 +-14.4](http://35.161.250.236:6543/tests/view/5d4db8c96e23db34f4206d6e) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
 | shatranj  | [-78.80 +-8.2](http://35.161.250.236:6543/tests/view/5d5bcf626e23db247f6b6516) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
