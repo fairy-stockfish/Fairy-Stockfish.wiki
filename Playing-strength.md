@@ -43,7 +43,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | king of the hill  | +600  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | racing kings  | [-264.60 +-15.9](http://www.variantfishtest.org:6543/tests/view/5dada2c26e23db3768ec097e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | horde  | [-343.67 +-23.3](http://www.variantfishtest.org:6543/tests/view/5dada2af6e23db3768ec097a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| extinction  | [-349.11 +-28.4](http://www.variantfishtest.org:6543/tests/view/5daff2526e23db1ffe4a264f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| extinction  | [-358.81 +-23.6](http://www.variantfishtest.org:6543/tests/view/5daff2526e23db1ffe4a264f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | loop  | [-257.59 +-19.5](http://35.161.250.236:6543/tests/view/5d51dfe66e23db34f4206d8a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | [+714.76 +-75.2](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
