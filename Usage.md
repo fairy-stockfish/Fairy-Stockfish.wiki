@@ -18,7 +18,7 @@ Variants with custom boards (e.g., board sizes other than 8x8 or with drop rules
 [PyChess](http://pychess.org/download/) also supports some of the variants, including Crazyhouse, Losers, Giveaway, Three-check, King of the Hill, ASEAN, Makruk, and Sittuyin.
 
 ### gShogi
-Fairy-Stockfish can be used in [gShogi](http://johncheetham.com/projects/gshogi/) to play Shogi by adding it as a USI engine. Just make sure in the engine configuration that the option `UCI_Variant` is set to `shogi`. It should work similarly for other Shogi GUIs supporting USI engines.
+Fairy-Stockfish can be used in [gShogi](http://johncheetham.com/projects/gshogi/) and other USI compatible GUIs to play Shogi by adding it as a USI engine. Just make sure in the engine configuration that the options `Protocol` and `UCI_Variant` are set to their defaults, namely `usi` and `shogi`, respectively.
 
 ## CLI & API
 ### Command line
