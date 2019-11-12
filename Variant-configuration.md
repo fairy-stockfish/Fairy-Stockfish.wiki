@@ -59,3 +59,15 @@ blackFlag = d1 e1
 
 # TODO: Restrict Queen drops to the throne room. Prevent pawn drops onto files with a pawn already present. 
 ``` 
+
+### Xiangqihouse (Xiangqi + piece drops)
+```
+# Hybrid variant of xiangqi and crazyhouse
+[xiangqihouse:xiangqi]
+startFen = rheakaehr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RHEAKAEHR w - - 0 1
+horse = h
+elephant = e
+variantTemplate = xiangqi
+pieceDrops = true
+capturesToHand = true
+```
