@@ -19,8 +19,8 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 10. Once you have added all the desired custom variants click save then ok. Next under Engine load the variant you wish to play.
 11. Go to Engine #1 Settings and on the drop down of UCI_Variant select the variant you loaded so that the engine can recognize how to play it.
 12. Go to Options then General and uncheck Test Legality.
-13. Because Legality isn't ckecked you're able to make illegal moves but if you do the engine will stop working and won't reply to your move. If you make an illegal move accidentally you'll have to restart the game by going to go File then New Game.
-14. The engine will follow the rules of your custom variant as long as you selected the variant on Engine #1 Settings.
+13. Finally under File click New Game and enjoy your variant.
+14. Because Legality isn't ckecked you're able to make illegal moves but if you do the engine will stop working and won't reply to your move. If you make an illegal move accidentally you'll have to restart the game by going to go File then New Game.
 
 Steps on Windows:
 1. Download the Fairy-Stockfish executable from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
