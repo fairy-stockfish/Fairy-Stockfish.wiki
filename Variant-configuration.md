@@ -51,7 +51,7 @@ promotionLimit = q:1 a:1 c:1
 promotionPieceTypes = g
 promotedPieceType = r:c b:a n:a
 
-pocketSize = 9
+pocketSize = 5
 
 flagPiece = k
 whiteFlag = d8 e8
