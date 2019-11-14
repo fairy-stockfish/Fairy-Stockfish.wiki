@@ -16,7 +16,7 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 6. Click on "Engines>Load New 1st Engine..." and double click on Fairy-SF.
 7. Via "File>New Variant..." you should now be able to select variants supported by Fairy-Stockfish.
 
-#### Setup reported to be working for custom variants by @LittleSwordfish
+#### Setup reported to be working for custom variants by @LittleSwordsman
 1. Download [WinBoard latest vr](http://www.open-aurec.com/wbforum/viewtopic.php?t=51528)
 2. Install Winboard but uncheck all boxes except xiangqi so that unnecessary engines aren't installed.
 3. Download the engine [stockfish-windows-amd64.exe](https://github.com/gbtami/Fairy-Stockfish/releases) and also download variants.ini
