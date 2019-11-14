@@ -6,7 +6,17 @@ On [Pychess-variants](https://pychess-variants.herokuapp.com/) you can play vari
 
 ### XBoard/WinBoard
 Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used in [XBoard/WinBoard](http://hgm.nubati.net). On Windows, it is recommended to use the [WinBoard version with enlarged buffer size](http://hgm.nubati.net/WinBoard-AA.zip) that is able to process long variant lists, since [otherwise WinBoard might crash](http://talkchess.com/forum3/viewtopic.php?f=2&t=72152&start=30#p816859) when loading the engine.
-### Custom Variant
+
+#### Setup steps on Windows
+1. Download the Fairy-Stockfish executable from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
+2. Download [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip) and extract the zip archive.
+3. Open the Winboard folder and double click the winboard.exe.
+4. Click on "Engines>Edit Engine List..."
+5. Add one line similar to `"Fairy-SF" -fcp "C:\fairy-stockfish.exe"` (adjust the path to where you put the .exe in step 1). Click on "commit changes" and "OK".
+6. Click on "Engines>Load New 1st Engine..." and double click on Fairy-SF.
+7. Via "File>New Variant..." you should now be able to select variants supported by Fairy-Stockfish.
+
+#### Setup reported to be working for custom variants by @LittleSwordfish
 1. Download [WinBoard latest vr](http://www.open-aurec.com/wbforum/viewtopic.php?t=51528)
 2. Install Winboard but uncheck all boxes except xiangqi so that unnecessary engines aren't installed.
 3. Download the engine [stockfish-windows-amd64.exe](https://github.com/gbtami/Fairy-Stockfish/releases) and also download variants.ini
@@ -21,15 +31,6 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 12. Go to Options then General and uncheck Test Legality.
 13. Finally under File click New Game and enjoy your variant.
 14. Because Legality isn't ckecked you're able to make illegal moves but if you do the engine will stop working and won't reply to your move. If you make an illegal move accidentally you'll have to restart the game by going to go File then New Game.
-
-Steps on Windows:
-1. Download the Fairy-Stockfish executable from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
-2. Download [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip) and extract the zip archive.
-3. Open the Winboard folder and double click the winboard.exe.
-4. Click on "Engines>Edit Engine List..."
-5. Add one line similar to `"Fairy-SF" -fcp "C:\fairy-stockfish.exe"` (adjust the path to where you put the .exe in step 1). Click on "commit changes" and "OK".
-6. Click on "Engines>Load New 1st Engine..." and double click on Fairy-SF.
-7. Via "File>New Variant..." you should now be able to select variants supported by Fairy-Stockfish.
 
 In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used.
 
