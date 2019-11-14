@@ -16,13 +16,13 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 6. Click on "Engines>Load New 1st Engine..." and double click on Fairy-SF.
 7. Via "File>New Variant..." you should now be able to select variants supported by Fairy-Stockfish.
 
-#### Setup reported to be working for custom variants by @LittleSwordsman
+#### Setup reported to be working for custom variants by @LittleMagician
 1. Download [WinBoard latest vr](http://www.open-aurec.com/wbforum/viewtopic.php?t=51528)
 2. Install Winboard but uncheck all boxes except xiangqi so that unnecessary engines aren't installed.
 3. Download the engine [stockfish-windows-amd64.exe](https://github.com/gbtami/Fairy-Stockfish/releases) and also download variants.ini
 4. Move your downloaded engine and variants.ini to the folder containing winboard.exe located at This PC C:\WinBoard-4.8.0\WinBoard
 5. Open variants.ini and add the variants you wish from https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration by copying and pasting the code into the variants.ini notepad. After you are done make sure to safe your changes before closing the variants.ini notepad.
-6. Now Open Winboard.exe click ok at start up. Engines will be edited later.
+6. Now Open Winboard.exe click ok at start up.
 7. Under Engine go to Edit Engine List then copy and paste this line: "engine name" -fcp "stockfish-windows-amd64.exe"
 8. For variants paste the following line: "variant name" -fcp "stockfish-windows-amd64.exe load variants.ini" /variant=indiangreat
 9. To add a different custom variant on Edit Engine List just copy and paste the same line as in step 8 but change the last section to /variant=variant name in your variant.ini notepad
