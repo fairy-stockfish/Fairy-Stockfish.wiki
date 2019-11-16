@@ -75,7 +75,8 @@ For variants that are also supported by the normal version (i.e., variants on bo
 
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| xiangqi  | +100 | [ElephantEye](https://github.com/xqbase/eleeye)
+| xiangqi  | +100 | [Cyclone 0.55](http://www.xqbase.com/league/xqcyclone.htm)
+| xiangqi  | +100 | [Elephant Eye 3.31](https://github.com/xqbase/eleeye)
 | xiangqi  | +300  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | xiangqi  | >+500 | [MaxQi](http://home.hccnet.nl/h.g.muller/XQmaxqi.html)
 | shogi  | <-1000 | [YaneuraOu](https://github.com/yaneurao/YaneuraOu) using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view)
