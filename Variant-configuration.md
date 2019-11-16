@@ -4,30 +4,8 @@ User-defined variants can be added via an INI-style configuration file and be lo
 You can either provide the configuration file at startup, e.g., "./stockfish load variants.ini", or you can load it at runtime by setting the "VariantPath" UCI option to the path of your configuration file.
 
 ## Variant configuration collection
-This is a collection of variant configurations. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
+This is a collection of variant configurations that can be copied into a variants.ini. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
 
-### Indian great chess
-```
-# Indian great chess
-# https://www.chessvariants.com/historic.dir/indiangr1.html
-[indiangreat]
-pawn = p
-knight = n
-bishop = b
-rook = r
-queen = q
-king = k
-archbishop = v
-chancellor = w
-amazon = g
-maxRank = 10
-maxFile = 10
-startFen = rnbqkgvbnr/ppppwwpppp/4pp4/10/10/10/10/4PP4/PPPPWWPPPP/RNBVGKQBNR w - - 0 1
-promotionRank = 10
-promotionPieceTypes = q
-doubleStep = false
-castling = false
-```
 ### Grand-house chess
 ```
 # Hybrid variant of Grand-chess and crazyhouse, using Grand-chess as a template
@@ -59,15 +37,3 @@ blackFlag = d1 e1
 
 # TODO: Restrict Queen drops to the throne room. Prevent pawn drops onto files with a pawn already present. 
 ``` 
-
-### Xiangqihouse (Xiangqi + piece drops)
-```
-# Hybrid variant of xiangqi and crazyhouse
-[xiangqihouse:xiangqi]
-startFen = rheakaehr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RHEAKAEHR w - - 0 1
-horse = h
-elephant = e
-variantTemplate = xiangqi
-pieceDrops = true
-capturesToHand = true
-```
