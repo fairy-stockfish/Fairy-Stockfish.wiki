@@ -70,7 +70,6 @@ info depth 40 seldepth 35 multipv 16 score mate -17 nodes 52290435219 nps 135903
 ```
 
 ### Gardner's minichess
-https://github.com/ianfab/Fairy-Stockfish/tree/gardner
 ```
 setoption name hash value 1024
 setoption name multipv value 7
@@ -90,7 +89,7 @@ info depth 42 seldepth 51 multipv 7 score mate -25 nodes 8350042573 nps 691800 h
 
 ### 3check-crazyhouse
 ```
-setoption name VariantPath value variants.ini
+load variants.ini
 setoption name hash value 2048
 setoption name multipv value 20
 setoption name UCI_Variant value 3check-crazyhouse
