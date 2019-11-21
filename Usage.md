@@ -44,8 +44,11 @@ Engines can be added via "Tools>Settings". Select the "Engines" tab, click on "+
 ### PyChess
 [PyChess](http://pychess.org/download/) also supports some of the variants, including Crazyhouse, Losers, Giveaway, Three-check, King of the Hill, ASEAN, Makruk, and Sittuyin.
 
-### gShogi
-Fairy-Stockfish can be used in [gShogi](http://johncheetham.com/projects/gshogi/) and other USI compatible GUIs to play Shogi by adding it as a USI engine. Just make sure in the engine configuration that the options `Protocol` and `UCI_Variant` are set to their defaults, namely `usi` and `shogi`, respectively.
+### Shogi GUIs (USI-compatible)
+Fairy-Stockfish can be used in [gShogi](http://johncheetham.com/projects/gshogi/) and other USI compatible GUIs to play Shogi by adding it as a USI engine. In case of problems make sure in the engine configuration that the options `Protocol` and `UCI_Variant` are set to their defaults for the USI protocol, namely `usi` and `shogi`, respectively, and that you downloaded the large-board version (`fairy-stockfish-largeboard...`).
+
+### Xiangqi GUIs (UCCI-compatible)
+Fairy-Stockfish can be used in Xiangqi GUIs by adding it as a UCCI engine. In case of problems make sure in the engine configuration that the options `Protocol` and `UCI_Variant` are set to their defaults for the UCCI protocol, namely `ucci` and `xiangqi`, respectively, and that you downloaded the large-board version (`fairy-stockfish-largeboard...`).
 
 ## CLI & API
 ### Command line
