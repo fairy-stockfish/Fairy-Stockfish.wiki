@@ -54,5 +54,17 @@ Fairy-Stockfish can be used in Xiangqi GUIs by adding it as a UCCI engine. In ca
 ### Command line
 Fairy-Stockfish supports the [UCI](http://wbec-ridderkerk.nl/html/UCIProtocol.html), [UCCI](http://www.xqbase.com/protocol/cchess_ucci.htm), [USI](http://hgm.nubati.net/usi.html), and [CECP/XBoard](https://www.gnu.org/software/xboard/engine-intf.html) protocol. A variant can be selected via the `UCI_Variant` option in UCI/UCCI/USI or with the `variant` command in CECP. For variants that are not supported by any GUI, the CECP protocol is the least verbose for manual use via the command line.
 
+E.g., to begin a game of Kyoto shogi after starting Fairy-Stockfish, enter:
+1. `xboard` to set the protocol.
+2. `variant kyotoshogi` to select the variant.
+3. (Optional) `d` to print a board representation.
+4. E.g., `b1b2+` to make your first move.
+5. `go` to ask the engine to play its first move.
+6. Repeat steps 3.-4. in order to show the board and play moves. The engine will reply automatically to your moves once you sent one `go` command.
+
+See https://www.gnu.org/software/xboard/engine-intf.html for more info on the CECP/XBoard protocol, e.g., on how to set the time control or the like.
+
+
+
 ### Python wrapper
 A [python wrapper](https://pypi.org/project/pyffish/) is maintained at  https://github.com/gbtami/Fairy-Stockfish.
