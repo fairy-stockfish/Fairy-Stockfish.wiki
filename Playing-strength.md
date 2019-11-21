@@ -4,31 +4,17 @@ Fairy-Stockfish outperforms most chess variant engines that are not derived from
 ### Chess
 For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (1.5-2x) due to overhead for fairy pieces and variants leads to around 100 Elo weaker performance.
 
-### Popular/lichess variants
-For variants that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 100-400 Elo below multi-variant Stockfish, but above other variant engines.
+### Lichess variants
+For [lichess variants](https://lichess.org/variant) that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 100-400 Elo below multi-variant Stockfish, but above other variant engines.
 
 ### Fairy chess variants
-For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi).
+For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi), except for Shogi and Xiangqi, see below.
 
 ### Shogi
 In shogi, playing strength is above Sjaak II and Shokidoki, but more than 1000 Elo below top engines (such as YaneuraOu or apery using elmo evaluation). Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)) should be around 2500. Compared to human players it should be on the level of a strong amateur to weak professional. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be the strongest available engine, e.g., winning the [11th UEC cup in minishogi](http://minerva.cs.uec.ac.jp/~uec55shogi/wiki.cgi?page=%C2%E811%B2%F3UEC%C7%D5+in+GAT%A3%B5%B8%DE%BE%AD%B4%FD%C2%E7%B2%F1), and is able to practically solve small-sized shogi variants such as dobutsu, micro, and kyoto shogi.
 
 ### Xiangqi
 Playing strength in Xiangqi is slightly above the level of Elephant Eye and Cyclone 0.55.
-
-## Compared to human opponents
-Below is a list of mostly rough estimates about the playing strength compared to human level. Feel free to update this table if you have some information about a variant.
-
-|  variant | level  |
-|---|---|
-| chess | superhuman |
-| crazyhouse | superhuman |
-| xiangqi | master |
-| shogi | master |
-| minishogi | superhuman |
-| makruk | grandmaster/superhuman? |
-| breakthrough | master? |
-
 
 ## Compared to engine opponents
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
@@ -99,3 +85,15 @@ For variants that are also supported by the normal version (i.e., variants on bo
 | courier  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | embassy  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 
+## Compared to human opponents
+Below is a list of mostly rough estimates about the playing strength compared to human level. Feel free to update this table if you have some information about a variant.
+
+|  variant | level  |
+|---|---|
+| chess | superhuman |
+| crazyhouse | superhuman |
+| xiangqi | master |
+| shogi | master |
+| minishogi | superhuman |
+| makruk | grandmaster/superhuman? |
+| breakthrough | master? |
