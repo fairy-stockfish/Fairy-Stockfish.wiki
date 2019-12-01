@@ -28,8 +28,8 @@ Variants with custom boards (e.g., board sizes other than 8x8 or with drop rules
 6. Now Open Winboard.exe and click ok at start up.
 7. Under Engine go to Edit Engine List then copy and paste this line: "engine name" -fcp "stockfish-windows-amd64.exe"
 8. For working variants paste the following line: "variant name" -fcp "stockfish-windows-amd64.exe load variants.ini" /variant=indiangreat
-Indian Great is the only variant that currently works with the line you copied from step 8 and for indian great to work legality must be unchecked at all times.
-Because Legality isn't ckecked you're able to make illegal moves but if you do the engine will stop working and won't reply to your move. If you make an illegal move accidentally you'll have to restart the game by clicking New Game.
+* Indian Great is the only variant that currently works with the line you copied from step 8 and for indian great to work * legality must be unchecked at all times.
+* Because Legality isn't ckecked you're able to make illegal moves but if you do the engine will stop working and won't reply to your move. If you make an illegal move accidentally you'll have to restart the game by clicking New Game.
 
 9. To play a different custom variant on Edit Engine List just copy and paste the following line: "Myvariants" -fcp "stockfish-windows-amd64.exe load variants.ini"
 10. Next under Engine load MYvariants.
