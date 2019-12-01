@@ -15,6 +15,9 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 5. Add one line similar to `"Fairy-SF" -fcp "C:\fairy-stockfish.exe"` (adjust the path to where you put the .exe in step 1). Click on "commit changes" and "OK".
 6. Click on "Engines>Load New 1st Engine..." and double click on Fairy-SF.
 7. Via "File>New Variant..." you should now be able to select variants supported by Fairy-Stockfish.
+In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used.
+
+Variants with custom boards (e.g., board sizes other than 8x8 or with drop rules) should also work, but there are some exceptions in which case the variant can only be played when using Fairy-Stockfish as the second engine and the first engine has to define the board.
 
 #### Setup reported to be working for custom variants by @LittleMagician
 1. Download [WinBoard latest vr](http://www.open-aurec.com/wbforum/viewtopic.php?t=51528)
@@ -24,17 +27,15 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 5. Open variants.ini and add the variants you wish from https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration by copying and pasting the code into the variants.ini notepad.
 6. Now Open Winboard.exe and click ok at start up.
 7. Under Engine go to Edit Engine List then copy and paste this line: "engine name" -fcp "stockfish-windows-amd64.exe"
-8. For variants paste the following line: "variant name" -fcp "stockfish-windows-amd64.exe load variants.ini" /variant=indiangreat
-9. To add a different custom variant on Edit Engine List just copy and paste the same line as in step 8 but change the last section to /variant=variant name in your variant.ini notepad
-10. Once you have added all the desired custom variants click save then ok. Next under Engine load the variant you wish to play.
-11. Go to Engine #1 Settings and on the drop down of UCI_Variant select the variant you loaded so that the engine can recognize how to play it.
-12. Go to Options then General and uncheck Test Legality.
-13. Finally under File click New Game and enjoy your variant.
-14. Because Legality isn't ckecked you're able to make illegal moves but if you do the engine will stop working and won't reply to your move. If you make an illegal move accidentally you'll have to restart the game by clicking New Game.
+8. For working variants paste the following line: "variant name" -fcp "stockfish-windows-amd64.exe load variants.ini" /variant=indiangreat
+Indian Great is the only variant that currently works with the line you copied from step 8 and for indian great to work legality must be unchecked at all times.
+Because Legality isn't ckecked you're able to make illegal moves but if you do the engine will stop working and won't reply to your move. If you make an illegal move accidentally you'll have to restart the game by clicking New Game.
 
-In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used.
-
-Variants with custom boards (e.g., board sizes other than 8x8 or with drop rules) should also work, but there are some exceptions in which case the variant can only be played when using Fairy-Stockfish as the second engine and the first engine has to define the board.
+9. To play a different custom variant on Edit Engine List just copy and paste the following line: "Myvariants" -fcp "stockfish-windows-amd64.exe load variants.ini"
+10. Next under Engine load MYvariants.
+11. Go to Options then General and uncheck Test Legality.
+12. To access the variants from your variants.ini file go to Engine #1 Settings and on the drop down of UCI_Variant select the variant you wish to play.
+13. Before playing you must enable Test Legality since it was unchecked so that the variant could be loaded correctly.
 
 ### Cutechess
 [Cutechess](https://github.com/cutechess/cutechess) supports almost all of the built-in variants supported by Fairy-Stockfish, except for Shogi variants. It is very well suited for playing games (engine/human), but analysis functionality is very limited.
