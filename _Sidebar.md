@@ -6,4 +6,5 @@
 - [Contributing](https://github.com/ianfab/Fairy-Stockfish/wiki/Contributing)
 - [Results]()
   - [Playing-strength](https://github.com/ianfab/Fairy-Stockfish/wiki/Playing-strength)
+  - [Tournament results](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results)
   - [Solved games](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games)
