@@ -1,0 +1,7 @@
+- [Home](https://github.com/ianfab/Fairy-Stockfish/wiki)
+- [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
+- [Compiling Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish)
+- [Variant configuration](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration)
+- [Playing-strength](https://github.com/ianfab/Fairy-Stockfish/wiki/Playing-strength)
+- [Solved games](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games)
+- [Contributing](https://github.com/ianfab/Fairy-Stockfish/wiki/Contributing)
