@@ -11,13 +11,15 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 1. Download the Fairy-Stockfish executable from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
 2. Download [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip) and extract the zip archive.
 3. Open the Winboard folder and double click the winboard.exe.
-4. Click on "Engines>Edit Engine List..."
-5. Add one line similar to `"Fairy-SF" -fcp "C:\fairy-stockfish.exe"` (adjust the path to where you put the .exe in step 1). Click on "commit changes" and "OK".
-6. Click on "Engines>Load New 1st Engine..." and double click on Fairy-SF.
-7. Via "File>New Variant..." you should now be able to select variants supported by Fairy-Stockfish.
+4. Click on `Engines`>`Edit Engine List...`
+5. Add one line similar to `"Fairy-SF" -fcp "C:\fairy-stockfish.exe"` (adjust the path to where you put the .exe in step 1). Click on `commit changes` and `OK`.
+6. Click on `Engines`>`Load New 1st Engine...` and double click on Fairy-SF.
+7. Via `File`>`New Variant...` you should now be able to select variants supported by Fairy-Stockfish.
 * In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used.
 
 * Variants with custom boards (e.g., board sizes other than 8x8 or with drop rules) should also work, but there are some exceptions in which case the variant can only be played when using Fairy-Stockfish as the second engine and the first engine has to define the board.
+
+* If a custom variant uses non-standard castling or promotion, `Test Legality` under `Options`>`General...` might need to be disabled in order to allow the input of such special moves.
 
 #### Setup reported to be working for custom variants by @LittleMagician
 1. Download [WinBoard latest vr](http://www.open-aurec.com/wbforum/viewtopic.php?t=51528)
