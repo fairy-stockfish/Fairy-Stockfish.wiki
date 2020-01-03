@@ -37,3 +37,37 @@ blackFlag = d1 e1
 
 # TODO: Restrict Queen drops to the throne room. Prevent pawn drops onto files with a pawn already present. 
 ``` 
+
+### Checkmateless chess
+https://lichess.org/forum/team-variant-testers/checkmateless-chess
+```
+[checkmateless:chess]
+checking = false
+stalemateValue = loss
+```
+
+### Sixth-rank chess
+https://lichess.org/forum/team-variant-testers/sixth-rank-chess
+```
+[sixthrank:chess]
+flagPiece = p
+whiteFlag = *6
+blackFlag = *3
+```
+
+### Fullmoon chess
+https://lichess.org/forum/team-variant-testers/fullmoon-chess-variant
+```
+[fullmoon:chess]
+pieceToCharTable = PNBRQ..AC............Kpnbrq..ac............k
+archbishop = a
+chancellor = c
+startFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[CAca] w - - 0 1
+promotionPieceTypes = qcarbn
+pieceDrops = true
+whiteDropRegion = *1
+blackDropRegion = *8
+castling = false
+doubleStep = false
+stalemateValue = loss
+```
