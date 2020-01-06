@@ -71,3 +71,10 @@ castling = false
 doubleStep = false
 stalemateValue = loss
 ```
+
+### Weak!
+https://www.chessvariants.com/unequal.dir/weak.html
+```
+[weak:chess]
+startFen = nnnnknnn/pppppppp/2p2p2/1pppppp1/8/8/PPPPPPPP/RNBQKBNR w KQ - 0 1
+```
