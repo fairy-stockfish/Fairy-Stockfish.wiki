@@ -1,7 +1,7 @@
 - [Home](https://github.com/ianfab/Fairy-Stockfish/wiki)
 - [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
   - [Variant configuration](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration)
-  - [Engine-defined variants in WinBoard](https://github.com/ianfab/Fairy-Stockfish/wiki/Engine-defined-variants-in-WinBoard)
+  - [User-defined variants in WinBoard](https://github.com/ianfab/Fairy-Stockfish/wiki/User-defined-variants-in-WinBoard)
 - [Compiling Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish)
 - [Contributing](https://github.com/ianfab/Fairy-Stockfish/wiki/Contributing)
 - [Results]()
