@@ -18,12 +18,10 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 7. Via `File`>`New Variant...` you should now be able to select variants supported by Fairy-Stockfish.
 * In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used.
 
-* Variants with custom boards (e.g., board sizes other than 8x8 or with drop rules) should also work, but there are some exceptions in which case the variant can only be played when using Fairy-Stockfish as the second engine and the first engine has to define the board.
-
-* If a custom variant uses non-standard castling or promotion, `Test Legality` under `Options`>`General...` might need to be disabled in order to allow the input of such special moves.
+* If a user-defined variant uses non-standard castling or promotion, `Test Legality` under `Options`>`General...` might need to be disabled in order to allow the input of such special moves.
 
 ### Cutechess
-[Cutechess](https://github.com/cutechess/cutechess) supports almost all of the built-in variants supported by Fairy-Stockfish, except for Shogi variants. It is very well suited for playing games (engine/human), but analysis functionality is very limited.
+[Cutechess](https://github.com/cutechess/cutechess) supports many of the built-in variants supported by Fairy-Stockfish. It is very well suited for playing games (engine/human), but analysis functionality is very limited.
 
 Engines can be added via "Tools>Settings". Select the "Engines" tab, click on "+" and select the engine executable via the "Browse" dialog.
 
