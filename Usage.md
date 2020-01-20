@@ -19,7 +19,7 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 
 * If the variant you are looking for is not in the list in step 7 (as not all variants are displayed), you can enforce a variant by changing the engine command from step 5. into, e.g., `"Fairy-SF" /variant=minishogi -fcp "C:\fairy-stockfish.exe"` (replace `minishogi` by the variant of choice), then redo step 6. The variant should be loaded automatically.
 * If a user-defined variant uses non-standard castling or promotion, `Test Legality` under `Options`>`General...` might need to be disabled in order to allow the input of such special moves. In XBoard you furthermore need to disable `Show target squares` (not present in Winboard) in that case.
-* In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used.
+* In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used. However, unless you have a good reason to use an old version, please consider to download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases), which does not need the adapter.
 
 ### Cutechess
 [Cutechess](https://github.com/cutechess/cutechess) supports many of the built-in variants supported by Fairy-Stockfish. It is very well suited for playing games (engine/human), but analysis functionality is very limited.
