@@ -5,7 +5,7 @@ Fairy-Stockfish outperforms most chess variant engines that are not derived from
 For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (1.5-2x) due to overhead for fairy pieces and variants leads to around 100 Elo weaker performance.
 
 ### Lichess variants
-For [lichess variants](https://lichess.org/variant) that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 100-400 Elo below multi-variant Stockfish, but above other variant engines.
+For [lichess variants](https://lichess.org/variant) that are also supported by multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 100-300 Elo below multi-variant Stockfish, but above other variant engines.
 
 ### Fairy chess variants
 For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi), except for Shogi and Xiangqi, see below.
@@ -22,18 +22,16 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 ### Normal version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| chess  | [-96.38 +-9.6](http://www.variantfishtest.org:6543/tests/view/5dada0736e23db3768ec0971)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| crazyhouse  | [-220.38 +-18.3](http://www.variantfishtest.org:6543/tests/view/5dada29c6e23db3768ec0976)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| chess  | [-117.16 +-9.8](http://www.variantfishtest.org:6543/tests/view/5e2e05886e23db46beba4d72)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | [-132.94 +-16.2](http://www.variantfishtest.org:6543/tests/view/5e2e059b6e23db46beba4d75)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | 463.16 +-168.96  | [Imortal v2.0](https://sites.google.com/site/deuteriumengine/files/crazyhouse)  |
-| giveaway  | [-311.77 +-19.9](http://www.variantfishtest.org:6543/tests/view/5dada2a66e23db3768ec0978)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| losers  | [-227.30 +-18.2](http://www.variantfishtest.org:6543/tests/view/5daff2406e23db1ffe4a264d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| 3check  | [-158.72 +-16.6](http://www.variantfishtest.org:6543/tests/view/5dada2cb6e23db3768ec0980)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| king of the hill  | [-324.91 +-20.9](http://www.variantfishtest.org:6543/tests/view/5dada2ba6e23db3768ec097c)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| giveaway  | [-190.62 +-16.3](http://www.variantfishtest.org:6543/tests/view/5e2e05a76e23db46beba4d77)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| losers  | [-233.06 +-18.3](http://www.variantfishtest.org:6543/tests/view/5e2e8e586e23db46beba4d7f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| 3check  | [-149.89 +-16.5](http://www.variantfishtest.org:6543/tests/view/5e2e8e1c6e23db46beba4d7d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| king of the hill  | [-289.68 +-19.4](http://www.variantfishtest.org:6543/tests/view/5e2e8e0b6e23db46beba4d7b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | +600  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| racing kings  | [-264.60 +-15.9](http://www.variantfishtest.org:6543/tests/view/5dada2c26e23db3768ec097e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| horde  | [-343.67 +-23.3](http://www.variantfishtest.org:6543/tests/view/5dada2af6e23db3768ec097a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| extinction  | [-358.81 +-23.6](http://www.variantfishtest.org:6543/tests/view/5daff2526e23db1ffe4a264f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| loop  | [-257.59 +-19.5](http://35.161.250.236:6543/tests/view/5d51dfe66e23db34f4206d8a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| racing kings  | [-223.94 +-15.4](http://www.variantfishtest.org:6543/tests/view/5e2e05bc6e23db46beba4d79)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| horde  | [-353.65 +-23.8](http://www.variantfishtest.org:6543/tests/view/5e2ebe646e23db46beba4d87)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
 | seirawan  | [-161.49 +-14.4](http://35.161.250.236:6543/tests/view/5d4db8c96e23db34f4206d6e) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
