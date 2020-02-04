@@ -1,6 +1,6 @@
 ## Online
 ### Pychess-variants
-On [Pychess-variants](https://pychess-variants.herokuapp.com/) you can play various chess variants against Fairy-Stockfish, e.g., Xiangqi, Shogi, Makruk, and more.
+On [Pychess-variants](https://www.pychess.org/) you can play various chess variants against Fairy-Stockfish, e.g., Xiangqi, Shogi, Makruk, and more.
 
 ## GUIs
 For offline usage, download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases) or [compile it from source](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish) and use it together with one of the GUIs listed below.
