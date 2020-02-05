@@ -1,7 +1,7 @@
 User-defined variants can be added via an INI-style configuration file and be loaded at runtime without needing to recompile the program. See the [variants.ini](https://github.com/ianfab/Fairy-Stockfish/blob/master/src/variants.ini) in the repository as an example for such a variant configuration file.
 
 ## Loading variant configuration
-You can either provide the configuration file at startup, e.g., `./stockfish load variants.ini`, or you can load it at runtime by setting the `VariantPath` UCI option to the path of your configuration file.
+You can either provide the configuration file at startup, e.g., `./stockfish load variants.ini`, or you can load it at runtime by setting the `VariantPath` UCI option to the path of your configuration file. In order to validate your variants.ini, run `./stockfish check variants.ini`, which should point you to potentially problematic parts of your configuration.
 
 ## Variant configuration collection
 This is a collection of variant configurations that can be copied into a variants.ini. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
