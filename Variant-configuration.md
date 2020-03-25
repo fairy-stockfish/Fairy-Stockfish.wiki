@@ -56,7 +56,7 @@ https://www.chessvariants.com/unequal.dir/weak.html
 startFen = nnnnknnn/pppppppp/2p2p2/1pppppp1/8/8/PPPPPPPP/RNBQKBNR w KQ - 0 1
 ```
 
-### Orda Chess
+### Orda chess
 ```
 # Asymmetric variant with one army using pieces that move like knights but attack like other pieces (kniroo and knibis)
 [orda:chess]
