@@ -57,8 +57,8 @@ startFen = nnnnknnn/pppppppp/2p2p2/1pppppp1/8/8/PPPPPPPP/RNBQKBNR w KQ - 0 1
 ```
 
 ### Orda Chess
-# Asymmetric variant with one army using pieces that move like knights but attack like other pieces (kniroo and knibis)
 ```
+# Asymmetric variant with one army using pieces that move like knights but attack like other pieces (kniroo and knibis)
 [orda:chess]
 pieceToCharTable = PNBRQ...H............Kp...q..ah.y.........lk
 centaur = h
