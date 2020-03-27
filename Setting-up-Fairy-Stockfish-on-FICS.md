@@ -16,6 +16,7 @@ sudo apt install autoconf autopoint
 ```
 4. Now you can build xboard with zippy mode:
 ```
+./autogen.sh
 ./configure --enable-zippy
 make
 ```
