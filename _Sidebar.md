@@ -4,6 +4,7 @@
   - [User-defined variants in WinBoard](https://github.com/ianfab/Fairy-Stockfish/wiki/User-defined-variants-in-WinBoard)
   - [Setting it up on FICS](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS)
 - [Compiling Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish)
+- [Understanding the code](https://github.com/ianfab/Fairy-Stockfish/wiki/Understanding-the-code)
 - [Contributing](https://github.com/ianfab/Fairy-Stockfish/wiki/Contributing)
 - [Results](https://github.com/ianfab/Fairy-Stockfish/wiki/Results)
   - [Playing strength](https://github.com/ianfab/Fairy-Stockfish/wiki/Playing-strength)
