@@ -1,17 +1,17 @@
-## Online
-### Pychess-variants
+# Online
+## Pychess-variants
 On [Pychess-variants](https://www.pychess.org/) you can play various chess variants against Fairy-Stockfish, e.g., Xiangqi, Shogi, Makruk, Janggi, and more.
 
-### FICS
+## FICS
 To play bughouse against Fairy-Stockfish on FICS, you need to set up [Fairy-Stockfish with XBoard/Winboard zippy mode](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS).
 
-## GUIs
+# GUIs
 For offline usage, download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases) or [compile it from source](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish) and use it together with one of the GUIs listed below or any other chess variant GUI that is compatible with the supported protocols.
 
-### XBoard/WinBoard
+## XBoard/WinBoard
 Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used in [XBoard/WinBoard](http://hgm.nubati.net). On Windows, it is recommended to use an [up-to-date WinBoard version](http://hgm.nubati.net/WinBoard-AA.zip) that has enlarged buffer size and is able to process long variant lists, since [otherwise WinBoard might crash](http://talkchess.com/forum3/viewtopic.php?f=2&t=72152&start=30#p816859) when loading the engine.
 
-#### Setup steps on Windows
+### Setup steps on Windows
 1. Download the Fairy-Stockfish executable from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
 2. Download [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip) and extract the zip archive.
 3. Open the Winboard folder and double click the winboard.exe.
@@ -19,29 +19,29 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 5. Add one line similar to `"Fairy-SF" -fcp "C:\fairy-stockfish.exe"` (adjust the path to where you put the .exe in step 1). Click on `commit changes` and `OK`.
 6. Click on `Engines`>`Load New 1st Engine...` and double click on Fairy-SF.
 7. Via `File`>`New Variant...` you should now be able to select variants supported by Fairy-Stockfish.
-
-* If the variant you are looking for is not in the list in step 7 (as not all variants are displayed), you can enforce a variant by changing the engine command from step 5. into, e.g., `"Fairy-SF" /variant=minishogi -fcp "C:\fairy-stockfish.exe"` (replace `minishogi` by the variant of choice), then redo step 6. The variant should be loaded automatically.
-* If a user-defined variant uses non-standard castling or promotion, `Test Legality` under `Options`>`General...` might need to be disabled in order to allow the input of such special moves. In XBoard you furthermore need to disable `Show target squares` (not present in Winboard) in that case.
+#### Troubleshooting
+* If the variant you are looking for is not in the list in step 7 (as not all variants are displayed), you can enforce a variant by changing the engine command from step 5 into, e.g., `"Fairy-SF" /variant=minishogi -fcp "C:\fairy-stockfish.exe"` (replace `minishogi` by the variant of choice), then redo step 6. The variant should be loaded automatically.
+* If an engine-defined variant uses custom rules like non-standard castling or promotion, `Test Legality` under `Options`>`General...` might need to be disabled in order to allow the input of such special moves. In XBoard you furthermore need to disable `Show target squares` (not present in Winboard) in that case.
 * In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used. However, unless you have a good reason to use an old version, please consider to download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases), which does not need the adapter.
 
-### Cutechess
+## Cutechess
 [Cutechess](https://github.com/cutechess/cutechess) supports many of the built-in variants supported by Fairy-Stockfish. It is very well suited for playing games (engine/human), but analysis functionality is very limited.
 
 Engines can be added via "Tools>Settings". Select the "Engines" tab, click on "+" and select the engine executable via the "Browse" dialog.
 
-### PyChess
+## PyChess
 [PyChess](https://pychess.github.io/download/) also supports some of the variants, including Crazyhouse, Losers, Giveaway, Three-check, King of the Hill, ASEAN, Makruk, and Sittuyin.
 
-### Shogi GUIs (USI-compatible)
+## Shogi GUIs (USI-compatible)
 Fairy-Stockfish can be used in [gShogi](http://johncheetham.com/projects/gshogi/) and other USI compatible GUIs to play Shogi by adding it as a USI engine. In case of problems make sure in the engine configuration that the options `Protocol` and `UCI_Variant` are set to their defaults for the USI protocol, namely `usi` and `shogi`, respectively, and that you downloaded the large-board version (`fairy-stockfish-largeboard...`).
 
 Fairy-Stockfish also has basic support for byoyomi time controls that are supported by some Shogi GUIs.
 
-### Xiangqi GUIs (UCCI-compatible)
+## Xiangqi GUIs (UCCI-compatible)
 Fairy-Stockfish can be used in Xiangqi GUIs by adding it as a UCCI engine. In case of problems make sure in the engine configuration that the options `Protocol` and `UCI_Variant` are set to their defaults for the UCCI protocol, namely `ucci` and `xiangqi`, respectively, and that you downloaded the large-board version (`fairy-stockfish-largeboard...`).
 
-## CLI & API
-### Command line
+# CLI & API
+## Command line
 Fairy-Stockfish supports the [UCI](http://wbec-ridderkerk.nl/html/UCIProtocol.html), [UCCI](http://www.xqbase.com/protocol/cchess_ucci.htm), [USI](http://hgm.nubati.net/usi.html), and [CECP/XBoard](https://www.gnu.org/software/xboard/engine-intf.html) protocol. A variant can be selected via the `UCI_Variant` option in UCI/UCCI/USI or with the `variant` command in CECP. For variants that are not supported by any GUI, the CECP protocol is the least verbose for manual use via the command line.
 
 E.g., to begin a game of Kyoto shogi after starting Fairy-Stockfish, enter:
@@ -56,5 +56,5 @@ See https://www.gnu.org/software/xboard/engine-intf.html for more info on the CE
 
 
 
-### Python wrapper
-A [python wrapper](https://pypi.org/project/pyffish/) is maintained at  https://github.com/gbtami/Fairy-Stockfish. It can be used to query the engine for legal moves, FEN, etc. from python.
+## Python binding
+A [python binding](https://pypi.org/project/pyffish/) is also maintained in the repository and can be installed via the `setup.py` or as `pyffish` via pip. It can be used to query the engine for legal moves, FEN, etc. from python.
