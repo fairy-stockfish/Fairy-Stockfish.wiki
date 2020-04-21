@@ -1,7 +1,7 @@
-### Setup
+## Setup
 If you have not done already, follow the steps in https://github.com/ianfab/Fairy-Stockfish/wiki/Usage#setup-steps-on-windows to set up Winboard or XBoard together with Fairy-Stockfish.
 
-### Adding variants
+## Adding variants
 1. Download the variants.ini from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
 2. Open variants.ini with a text editor and add the variants you wish from https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration by copying and pasting the code into the variants.ini, or add your own variant configuration in the file.
 3. Now go back to Winboard.
