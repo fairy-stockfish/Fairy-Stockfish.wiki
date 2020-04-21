@@ -6,10 +6,10 @@ On [Pychess-variants](https://www.pychess.org/) you can play various chess varia
 To play bughouse against Fairy-Stockfish on FICS, you need to set up [Fairy-Stockfish with XBoard/Winboard zippy mode](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS).
 
 # GUIs
-For offline usage, download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases) or [compile it from source](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish) and use it together with one of the GUIs listed below or any other chess variant GUI that is compatible with the supported protocols.
+For offline usage of Fairy-Stockfish, download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases) or [compile it from source](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish) and use it together with one of the GUIs listed below or any other chess variant GUI that is compatible with the supported protocols. If you are unsure which version to download, use the most compatible versions [for Windows](https://github.com/ianfab/Fairy-Stockfish/releases/latest/download/fairy-stockfish-largeboard_x86-64.exe) or [for Linux](https://github.com/ianfab/Fairy-Stockfish/releases/latest/download/fairy-stockfish-largeboard_x86-64).
 
 ## XBoard/WinBoard
-Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used in [XBoard/WinBoard](http://hgm.nubati.net). On Windows, it is recommended to use an [up-to-date WinBoard version](http://hgm.nubati.net/WinBoard-AA.zip) that has enlarged buffer size and is able to process long variant lists, since [otherwise WinBoard might crash](http://talkchess.com/forum3/viewtopic.php?f=2&t=72152&start=30#p816859) when loading the engine.
+Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used in [XBoard/WinBoard](http://hgm.nubati.net). On Windows, it is recommended to use an [up-to-date WinBoard version](http://hgm.nubati.net/WinBoard-AA.zip) (as [old versions of Winboard might not work with Fairy-Stockfish]).
 
 ### Setup steps on Windows
 1. Download the Fairy-Stockfish executable from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
@@ -20,8 +20,8 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 6. Click on `Engines`>`Load New 1st Engine...` and double click on Fairy-SF.
 7. Via `File`>`New Variant...` you should now be able to select variants supported by Fairy-Stockfish.
 #### Troubleshooting
-* If the variant you are looking for is not in the list in step 7 (as not all variants are displayed), you can enforce a variant by changing the engine command from step 5 into, e.g., `"Fairy-SF" /variant=minishogi -fcp "C:\fairy-stockfish.exe"` (replace `minishogi` by the variant of choice), then redo step 6. The variant should be loaded automatically.
-* If an engine-defined variant uses custom rules like non-standard castling or promotion, `Test Legality` under `Options`>`General...` might need to be disabled in order to allow the input of such special moves. In XBoard you furthermore need to disable `Show target squares` (not present in Winboard) in that case.
+* **If the variant you are looking for is not in the list in step 7** (as not all variants are displayed), you can enforce a variant by changing the engine command from step 5 into, e.g., `"Fairy-SF" /variant=janggi -fcp "C:\fairy-stockfish.exe"` (replace `janggi` by the variant of choice), then redo step 6. The variant should be loaded automatically.
+* If an engine-defined variant uses special moves like non-standard castling or the like (e.g., Janggi, Shako, etc.), `Test Legality` under `Options`>`General...` needs to be disabled in order to allow the input of such special moves. In XBoard you furthermore need to disable `Show target squares` (not present in Winboard) in that case.
 * In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used. However, unless you have a good reason to use an old version, please consider to download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases), which does not need the adapter.
 
 ### Setup steps on Linux
