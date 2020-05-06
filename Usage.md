@@ -1,6 +1,6 @@
 # Online
-## Pychess-variants
-On [Pychess-variants](https://www.pychess.org/) you can play various chess variants against Fairy-Stockfish, e.g., Xiangqi, Shogi, Makruk, Janggi, and more.
+## Pychess
+On [Pychess](https://www.pychess.org/) you can play various chess variants against Fairy-Stockfish, e.g., Xiangqi, Shogi, Makruk, Janggi, and more.
 
 ## FICS
 To play bughouse against Fairy-Stockfish on FICS, you need to set up [Fairy-Stockfish with XBoard/Winboard zippy mode](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS).
@@ -9,19 +9,19 @@ To play bughouse against Fairy-Stockfish on FICS, you need to set up [Fairy-Stoc
 For offline usage of Fairy-Stockfish, download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases) or [compile it from source](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish) and use it together with one of the GUIs listed below or any other chess variant GUI that is compatible with the supported protocols. If you are unsure which version to download, use the most compatible versions [for Windows](https://github.com/ianfab/Fairy-Stockfish/releases/latest/download/fairy-stockfish-largeboard_x86-64.exe) or [for Linux](https://github.com/ianfab/Fairy-Stockfish/releases/latest/download/fairy-stockfish-largeboard_x86-64).
 
 ## XBoard/WinBoard
-Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used in [XBoard/WinBoard](http://hgm.nubati.net). On Windows, it is recommended to use an [up-to-date WinBoard version](http://hgm.nubati.net/WinBoard-AA.zip) (as [old versions of Winboard might not work with Fairy-Stockfish]).
+Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used in [XBoard/WinBoard](http://hgm.nubati.net). On Windows, it is recommended to use an [up-to-date WinBoard version](http://hgm.nubati.net/WinBoard-AA.zip).
 
 ### Setup steps on Windows
 1. Download the Fairy-Stockfish executable from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
 2. Download [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip) and extract the zip archive.
 3. Open the Winboard folder and double click the winboard.exe.
 4. Click on `Engines`>`Edit Engine List...`
-5. Add one line similar to `"Fairy-SF" -fcp "C:\fairy-stockfish.exe"` (adjust the path to where you put the .exe in step 1). Click on `commit changes` and `OK`.
+5. Add one line similar to `"Fairy-SF" /variant=janggi -fcp "C:\fairy-stockfish.exe"` (adjust the path to where you put the .exe in step 1, and replace `janggi` by the default variant of your choice). Click on `commit changes` and `OK`.
 6. Click on `Engines`>`Load New 1st Engine...` and double click on Fairy-SF.
-7. Via `File`>`New Variant...` you should now be able to select variants supported by Fairy-Stockfish.
+7. The default variant you entered in step 5 should now be loaded automatically.
 #### Troubleshooting
-* **If the variant you are looking for is not in the list in step 7** (as not all variants are displayed), you can enforce a variant by changing the engine command from step 5 into, e.g., `"Fairy-SF" /variant=janggi -fcp "C:\fairy-stockfish.exe"` (replace `janggi` by the variant of choice), then redo step 6. The variant should be loaded automatically.
-* If an engine-defined variant uses special moves like non-standard castling or the like (e.g., Janggi, Shako, etc.), `Test Legality` under `Options`>`General...` needs to be disabled in order to allow the input of such special moves. In XBoard you furthermore need to disable `Show target squares` (not present in Winboard) in that case.
+* You can select other variants via `File`>`New Variant...`, or if the variant you are looking for is not in the list (as not all supported variants are displayed in the list) then you can enforce the variant by changing the default variant in the engine command from step 5 and redoing step 6. If you do this frequently, you can also copy&paste the entry in the variant list and create multiple entries for your favorite variants.
+* In releases up to 11.0, if an engine-defined variant uses special moves like non-standard castling or the like (e.g., Janggi, Shako, etc.), `Test Legality` under `Options`>`General...` needs to be disabled in order to allow the input of such special moves. In XBoard you furthermore need to disable `Show target squares` (not present in Winboard) in that case.
 * In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used. However, unless you have a good reason to use an old version, please consider to download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases), which does not need the adapter.
 
 ### Setup steps on Linux
@@ -30,7 +30,7 @@ See this guide to [compile XBoard on Linux](https://github.com/ianfab/Fairy-Stoc
 ## Cutechess
 [Cutechess](https://github.com/cutechess/cutechess) supports many of the built-in variants supported by Fairy-Stockfish. It is very well suited for playing games (engine/human), but analysis functionality is very limited.
 
-Engines can be added via "Tools>Settings". Select the "Engines" tab, click on "+" and select the engine executable via the "Browse" dialog.
+Engines can be added via `Tools`>`Settings`. Select the `Engines` tab, click on `+` and select the engine executable via the `Browse` dialog.
 
 ## PyChess
 [PyChess](https://pychess.github.io/download/) also supports some of the variants, including Crazyhouse, Losers, Giveaway, Three-check, King of the Hill, ASEAN, Makruk, and Sittuyin.
