@@ -20,9 +20,8 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 6. Click on `Engines`>`Load New 1st Engine...` and double click on Fairy-SF.
 7. The default variant you entered in step 5 should now be loaded automatically.
 #### Troubleshooting
+* If an engine-defined variant uses special moves like, e.g., Janggi, `Test Legality` under `Options`>`General...` needs to be disabled or otherwise Winboard/XBoard might reject some engine moves.
 * You can select other variants via `File`>`New Variant...`, or if the variant you are looking for is not in the list (as not all supported variants are displayed in the list) then you can enforce the variant by changing the default variant in the engine command from step 5 and redoing step 6. If you do this frequently, you can also copy&paste the entry in the variant list and create multiple entries for your favorite variants.
-* In releases up to 11.0, if an engine-defined variant uses special moves like non-standard castling or the like (e.g., Janggi, Shako, etc.), `Test Legality` under `Options`>`General...` needs to be disabled in order to allow the input of such special moves. In XBoard you furthermore need to disable `Show target squares` (not present in Winboard) in that case.
-* In releases up to 10.3, Fairy-Stockfish does not support the XBoard protocol, so a [UCI2WB adapter](https://github.com/ianfab/uci2wb) needs to be used. However, unless you have a good reason to use an old version, please consider to download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases), which does not need the adapter.
 
 ### Setup steps on Linux
 See this guide to [compile XBoard on Linux](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS#linux). You can skip the `--enable-zippy` flag if you do not intend to use XBoard to run an engine on ICS/FICS.
