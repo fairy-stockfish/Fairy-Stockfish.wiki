@@ -16,7 +16,7 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 2. Download [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip) and extract the zip archive.
 3. Open the Winboard folder and double click the winboard.exe.
 4. Click on `Engines`>`Edit Engine List...`
-5. Add one line similar to `"Fairy-SF" /variant=janggi -fcp "C:\fairy-stockfish.exe"` (adjust the path to where you put the .exe in step 1, and replace `janggi` by the default variant of your choice). Click on `commit changes` and `OK`.
+5. Add one line similar to `"Fairy-SF" /variant=janggi -fcp "C:\fairy-stockfish-largeboard_x86-64.exe"` (adjust the path to where you put the .exe in step 1, and replace `janggi` by the default variant of your choice). Click on `commit changes` and `OK`.
 6. Click on `Engines`>`Load New 1st Engine...` and double click on Fairy-SF.
 7. The default variant you entered in step 5 should now be loaded automatically.
 #### Troubleshooting
