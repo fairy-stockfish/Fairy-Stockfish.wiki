@@ -1,6 +1,6 @@
 ## UCI options
 
-The following UCI options are added or changed compared to official Stockfish:
+The following UCI options are added or changed compared to official Stockfish. See the list of [UCI options of official Stockfish](https://github.com/ianfab/Fairy-Stockfish#uci-parameters) for details on other options.
 
   * #### UCI_Variant
     The most important option, since it allows to set the variant that is going to be played.
