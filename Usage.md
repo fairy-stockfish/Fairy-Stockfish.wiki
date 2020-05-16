@@ -20,7 +20,7 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 6. Click on `Engines`>`Load New 1st Engine...` and double click on Fairy-SF.
 7. The default variant you entered in step 5 should now be loaded automatically.
 #### Troubleshooting
-* If an engine-defined variant uses special moves like, e.g., Janggi, `Test Legality` under `Options`>`General...` needs to be disabled or otherwise Winboard/XBoard might reject some engine moves.
+* If an engine-defined variant uses special moves or adjudication like, e.g., Janggi, `Test Legality` under `Options`>`General...` needs to be disabled or otherwise Winboard/XBoard might reject some engine moves or win claims.
 * You can select other variants via `File`>`New Variant...`, or if the variant you are looking for is not in the list (as not all supported variants are displayed in the list) then you can enforce the variant by changing the default variant in the engine command from step 5 and redoing step 6. If you do this frequently, you can also copy&paste the entry in the variant list and create multiple entries for your favorite variants.
 
 ### Setup steps on Linux
