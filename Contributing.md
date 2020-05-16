@@ -7,17 +7,19 @@ If you would like to contribute to this project, there are multiple ways to do s
   * playing strength improvements
   * comments/documentation
   * merging upstream changes (from https://github.com/official-stockfish/Stockfish)
-  * improvement of test environments (e.g., https://github.com/ianfab/fishtest)
+* related projects
+  * distributed test environment: https://github.com/ianfab/fishtest
+  * local testing and tuning: https://github.com/ianfab/fairyfishtest, https://github.com/ianfab/variantfishtest, https://github.com/ianfab/spsa
 * documentation
   * improve/extend wiki
-  * improve readme
+  * add relevant translations to wiki (Korean, Thai, Chinese, Japanese)
 * testing
   * strength compared to other engines
   * compatibility with GUIs
-  * correctness of move generation
   * weaknesses in game-play
 * ideas
   * feature suggestions
   * potential playing strength improvements
 * donating CPU time
   * running workers (local machine or cloud instances) for [multi-variant fishtest](http://www.variantfishtest.org:6543/tests), see https://github.com/ianfab/fishtest/wiki, that is used to test playing strength improvements of the engine and to run regression tests.
+* [donating via paypal](https://paypal.me/FairyStockfish)
