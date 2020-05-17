@@ -12,7 +12,7 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 5. Add one line similar to `"Fairy-SF" /variant=janggi -fcp "C:\fairy-stockfish-largeboard_x86-64.exe"` (adjust the path to where you put the .exe in step 1, and replace `janggi` by the default variant of your choice). Click on `commit changes` and `OK`.
 6. Click on `Engines`>`Load New 1st Engine...` and double click on Fairy-SF.
 7. The default variant you entered in step 5 should now be loaded automatically.
-#### Janggi
+#### Janggi / 장기
 For Janggi there is a [youtube video (스톡피쉬 장기 간편 설치 방법 - 업데이트)](https://www.youtube.com/watch?v=Uw_ZQ-RAb8w) explaining the installation process in Korean, including a description how to replace the fonts of the pieces. If you do not speak Korean, turn on auto-translated subtitles.
 
 #### Troubleshooting
