@@ -1,4 +1,5 @@
 - [Home](https://github.com/ianfab/Fairy-Stockfish/wiki)
+- [FAQ](https://github.com/ianfab/Fairy-Stockfish/wiki/FAQ)
 - [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
   - [Variant configuration](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration)
   - [User-defined variants in WinBoard](https://github.com/ianfab/Fairy-Stockfish/wiki/User-defined-variants-in-WinBoard)
