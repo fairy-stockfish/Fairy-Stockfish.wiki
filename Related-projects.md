@@ -1,0 +1,22 @@
+### Testing
+* Distributed testing: https://github.com/ianfab/fishtest
+* Variant-agnostic local testing: https://github.com/ianfab/variantfishtest
+* Testing for bughouse based on pyffish: https://github.com/ianfab/fairyfishtest
+* Local tuning: https://github.com/ianfab/spsa
+
+### Utilities for testing and development
+* Opening book generator: https://github.com/ianfab/bookgen
+* Opening books: https://github.com/ianfab/books
+* Helper script for code modification: https://github.com/ianfab/fishutils
+
+### Usages of Fairy-Stockfish/pyffish
+* Chess variant server: https://github.com/gbtami/pychess-variants
+* Distributed analysis with Fairy-Stockfish: https://github.com/gbtami/fairyfishnet
+* WASM port of Fairy-Stockfish: https://github.com/ianfab/stockfish.wasm
+
+### Other (specialized) Stockfish variant forks
+* Multi-variant Stockfish (for lichess): https://github.com/ddugovic/Stockfish
+* S-Chess: https://github.com/ianfab/Seirawan-Stockfish
+* Makruk: https://github.com/ianfab/Makruk-Stockfish
+* Shatranj: https://github.com/ianfab/Shatranj-Stockfish
+* Musketeer: https://github.com/ianfab/Musketeer-Stockfish
