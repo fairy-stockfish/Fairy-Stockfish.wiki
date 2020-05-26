@@ -7,9 +7,7 @@ If you would like to contribute to this project, there are multiple ways to do s
   * playing strength improvements
   * comments/documentation
   * merging upstream changes (from https://github.com/official-stockfish/Stockfish)
-* related projects
-  * distributed test environment: https://github.com/ianfab/fishtest
-  * local testing and tuning: https://github.com/ianfab/fairyfishtest, https://github.com/ianfab/variantfishtest, https://github.com/ianfab/spsa
+* related projects, see https://github.com/ianfab/Fairy-Stockfish/wiki/Related-projects
 * documentation
   * improve/extend wiki
   * add relevant translations to wiki (Korean, Thai, Chinese, Japanese)
