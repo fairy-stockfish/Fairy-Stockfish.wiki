@@ -2,7 +2,7 @@
 Fairy-Stockfish outperforms most chess variant engines that are not derived from Stockfish, except for variants where many highly specialized engines exist (e.g., Shogi), and is the strongest engine in a variety of variants such as Makruk, Minishogi, Capablanca chess, etc. Due to the less specialized (more generic) search, evaluation, and move generation code, this fork usually has a slightly lower performance compared to Stockfish forks specialized for certain variants.
 
 ### Chess
-For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (1.5-2x) due to overhead for fairy pieces and variants leads to around 100 Elo weaker performance.
+For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (>2x) due to overhead for fairy pieces and variants leads to >100 Elo weaker performance.
 
 ### Lichess variants
 For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 0-200 Elo below multi-variant Stockfish, but above other variant engines.
@@ -43,7 +43,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | shatranj  | >+400  | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
 | shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatranj  | >+400  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
-| makruk  | [+42.25 +-7.6](http://www.variantfishtest.org:6543/tests/view/5d5bcf546e23db247f6b6514)  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
+| makruk  | [+76.25 +-11.5](http://www.variantfishtest.org:6543/tests/view/5ed024db6e23db36d55f2c62)  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 | makruk  | +300 +-100  | [Bilis v1.0](https://sites.google.com/site/deuteriumengine/files/makruk)  |
 | makruk  | +400 +-100  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
 | makruk  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
