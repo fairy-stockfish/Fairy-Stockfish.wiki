@@ -50,3 +50,11 @@ Code related to position evaluation:
 The search is mostly the same as official Stockfish, but some search techniques are modified or skipped in variants where they do not work well in the way they are used for chess.
 * `search.cpp` is the central place for the tree search algorithm.
 * `movepick.cpp`, `tt.cpp`, and `timeman.cpp` are mostly unchanged compared to official Stockfish, but contain some minor tweaks for variants.
+
+### Tests
+In `tests/perft.sh` some perft data for variants can be found that is used for CI testing.
+
+### Python binding
+Originally started as a [separate fork](https://github.com/gbtami/Fairy-Stockfish), a python binding is now developed as part of the main repository. It can be used as a python chess variant library for move generation, etc., see, e.g., https://github.com/gbtami/pychess-variants and https://github.com/ianfab/fairyfishtest.
+* `pyffish.cpp` contains the python binding code along with a few additional features like SAN/notation generation.
+* `setup.py`/`test.py` (in the root directory) for package installation and testing
