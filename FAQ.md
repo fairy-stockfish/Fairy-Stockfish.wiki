@@ -6,7 +6,7 @@ If you just want to make sure it works, use the `fairy-stockfish-largeboard_x86-
 
 #### What are the correct settings for best performance on my machine?
 
-For playing strength, mainly `Threads`/`Maximum number of CPUs` and `Hash`/`Hash-Table size` (RAM in MB, e.g., 8192 for 8 GB) are relevant. Set them to the maximum available on your hardware for best performance in analysis (but leave some RAM for OS and other programs). For game play, hash can usually be much lower, depending on the time control (the shorter the smaller).
+For playing strength, mainly `Threads`/`cores` (`Maximum number of CPUs` in Winboard) and `Hash`/`memory` (RAM in MB, e.g., 8192 for 8 GB) are relevant. Set them to the maximum available on your hardware for best performance in analysis (but leave some RAM for OS and other programs). For game play, hash can usually be much lower, depending on the time control (the shorter the smaller).
 
 #### Which "Skill Level" should I use?
 
