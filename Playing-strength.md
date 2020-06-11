@@ -39,7 +39,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
 | seirawan  | [-161.49 +-14.4](http://www.variantfishtest.org:6543/tests/view/5d4db8c96e23db34f4206d6e) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
-| shatranj  | [-78.80 +-8.2](http://www.variantfishtest.org:6543/tests/view/5d5bcf626e23db247f6b6516) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+| shatranj  | [-31.70 +-11.9](http://www.variantfishtest.org:6543/tests/view/5eddddff6e23db104fb88aa7) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | shatranj  | >+400  | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
 | shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatranj  | >+400  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
