@@ -1,11 +1,11 @@
 ## Overview
-Fairy-Stockfish outperforms most chess variant engines that are not derived from Stockfish, except for variants where many highly specialized engines exist (e.g., Shogi), and is the strongest engine in a variety of variants such as Makruk, Minishogi, Capablanca chess, etc. Due to the less specialized (more generic) search, evaluation, and move generation code, this fork usually has a slightly lower performance compared to Stockfish forks specialized for certain variants.
+Fairy-Stockfish outperforms most chess variant engines, except for variants where many highly specialized engines exist (e.g., Shogi), and is the strongest engine in a variety of variants such as Janggi, Sittuyin, Capablanca chess, etc.
 
 ### Chess
 For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (>2x) due to overhead for fairy pieces and variants leads to >100 Elo weaker performance.
 
 ### Lichess variants
-For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength usually is 0-200 Elo below multi-variant Stockfish, but above other variant engines.
+For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines.
 
 ### Fairy chess variants
 For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi), except for Shogi and Xiangqi, see below.
@@ -14,10 +14,10 @@ For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), p
 For Janggi the playing strength of Fairy-Stockfish seems to be at least on par with professional players as well as strong engines (such as Janggidosa), see e.g. https://www.youtube.com/playlist?list=PLGeRJ38stD50rcACwiXxsvhfcc9d8saDL.
 
 ### Xiangqi
-Playing strength in Xiangqi is slightly above the level of Elephant Eye and Cyclone 0.55.
+Playing strength in Xiangqi is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level.
 
 ### Shogi
-In shogi, playing strength is above Sjaak II and Shokidoki, but more than 1000 Elo below top engines (such as YaneuraOu or apery using elmo evaluation). Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)) should be around 2500. Compared to human players it should be on the level of a strong amateur to weak professional. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be the strongest available engine, e.g., winning the [11th UEC cup in minishogi](http://minerva.cs.uec.ac.jp/~uec55shogi/wiki.cgi?page=%C2%E811%B2%F3UEC%C7%D5+in+GAT%A3%B5%B8%DE%BE%AD%B4%FD%C2%E7%B2%F1), and is able to practically solve small-sized shogi variants such as dobutsu, micro, and kyoto shogi.
+In shogi, playing strength is more than 1000 Elo below top engines using NN evaluation (such as YaneuraOu or apery using elmo evaluation), since it uses a simple handcrafted evaluation. Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)) should be around 2500. Compared to human players it should be on the top amateur level. In shogi variants (minishogi, euroshogi, etc.), however, it seems to be the strongest available engine, e.g., winning the [11th UEC cup in minishogi](http://minerva.cs.uec.ac.jp/~uec55shogi/wiki.cgi?page=%C2%E811%B2%F3UEC%C7%D5+in+GAT%A3%B5%B8%DE%BE%AD%B4%FD%C2%E7%B2%F1), and is able to practically solve small-sized shogi variants such as dobutsu, micro, and kyoto shogi.
 
 ## Compared to engine opponents
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
@@ -26,13 +26,13 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |  variant | relative elo | reference engine  |
 |---|---|---|
 | chess  | [-120.67 +-13.9](http://www.variantfishtest.org:6543/tests/view/5e88595c6e23db4f73614b85)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| crazyhouse  | [-23.31 +-21.3](http://www.variantfishtest.org:6543/tests/view/5e87abd66e23db4f73614b7c)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| giveaway  | [+632.90 +-62.1](http://www.variantfishtest.org:6543/tests/view/5ee2a0876e23db104fb88ac5)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| 3check  | [-65.02 +-21.5](http://www.variantfishtest.org:6543/tests/view/5e87a7f96e23db4f73614b70)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| king of the hill  | [-91.34 +-20.9](http://www.variantfishtest.org:6543/tests/view/5e8858d86e23db4f73614b81)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| racing kings  | [-177.66 +-19.4](http://www.variantfishtest.org:6543/tests/view/5e87a7ee6e23db4f73614b6e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| horde  | [-353.65 +-33.7](http://www.variantfishtest.org:6543/tests/view/5e88592a6e23db4f73614b83)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| losers  | [+373.18 +-33.6](http://www.variantfishtest.org:6543/tests/view/5ee2b0306e23db104fb88ac9)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | [-115.61 +-22.5](http://www.variantfishtest.org:6543/tests/view/5ee3370a6e23db104fb88acb)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| giveaway  | [+184.42 +-21.7](http://www.variantfishtest.org:6543/tests/view/5ee369a36e23db104fb88aec)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| 3check  | [-98.44 +-22.1](http://www.variantfishtest.org:6543/tests/view/5ee33b036e23db104fb88ad1)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| king of the hill  | [-166.14 +-22.8](http://www.variantfishtest.org:6543/tests/view/5ee33b116e23db104fb88ad3)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| racing kings  | [-85.78 +-17.1](http://www.variantfishtest.org:6543/tests/view/5ee337ab6e23db104fb88acd)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| horde  | [-247.97 +-27.2](http://www.variantfishtest.org:6543/tests/view/5ee369c96e23db104fb88af0)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| losers  | [+24.36 +-20.8](http://www.variantfishtest.org:6543/tests/view/5ee36efb6e23db104fb88af3)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [+515.19 +-50.7](http://www.variantfishtest.org:6543/tests/view/5e87aed16e23db4f73614b7e) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
