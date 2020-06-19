@@ -11,7 +11,7 @@ For the [variants supported by lichess](https://lichess.org/variant) and multi-v
 For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi), except for Shogi and Xiangqi, see below.
 
 ### Janggi
-For Janggi the playing strength of Fairy-Stockfish seems to be at least on par with professional players as well as strong engines (such as Janggidosa), see e.g. https://www.youtube.com/playlist?list=PLGeRJ38stD50rcACwiXxsvhfcc9d8saDL.
+For Janggi the playing strength of Fairy-Stockfish seems to be at least on par with professional players as well as strong engines (such as Janggidosa), see e.g. https://www.youtube.com/playlist?list=PLGE6rVolMRXZwprT9CQYz3CAvU2Y5zNnj.
 
 ### Xiangqi
 Playing strength in Xiangqi is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level.
