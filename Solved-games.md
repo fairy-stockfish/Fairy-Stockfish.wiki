@@ -5,6 +5,7 @@ This page gives an overview over games Fairy-Stockfish can practically solve (wi
 - Pawns-only chess: White wins with 1.b4/c4/f4/g4
 - Gardner's minichess: Draw
 - 3check-crazyhouse: White wins with 1.e3
+- Othello 4x4: Second player wins
 
 
 ### Dobutsu shogi
@@ -117,4 +118,20 @@ info depth 49 seldepth 11 multipv 17 score mate -5 nodes 14139664896 nps 791650 
 info depth 49 seldepth 11 multipv 18 score mate -5 nodes 14139664896 nps 791650 hashfull 1000 tbhits 0 time 17860986 pv d7d6 d1h5 g7g6 h5d5 e7e6 d5e6 f7e6 f1b5 c8d7 b5d7
 info depth 49 seldepth 7 multipv 19 score mate -3 nodes 14139664896 nps 791650 hashfull 1000 tbhits 0 time 17860986 pv f7f5 d1h5 g7g6 h5g6 h7g6 P@f7
 info depth 49 seldepth 7 multipv 20 score mate -3 nodes 14139664896 nps 791650 hashfull 1000 tbhits 0 time 17860986 pv f7f6 d1h5 g7g6 h5g6 h7g6 P@f7
+```
+
+### Othello 4x4
+```
+load variants.ini
+setoption name multipv value 4
+setoption name UCI_Variant value othello4
+position startpos
+go depth 245
+```
+
+```
+info depth 245 seldepth 15 multipv 1 score mate -7 nodes 320765 nps 654622 tbhits 0 time 490 pv P@a3 P@a4 P@b4 P@a2 P@b1 P@c4 P@d4 P@d3 P@d2 P@a1 b1b1 P@c1 d2d2 a1a1
+info depth 245 seldepth 15 multipv 2 score mate -7 nodes 320765 nps 654622 tbhits 0 time 490 pv P@b4 P@a4 P@a3 P@a2 P@b1 P@c4 P@d4 P@d3 P@d2 P@a1 b1b1 P@c1 d2d2 a1a1
+info depth 245 seldepth 15 multipv 3 score mate -7 nodes 320765 nps 654622 tbhits 0 time 490 pv P@d2 P@d1 P@c1 P@b1 P@a2 P@d3 P@d4 P@c4 P@b4 P@a1 a2a2 P@a3 b4b4 a1a1
+info depth 245 seldepth 15 multipv 4 score mate -7 nodes 320765 nps 654622 tbhits 0 time 490 pv P@c1 P@d1 P@d2 P@b1 P@a2 P@d3 P@d4 P@c4 P@b4 P@a1 a2a2 P@a3 b4b4 a1a1
 ```
