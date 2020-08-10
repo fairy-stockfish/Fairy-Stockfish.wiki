@@ -2,6 +2,7 @@ This page gives an overview over games Fairy-Stockfish can practically solve (wi
 
 - Dobutsu shogi: Gote wins
 - Dobutsu shogi without promotion rule: Draw
+- Kyoto shogi: Sente wins with 1. P14 (=e1e2+)
 - Pawns-only chess: White wins with 1.b4/c4/f4/g4
 - Gardner's minichess: Draw
 - 3check-crazyhouse: White wins with 1.e3
@@ -39,6 +40,31 @@ info depth 90 seldepth 52 multipv 1 score cp 0 nodes 2745548262 nps 965315 hashf
 info depth 90 seldepth 52 multipv 2 score cp 0 nodes 2745548262 nps 965315 hashfull 244 tbhits 0 time 2844199 pv b1c2 b3b2 a1b2 c4b3 c2b1 a4a3 C@a1 b4a4 c1c2 b3c2 b1c2 G@b3 b2c3 C@c4 c3b2 a4b4 E@a2 c4c3 c2c1 b3b2 c1b2 E@b3 b2b1 b3a4 G@b2 b4c4 b1c1 a4b3 a2b3 a3b3 b2b3 c4b3 G@b2 b3c4 E@b3 c4b4 c1b1 G@a3 b3a2 b4c4 b1c1 E@a4 c1b1 a4b3 b2b3 a3b3 a2b3 c4b3 G@b2 b3b4 E@b3
 info depth 90 seldepth 50 multipv 3 score cp 0 nodes 2745548262 nps 965315 hashfull 244 tbhits 0 time 2844199 pv b2b3 c4b3 a1b2 a4a3 C@a1 b4a4 c1c2 b3c2 b1c2 G@b3 b2c3 C@c4 c3b2 a4b4 E@a2 c4c3 c2c1 b3b2 c1b2 E@b3 b2b1 b3a4 G@b2 b4c4 b1c1 a4b3 a2b3 a3b3 b2b3 c4b3 G@b2 b3c4 E@b3 c4b4 c1b1 G@a3 b3a2 b4c4 b1c1 E@a4 c1b1 a4b3 b2b3 a3b3 a2b3 c4b3 G@b2 b3b4 E@b3
 info depth 90 seldepth 59 multipv 4 score cp 0 nodes 2745548262 nps 965315 hashfull 244 tbhits 0 time 2844199 pv c1c2 a4a3 c2c1 b3b2 a1b2 c4b3 C@a1 b4a4 c1c2 b3c2 b1c2 G@b3 b2c3 C@c4 c3b2 a4b4 E@a2 c4c3 c2c1 b3b2 c1b2 E@b3 b2b1 b3a4 G@b2 b4c4 b1c1 a4b3 a2b3 a3b3 b2b3 c4b3 G@b2 b3c4 E@b3 c4b4 c1b1 G@a3 b3a2 b4c4 b1c1 E@a4 c1b1 a4b3 b2b3 a3b3 a2b3 c4b3 G@b2 b3a4 E@b3 a4b4 b1c1 G@a3 b3a2 b4c4 c1b1 E@b3
+```
+
+### Kyoto shogi
+```
+setoption name Threads value 36
+setoption name hash value 65536
+setoption name multipv value 50
+setoption name UCI_Variant value kyotoshogi
+position startpos moves e1e2+
+go infinite
+```
+
+```
+info depth 57 seldepth 95 multipv 1 score mate -47 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv e5d4- b1c2+ d5c4+ a1b1- c4d3- b1b3+ a5a4+ b3a4- d3c4+ +P@e4 c5b4 e4d4- b4c3 d4d5+ c4d5- +L@b3 c3d4 d1e1- +P@a1 c1d2 b5c4- b3c4- d4c4 e1d3+ c4b4 +N@b3 b4c5 d2c3 a1a4- c3d2 +L@a3 d2d1 L@b5 b3c3- d5c4+ c2a4- a3a4- +P@e5 c5b4 c3b5+ c4b5- e5b5- +S@b3 S@c2 b3c2- e2c2- S@b2 +S@c3 b4a3 c3b2- a3b2 +S@c3 b2b1 +L@b2 b1a1 b2a3- +N@b2 a3a4+ S@b3 +L@c1 b3c2+ c1c2- a1a2 c3b2- a2b2 +S@d4 b2a2 +N@b2 a2a1 c2c4+ +S@e5 d4e5- a1b2 e5d4+ b2b1 +S@c2 b1a2
+info depth 57 seldepth 79 multipv 2 score mate -39 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv e5e4- e2c2- d5d4+ b1b2+ e4e3+ b2d4- c5d4 a1a2- S@b4 +S@a1 d4c4 c1b1 a5a4+ a2a4+ b5a4- d1c1- L@a3 +P@d4 c4c5 d4b4- a3a1+ b1a1 S@b2 a1a2 b2c1+ c2c3+ +N@c4 c3c4- c5c4 +S@b3 c4d4 +L@c4 d4d3 +N@c2 d3e2 c2c1- +P@d2 a2a3 a4b2+ S@d1 d2d1- a3b2 e2e1 +N@d3 e3d3- c1d3+ N@e5 b3d1- e5d3+ +P@e4 +S@e3 e4e3- e1d1 +L@c1 d1e1 e3e4+ +S@e2 S@d1 +N@e3 d1e2+ e3e2- S@d1 +S@a4 d1e2+ d3e2- e4e2- S@d2 c1d2- a4b3- b2b3 e1d2 +S@c3 d2d1 +S@c2 d1e2 +N@d1 e2e3 c3d2-
+info depth 57 seldepth 75 multipv 3 score mate -37 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv d5d4+ a1b2- d4b2- b1b2+ e5d5- d1c2- +L@d3 +S@b3 a5a4+ b3a4- b5a4- +P@a5 c5c4 a5a4- d3c2- e2c2- d5d2+ c1b1 c4d3 c2c3+ d3e2 +N@c1 d2c1- b2c1- +S@e4 b1a2 +N@d3 +L@e3 e2e3 +L@d2 e3d4 c3d3- e4d3- c1b2+ d4c5 a4a5+ L@b5 N@b3 c5d5 d2d3- d5e4 d3d4+ e4e3 a5b5- e3e2 +S@d3 e2e1 +L@e2 e1d1 a2a3 +P@d2 e2d2- d1d2 +P@e2 d2d1 b2c3- d1c1 c3d2+ c1d1 b3c5+ +L@a5 d2a5- +N@c3 +L@e1 d1c1 a5b4+ c3d3- b4d2- c1b1 d2d3+ +S@c2 d3c2- b1a1 +S@b2
+info depth 56 seldepth 65 multipv 4 score mate -32 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv a5a4+ a1b2- e5e4- b2b5+ c5b5 N@c3 b5c5 c3d5+ c5d5 e2e4- +N@c3 L@d2 d5c4 d1c2- c3d2- e4e5+ L@b3 +S@d5 c4c3 d5b3- c3b3 +L@b2 b3c4 b2a2- +S@c3 a2a4+ c3e5- +P@e3 +L@d3 c2b4+ c4d4 e3d3- d4d3 b1c2+ d3e3 L@e1 +P@e2 e1e2+ e3e2 c2d1- e2d3 +P@b3 d3e4 d1c2+ e4d5 c1d2 +P@d4 b3d3- d4b4- +N@d4 e5d4+ d3d4+ d5c5 a4b4- +L@c3 d2c3 N@d5 c3b3 d5c3+ b3c3 +N@c4 d4c4- c5d5 S@d4
+info depth 56 seldepth 25 multipv 5 score mate -12 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv c5c4 e2e5- a5a4+ a1a2- a4a2- b1a2+ c4c5 d1c2- +L@d3 +L@d2 d3c2- d2c2- d5c4+ c2c4+ b5c4- a2c4- c5c4 N@d2 c4b5 S@c4 b5a5 +L@b5 a5a4 +P@a5
+info depth 56 seldepth 25 multipv 6 score mate -12 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv b5c4- a1a2- e5d4- a2a5+ c5b4 +P@a4 b4c3 a4c4- c3c4 d1c2- +P@a1 c1b2 c4d3 +N@e3 d3c4 b2a1 d4d2+ a1b2 d2c2- b1a2+ +N@b3 a2b3- c4c5 +P@b5
+info depth 56 seldepth 23 multipv 7 score mate -11 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv d5c4+ e2e5- c4b3- a1b2- b3b2+ b1b2+ a5a4+ d1c2- +L@d3 +L@c3 d3c2- c1c2 +N@d4 c3d4- a4d4- b2d4- c5d4 +S@c3 d4e4 +P@d4 e4e5 +L@e4
+info depth 56 seldepth 23 multipv 8 score mate -11 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv b5b4- e2e5- a5a4+ a1b2- c5c4 +L@b3 c4c5 b3a4- d5d4+ b2b4+ c5b4 d1c2- b4c5 +P@b5 c5c4 c2b4+ c4d3 +N@d2 d3e4 b1c2+ +L@d3 c2d3-
+info depth 56 seldepth 21 multipv 9 score mate -10 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv d5e4+ b1b2+ a5a4+ b2e5- c5d5 d1d2- e4d3- a1b1- d3d2+ c1d2 b5c4- d2c3 +N@d3 c3d3 c4d2+ d3d2 d5c5 +L@b5 c5d5 +N@c5
+info depth 56 seldepth 21 multipv 10 score mate -10 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv c5b4 a1b2- b4c5 e2e5- a5a4+ d1c2- d5e4+ b1a2+ e4c2- c1c2 +N@b3 a2b3- c5d4 +L@d3 d4c5 S@b4 b5b4- b3b4+ a4b4- +N@c4
+info depth 56 seldepth 21 multipv 11 score mate -10 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv b5a4- e2e5- c5d4 c1d2 d4e5 d1c2- +P@c4 +L@d3 c4c2- b1c2+ +N@d4 +P@b5 d4d3- c2d3- +L@c5 b5c5- a4b2+ L@e1 d5e4+ e1e4+
+info depth 56 seldepth 19 multipv 12 score mate -9 nodes 769453143010 nps 11937882 hashfull 1000 tbhits 0 time 64454742 pv c5d4 b1b2+ d4c4 b2e5- a5a4+ a1b1- b5b4- c1d2 c4c5 d2c3 d5c4+ e5d4+ c5b5 L@a3 c4e2- b1b4+ a4b4- +N@a4
 ```
 
 ### Pawns-only chess
