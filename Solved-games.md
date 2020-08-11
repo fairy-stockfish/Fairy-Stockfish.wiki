@@ -2,7 +2,8 @@ This page gives an overview over games Fairy-Stockfish can practically solve (wi
 
 - Dobutsu shogi: Gote wins
 - Dobutsu shogi without promotion rule: Draw
-- Kyoto shogi: Sente wins with 1. P14 (=e1e2+)
+- Micro shogi: Sente wins with 1.G34 (=b1b2), all other moves lose
+- Kyoto shogi: Sente wins with 1.P14 (=e1e2+)
 - Pawns-only chess: White wins with 1.b4/c4/f4/g4
 - Gardner's minichess: Draw
 - 3check-crazyhouse: White wins with 1.e3
@@ -40,6 +41,28 @@ info depth 90 seldepth 52 multipv 1 score cp 0 nodes 2745548262 nps 965315 hashf
 info depth 90 seldepth 52 multipv 2 score cp 0 nodes 2745548262 nps 965315 hashfull 244 tbhits 0 time 2844199 pv b1c2 b3b2 a1b2 c4b3 c2b1 a4a3 C@a1 b4a4 c1c2 b3c2 b1c2 G@b3 b2c3 C@c4 c3b2 a4b4 E@a2 c4c3 c2c1 b3b2 c1b2 E@b3 b2b1 b3a4 G@b2 b4c4 b1c1 a4b3 a2b3 a3b3 b2b3 c4b3 G@b2 b3c4 E@b3 c4b4 c1b1 G@a3 b3a2 b4c4 b1c1 E@a4 c1b1 a4b3 b2b3 a3b3 a2b3 c4b3 G@b2 b3b4 E@b3
 info depth 90 seldepth 50 multipv 3 score cp 0 nodes 2745548262 nps 965315 hashfull 244 tbhits 0 time 2844199 pv b2b3 c4b3 a1b2 a4a3 C@a1 b4a4 c1c2 b3c2 b1c2 G@b3 b2c3 C@c4 c3b2 a4b4 E@a2 c4c3 c2c1 b3b2 c1b2 E@b3 b2b1 b3a4 G@b2 b4c4 b1c1 a4b3 a2b3 a3b3 b2b3 c4b3 G@b2 b3c4 E@b3 c4b4 c1b1 G@a3 b3a2 b4c4 b1c1 E@a4 c1b1 a4b3 b2b3 a3b3 a2b3 c4b3 G@b2 b3b4 E@b3
 info depth 90 seldepth 59 multipv 4 score cp 0 nodes 2745548262 nps 965315 hashfull 244 tbhits 0 time 2844199 pv c1c2 a4a3 c2c1 b3b2 a1b2 c4b3 C@a1 b4a4 c1c2 b3c2 b1c2 G@b3 b2c3 C@c4 c3b2 a4b4 E@a2 c4c3 c2c1 b3b2 c1b2 E@b3 b2b1 b3a4 G@b2 b4c4 b1c1 a4b3 a2b3 a3b3 b2b3 c4b3 G@b2 b3c4 E@b3 c4b4 c1b1 G@a3 b3a2 b4c4 b1c1 E@a4 c1b1 a4b3 b2b3 a3b3 a2b3 c4b3 G@b2 b3a4 E@b3 a4b4 b1c1 G@a3 b3a2 b4c4 c1b1 E@b3
+```
+
+### Micro shogi
+```
+setoption name Threads value 36
+setoption name hash value 65536
+setoption name multipv value 50
+setoption name UCI_Variant value micro
+position startpos moves b1b2
+go infinite
+```
+
+```
+info depth 73 seldepth 85 multipv 1 score mate -42 nodes 245065325179 nps 13798604 hashfull 931 tbhits 0 time 17760153 pv d5d4 b2c2 c5c4 c1b2 d4c5 b2c3 c4c3- c2c3- c5b4 c3c2 B@b3 a1b2 b3c2+ d1c2 b5c4 c2d1 c4d5 B@d3 R@c4 d3b1 a5b5 b1a2 a4a3 a2b1 c4d4 b1c2 d5a2 R@d3 d4c4 d3d5 b4c5 c2d3 b5b4 d3c4+ a2c4+ d5c5+ B@b3 b2b3- c4b3- d1c1 b4c5 +B@c3 +R@c4 +L@d4 c5b5 c3b3- c4b3- +B@c2 +B@b1 c1d1 L@c4 R@c5 b5b4 c5c4+ b4c4 c2b3- c4b3 +L@c2 b3a2 c2b1- B@a4 B@c2 a4c2+ d1c2 R@c4 +R@c3 c4d4+ c3d4- L@c5 R@c4 +B@c3 c2c3 c5c4+ d4c4+ R@c1 B@c2 c1c2+ c3c2 B@d1 c2d1 a2b1 B@c2 b1a1 +B@b1
+info depth 73 seldepth 85 multipv 2 score mate -42 nodes 245065325179 nps 13798604 hashfull 931 tbhits 0 time 17760153 pv c5b4 b2c2 d5d4 c1b2 d4c5 b2c3 b4c3- c2c3- c5b4 c3c2 B@b3 a1b2 b3c2+ d1c2 b5c4 c2d1 c4d5 B@d3 R@c4 d3b1 a5b5 b1a2 a4a3 a2b1 c4d4 b1c2 d5a2 R@d3 d4c4 d3d5 b4c5 c2d3 b5b4 d3c4+ a2c4+ d5c5+ B@b3 b2b3- c4b3- d1c1 b4c5 +B@c3 +R@c4 +L@d4 c5b5 c3b3- c4b3- +B@c2 +B@b1 c1d1 L@c4 R@c5 b5b4 c5c4+ b4c4 c2b3- c4b3 +L@c2 b3a2 c2b1- B@a4 B@c2 a4c2+ d1c2 R@c4 +R@c3 c4d4+ c3d4- L@c5 R@c4 +B@c3 c2c3 c5c4+ d4c4+ R@c1 B@c2 c1c2+ c3c2 B@d1 c2d1 a2b1 B@c2 b1a1 +B@b1
+info depth 73 seldepth 77 multipv 3 score mate -38 nodes 245065325179 nps 13798604 hashfull 931 tbhits 0 time 17760153 pv c5c4 a1a2 d5d4 a2b3 c4c5 b2c2 b5c4 c1b2 c4b3+ c2b3- +L@b4 d2d3 b4b3- B@d2 a5b5 b2d4+ R@b1 L@c1 b1c1+ d2c1+ c5d4- d3d4+ L@c5 c1c2 c5c2+ d1c2 +B@c4 +R@d2 +B@b2 c2d1 b5b4 +L@d3 c4c5 R@c3 c5b5 d3c2 b4a3 c2b3- b5c4 c3c4+ b2b3- L@c2 b3a2 c4b5 a3b2 b5b4 a4a3 +B@c1 b2a1 d2c3 +L@b2 c1b2- a1b2 +L@c1 b2b1 b4b3 b1a1 b3a3- a1b1 a3b3 b1a1 c3b4 +B@b1 P@d2 a2b3+ b4b3- R@a2 B@c3 b1b2 b3b2+ a2b2+ +B@b1 a1b1 c3b2+ b1a1 +R@b1
+info depth 72 seldepth 63 multipv 4 score mate -31 nodes 245065325179 nps 13798604 hashfull 931 tbhits 0 time 17760153 pv a5b4 a1a2 b5c4 a2b1 d5d4 b2c2 d4c3 c2c3- b4c3 b1c2 c3b4 L@b1 b4a5 c1b2 R@a3 b2a3+ a4a3+ b1b2 B@d4 c2b3 c4b3+ b2b3+ +L@a4 b3a4- a5a4 B@c2 +L@b3 c2b3+ a4b3 R@d3 b3a2 +L@b3 a2b1 b3c2 b1a1 d3d4+ c5d4- B@c3 +R@b2 c3b2+ a1b2 +L@c3 b2a1 R@c1 +B@b1 c1b1+ a3b1- c3d4- +B@b2 R@a3 R@a2 a3a2+ a1a2 R@a4 +R@a3 a4a3+ a2a3 B@c5 a3a4 +R@a3 a4a5 a3b4
+info depth 72 seldepth 47 multipv 5 score mate -23 nodes 245065325179 nps 13798604 hashfull 931 tbhits 0 time 17760153 pv d5c4 b2c2 a5b4 a1a2 c5d4 c1b2 d4d5 d1c1 b4a5 c1b1 a5b4 a2b3 b4a5 b2a1 d5c5 a1c3 c4c3- c2c3- B@b4 c3c5+ b4c5+ L@b2 +R@c3 R@c2 c3c2- b3c2- R@d1 +R@c1 d1c1+ b1c1 a4a3 c2c5+ R@c3 B@c2 c3c5+ b2b5+ +L@b2 c1d1 a5b5 B@d3 c5c4 d3c4+ b5c4 +R@b3 c4d5 +R@c4
+info depth 72 seldepth 47 multipv 6 score mate -23 nodes 245065325179 nps 13798604 hashfull 931 tbhits 0 time 17760153 pv c5d4 b2c2 d5c4 c1b2 d4d5 a1a2 d5c5 d1c1 a5b4 c1b1 b4a5 b2a1 c5d5 a2b3 d5c5 a1c3 c4c3- c2c3- B@b4 c3c5+ b4c5+ L@b2 +R@c3 R@c2 c3c2- b3c2- R@d1 +R@c1 d1c1+ b1c1 a4a3 c2c5+ R@c3 B@c2 c3c5+ b2b5+ +L@b2 c1d1 a5b5 B@d3 c5c4 d3c4+ b5c4 +R@b3 c4d5 +R@c4
+info depth 72 seldepth 43 multipv 7 score mate -21 nodes 245065325179 nps 13798604 hashfull 931 tbhits 0 time 17760153 pv b5c4 b2c2 d5d4 c1b2 c4b5 a1a2 b5c4 b2d4+ c5d4- c2c3 +B@c5 L@b3 c4b3+ a2b3- L@b4 d2d3 d4c4 c3c4- c5c4- b3b4+ a5b4 R@b1 +R@b3 +L@c2 +L@b2 b1b2+ b3b2- B@c3 b4c5 c3b2+ R@a1 d1d2 a1a3 b2a3- a4a3+ +R@b4 c5b4 c2c3 b4b3 +L@b2 b3a2 R@a1
+info depth 72 seldepth 21 multipv 8 score mate -10 nodes 245065325179 nps 13798604 hashfull 931 tbhits 0 time 17760153 pv a4a3 b2a3- b5a4 +P@b3 a5b4 a3a4+ b4a4 b3c5- R@b1 a1b2 b1c1+ d1c1 +B@b3 b2b3- a4b3 +B@b2 b3b4 B@c3 b4c5 +R@b4
+info depth 72 seldepth 11 multipv 9 score mate -5 nodes 245065325179 nps 13798604 hashfull 931 tbhits 0 time 17760153 pv b5d3 d2d3+ a5b5 c1d2 b5c4 d3c5- c4c5 +B@b4 c5d4 +R@c3
 ```
 
 ### Kyoto shogi
