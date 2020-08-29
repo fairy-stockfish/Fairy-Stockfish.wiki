@@ -71,3 +71,15 @@ flagPiece = k
 whiteFlag = *8
 blackFlag = *1
 ```
+
+
+### Gemini
+```
+# This variant is similar to Capablanca Chess, but with two archbishops and no chancellor piece.
+[gemini:janus]
+startFen = rnbaqkabnr/pppppppppp/10/10/10/10/PPPPPPPPPP/RNBAQKABNR w KQkq - 0 1
+archbishop = a
+pieceToCharTable = PNBRQ............A...Kpnbrq............a...k
+castlingKingsideFile = i  
+castlingQueensideFile = c
+```
