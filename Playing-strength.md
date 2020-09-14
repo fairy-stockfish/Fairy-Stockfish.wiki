@@ -36,9 +36,9 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | losers  | [+24.36 +-20.8](http://www.variantfishtest.org:6543/tests/view/5ee36efb6e23db104fb88af3)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [+515.19 +-50.7](http://www.variantfishtest.org:6543/tests/view/5e87aed16e23db4f73614b7e) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| seirawan  | [-152.60 +-20.5](http://www.variantfishtest.org:6543/tests/view/5ee1f7996e23db104fb88ab1) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
-| shatranj  | [-31.70 +-11.9](http://www.variantfishtest.org:6543/tests/view/5eddddff6e23db104fb88aa7) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
-| makruk  | [+76.25 +-11.5](http://www.variantfishtest.org:6543/tests/view/5ed024db6e23db36d55f2c62)  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
+| seirawan  | [-109.83 +-19.4](http://www.variantfishtest.org:6543/tests/view/5f5d0de36e23db221d9e9177) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
+| shatranj  | [-0.69 +-12.4](http://www.variantfishtest.org:6543/tests/view/5f5d0d936e23db221d9e9175) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+| makruk  | [+230.16 +-16.7](http://www.variantfishtest.org:6543/tests/view/5f5d0def6e23db221d9e9179)  | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 |   |   |   |
 | makruk  | +300 +-100  | [Bilis v1.0](https://sites.google.com/site/deuteriumengine/files/makruk)  |
 | makruk  | +400 +-100  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
