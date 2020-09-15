@@ -7,7 +7,7 @@ You can either provide the configuration file at startup, e.g., `./stockfish loa
 This is a collection of variant configurations that can be copied into a variants.ini. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
 
 ### Grand-house chess
-```
+```ini
 # Hybrid variant of Grand-chess and crazyhouse, using Grand-chess as a template
 [grandhouse:grand]
 startFen = r8r/1nbqkcabn1/pppppppppp/10/10/10/10/PPPPPPPPPP/1NBQKCABN1/R8R[] w - - 0 1
@@ -17,7 +17,7 @@ capturesToHand = true
 
 ### Checkmateless chess
 https://lichess.org/forum/team-variant-testers/checkmateless-chess
-```
+```ini
 [checkmateless:chess]
 checking = false
 stalemateValue = loss
@@ -25,7 +25,7 @@ stalemateValue = loss
 
 ### Sixth-rank chess
 https://lichess.org/forum/team-variant-testers/sixth-rank-chess
-```
+```ini
 [sixthrank:chess]
 flagPiece = p
 whiteFlag = *6
@@ -34,7 +34,7 @@ blackFlag = *3
 
 ### Fullmoon chess
 https://lichess.org/forum/team-variant-testers/fullmoon-chess-variant
-```
+```ini
 [fullmoon:chess]
 pieceToCharTable = PNBRQ..AC............Kpnbrq..ac............k
 archbishop = a
@@ -51,13 +51,13 @@ stalemateValue = loss
 
 ### Weak!
 https://www.chessvariants.com/unequal.dir/weak.html
-```
+```ini
 [weak:chess]
 startFen = nnnnknnn/pppppppp/2p2p2/1pppppp1/8/8/PPPPPPPP/RNBQKBNR w KQ - 0 1
 ```
 
 ### Orda chess
-```
+```ini
 # Asymmetric variant with one army using pieces that move like knights but attack like other pieces (kniroo and knibis)
 [orda:chess]
 pieceToCharTable = PNBRQ...H............Kp...q..ah.y.........lk
@@ -74,7 +74,7 @@ blackFlag = *1
 
 
 ### Gemini
-```
+```ini
 # This variant is similar to Capablanca Chess, but with two archbishops and no chancellor piece.
 [gemini:janus]
 startFen = rnbaqkabnr/pppppppppp/10/10/10/10/PPPPPPPPPP/RNBAQKABNR w KQkq - 0 1
@@ -86,7 +86,7 @@ castlingQueensideFile = c
 
 ### Crowded Xiangqi
 https://yawnoc.github.io/crowded-xiangqi
-```
+```ini
 # Chinese Chess on half the board (5 × 9 intersections)
 [crowdedxiangqi:xiangqi]
 maxRank = 5
