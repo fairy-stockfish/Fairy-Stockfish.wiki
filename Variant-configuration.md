@@ -83,3 +83,16 @@ pieceToCharTable = PNBRQ............A...Kpnbrq............a...k
 castlingKingsideFile = i  
 castlingQueensideFile = c
 ```
+
+### Crowded Xiangqi
+https://yawnoc.github.io/crowded-xiangqi
+```
+# Chinese Chess on half the board (5 × 9 intersections)
+[crowdedxiangqi:xiangqi]
+maxRank = 5
+startFen = rnbakabnr/pcp1p1pcp/9/PCP1P1PCP/RNBAKABNR w - - 0 1
+mobilityRegionBlackKing = d3 e3 f3 d4 e4 f4 d5 e5 f5
+mobilityRegionBlackFers = d3 e3 f3 d4 e4 f4 d5 e5 f5
+mobilityRegionBlackElephant = *1 *2 *3 *4 *5
+soldierPromotionRank = 4
+```
