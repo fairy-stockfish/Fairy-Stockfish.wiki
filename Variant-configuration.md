@@ -4,16 +4,7 @@ User-defined variants can be added via an INI-style configuration file and be lo
 You can either provide the configuration file at startup, e.g., `./stockfish load variants.ini`, or you can load it at runtime by setting the `VariantPath` UCI option to the path of your configuration file. In order to validate your variants.ini, run `./stockfish check variants.ini` on the command line, which should point you to potentially problematic parts of your configuration.
 
 ## Variant configuration collection
-This is a collection of variant configurations that can be copied into a variants.ini. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
-
-### Grand-house chess
-```ini
-# Hybrid variant of Grand-chess and crazyhouse, using Grand-chess as a template
-[grandhouse:grand]
-startFen = r8r/1nbqkcabn1/pppppppppp/10/10/10/10/PPPPPPPPPP/1NBQKCABN1/R8R[] w - - 0 1
-pieceDrops = true
-capturesToHand = true
-```
+This is a collection of user-defined variant configurations that can be copied into a variants.ini. See the default [variants.ini](https://github.com/ianfab/Fairy-Stockfish/blob/master/src/variants.ini) for more examples. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
 
 ### Checkmateless chess
 https://lichess.org/forum/team-variant-testers/checkmateless-chess
@@ -47,41 +38,6 @@ blackDropRegion = *8
 castling = false
 doubleStep = false
 stalemateValue = loss
-```
-
-### Weak!
-https://www.chessvariants.com/unequal.dir/weak.html
-```ini
-[weak:chess]
-startFen = nnnnknnn/pppppppp/2p2p2/1pppppp1/8/8/PPPPPPPP/RNBQKBNR w KQ - 0 1
-```
-
-### Orda chess
-```ini
-# Asymmetric variant with one army using pieces that move like knights but attack like other pieces (kniroo and knibis)
-[orda:chess]
-pieceToCharTable = PNBRQ...H............Kp...q..ah.y.........lk
-centaur = h
-knibis = a
-kniroo = l
-silver = y
-promotionPieceTypes = qh
-startFen = lhaykahl/8/pppppppp/8/8/8/PPPPPPPP/RNBQKBNR w KQ - 0 1
-flagPiece = k
-whiteFlag = *8
-blackFlag = *1
-```
-
-
-### Gemini
-```ini
-# This variant is similar to Capablanca Chess, but with two archbishops and no chancellor piece.
-[gemini:janus]
-startFen = rnbaqkabnr/pppppppppp/10/10/10/10/PPPPPPPPPP/RNBAQKABNR w KQkq - 0 1
-archbishop = a
-pieceToCharTable = PNBRQ............A...Kpnbrq............a...k
-castlingKingsideFile = i  
-castlingQueensideFile = c
 ```
 
 ### Crowded Xiangqi
