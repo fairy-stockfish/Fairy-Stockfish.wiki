@@ -26,14 +26,14 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 |  variant | relative elo | reference engine  |
 |---|---|---|
 | chess  | [-120.67 +-13.9](http://www.variantfishtest.org:6543/tests/view/5e88595c6e23db4f73614b85)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| crazyhouse  | [-115.61 +-22.5](http://www.variantfishtest.org:6543/tests/view/5ee3370a6e23db104fb88acb)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| giveaway  | [+184.42 +-21.7](http://www.variantfishtest.org:6543/tests/view/5ee369a36e23db104fb88aec)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | [-114.45 +-22.5](http://www.variantfishtest.org:6543/tests/view/5f8fec306e23db221d9e932b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| giveaway  | [+106.39 +-20.5](http://www.variantfishtest.org:6543/tests/view/5f8fec256e23db221d9e9329)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [-98.44 +-22.1](http://www.variantfishtest.org:6543/tests/view/5ee33b036e23db104fb88ad1)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-166.66 +-22.6](http://www.variantfishtest.org:6543/tests/view/5ee33b116e23db104fb88ad3)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| racing kings  | [-85.78 +-17.1](http://www.variantfishtest.org:6543/tests/view/5ee337ab6e23db104fb88acd)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| racing kings  | [-81.37 +-17.4](http://www.variantfishtest.org:6543/tests/view/5f8fec4b6e23db221d9e9331)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | horde  | [-247.97 +-27.2](http://www.variantfishtest.org:6543/tests/view/5ee369c96e23db104fb88af0)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
-| losers  | [+24.36 +-20.8](http://www.variantfishtest.org:6543/tests/view/5ee36efb6e23db104fb88af3)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| losers  | [+53.58 +-21.0](http://www.variantfishtest.org:6543/tests/view/5f91af886e23db221d9e9337)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [+515.19 +-50.7](http://www.variantfishtest.org:6543/tests/view/5e87aed16e23db4f73614b7e) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | seirawan  | [-109.83 +-19.4](http://www.variantfishtest.org:6543/tests/view/5f5d0de36e23db221d9e9177) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
