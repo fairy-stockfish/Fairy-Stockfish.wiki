@@ -28,7 +28,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 | chess  | [-120.67 +-13.9](http://www.variantfishtest.org:6543/tests/view/5e88595c6e23db4f73614b85)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | crazyhouse  | [-114.45 +-22.5](http://www.variantfishtest.org:6543/tests/view/5f8fec306e23db221d9e932b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | giveaway  | [+106.39 +-20.5](http://www.variantfishtest.org:6543/tests/view/5f8fec256e23db221d9e9329)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| 3check  | [-98.44 +-22.1](http://www.variantfishtest.org:6543/tests/view/5ee33b036e23db104fb88ad1)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| 3check  | [-69.71 +-21.7](http://www.variantfishtest.org:6543/tests/view/5f8fec526e23db221d9e9333)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-166.66 +-22.6](http://www.variantfishtest.org:6543/tests/view/5ee33b116e23db104fb88ad3)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | racing kings  | [-81.37 +-17.4](http://www.variantfishtest.org:6543/tests/view/5f8fec4b6e23db221d9e9331)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | horde  | [-247.97 +-27.2](http://www.variantfishtest.org:6543/tests/view/5ee369c96e23db104fb88af0)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
