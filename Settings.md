@@ -25,3 +25,17 @@ The following UCI options are added or changed compared to official Stockfish. S
     When enabled assumes that the side without a king has to strive for a forced mate, and otherwise loses.
     This option should be enabled when solving Tsume puzzles, otherwise it might wrongly go for a brinkmate.
     Although it mainly targets Shogi, the option can be used for any variant where checkmate is the goal.
+
+  * #### EvalFile
+    The name of the file of the NNUE evaluation parameters. Since an NNUE file is only valid for a specific variant,
+    in Fairy-Stockfish the `EvalFile` option can be a list of NNUE files. Multiple
+    files are to be separated by ";" on Windows and by ":" on Unix-based
+    operating systems. Do not use spaces around the ";" or ":".
+
+    Example: `nn-2eb2e0707c2b.nnue;kingofthehill-86a538a53974.nnue`
+
+    Fairy-Stockfish automatically selects the matching NNUE file when loading a variant based on the prefix of the file name.
+    For all variants except `chess` the file name has to start with the variant name. For standard chess, `nn-` is also accepted as prefix.
+
+    Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file.
+    Other locations, such as the directory that contains the binary and the working directory, are also searched.
