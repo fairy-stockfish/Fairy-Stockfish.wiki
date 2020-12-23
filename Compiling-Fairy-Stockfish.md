@@ -1,4 +1,4 @@
-This page is about compiling Fairy-Stockfish from source in case you want to use a development version. Otherwise, you can just download a binary from the [releases](https://github.com/ianfab/Fairy-Stockfish/releases).
+This page is about compiling Fairy-Stockfish from source in case you want to use a development version. Otherwise, you can just download a binary from the [releases](https://github.com/ianfab/Fairy-Stockfish/releases). You can also get automatically built Windows binaries for development versions from the [github actions](https://github.com/ianfab/Fairy-Stockfish/actions?query=workflow%3Abuild+branch%3Amaster+is%3Asuccess). Just click on the most recent run and then download the artifact ZIP (you need to be logged in on github), which contains the exe files. 
 
 Compiling Fairy-Stockfish works analogous to [official Stockfish](https://github.com/official-stockfish/Stockfish).
 
