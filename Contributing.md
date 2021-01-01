@@ -3,18 +3,18 @@
 If you would like to contribute to this project, there are multiple ways to do so, with or without knowledge about programming. Any contribution is welcome:
 
 * code
+  * playing strength improvements
+  * comments/documentation
   * features, see the [feature requests](https://github.com/ianfab/Fairy-Stockfish/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) for some ideas
   * bugfixes, see the [bug list](https://github.com/ianfab/Fairy-Stockfish/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
   * refactorings/cleanups
-  * playing strength improvements
-  * comments/documentation
   * merging upstream changes (from https://github.com/official-stockfish/Stockfish)
 * related projects, see https://github.com/ianfab/Fairy-Stockfish/wiki/Related-projects
 * documentation
   * improve/extend wiki
   * add relevant translations to wiki (e.g., Korean, Thai, Chinese, Japanese)
 * testing
-  * strength compared to other engines
+  * strength compared to other engines and human players
   * compatibility with GUIs
   * weaknesses in game-play
 * ideas
