@@ -8,7 +8,7 @@ This page gives an overview over games Fairy-Stockfish can practically solve (wi
 - Gardner's minichess: Draw
 - 3check-crazyhouse: White wins with 1.e3
 - Othello 4x4: Second player wins
-- Breakthrough 6x6: Second player wins
+- Breakthrough 5x5: Second player wins
 
 ### Dobutsu shogi
 ```
