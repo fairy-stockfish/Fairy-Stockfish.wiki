@@ -184,3 +184,30 @@ info depth 245 seldepth 15 multipv 2 score mate -7 nodes 320765 nps 654622 tbhit
 info depth 245 seldepth 15 multipv 3 score mate -7 nodes 320765 nps 654622 tbhits 0 time 490 pv P@d2 P@d1 P@c1 P@b1 P@a2 P@d3 P@d4 P@c4 P@b4 P@a1 a2a2 P@a3 b4b4 a1a1
 info depth 245 seldepth 15 multipv 4 score mate -7 nodes 320765 nps 654622 tbhits 0 time 490 pv P@c1 P@d1 P@d2 P@b1 P@a2 P@d3 P@d4 P@c4 P@b4 P@a1 a2a2 P@a3 b4b4 a1a1
 ```
+
+### Breakthrough 5x5
+Credits to @mtaktikos for the [initial analysis](https://github.com/ianfab/Fairy-Stockfish/discussions/242).
+```
+load variants.ini
+setoption name hash value 1024
+setoption name multipv value 50
+setoption name UCI_Variant value breakthrough5
+position startpos
+go depth 40
+```
+
+```
+info depth 40 seldepth 31 multipv 1 score mate -15 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv e2e3 d4e3 d2e3 d5d4 e3d4 e5d4 a2a3 b4a3 b2a3 b5b4 a3b4 a5b4 e1d2 e4d3 c2d3 c4d3 a1a2 c5c4 d2e3 d3e2 d1e2 d4e3 b1c2 b4c3 a2a3 c3b2 c1b2 e3d2 b2b3 d2c1
+info depth 40 seldepth 31 multipv 2 score mate -15 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv d2d3 e4d3 e2d3 c4d3 c2d3 e5e4 d3e4 d5e4 a2a3 b4a3 b2a3 c5b4 e1d2 e4d3 a3b4 a5b4 a1a2 b5c4 d2e3 d3e2 d1e2 d4e3 b1c2 b4c3 a2a3 c3b2 c1b2 e3d2 b2b3 d2c1
+info depth 40 seldepth 31 multipv 3 score mate -15 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv b2b3 c4b3 c2b3 a4b3 a2b3 a5a4 b3a4 b5a4 d2d3 e4d3 e2d3 e5e4 e1e2 e4d3 e2d3 c5c4 d1c2 c4d3 c2d3 a4a3 a1a2 b4c3 d3c4 d5c4 b1c2 d4e3 c2d3 e3e2 d3c4 e2d1
+info depth 40 seldepth 29 multipv 4 score mate -14 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv a2a3 b4a3 b2a3 b5b4 a3b4 c5b4 d2d3 e4d3 a1b2 d3e2 d1e2 a4b3 c2b3 c4b3 e1d2 a5a4 e2d3 a4a3 d3e4 d5e4 b2a3 b4a3 d2c3 d4c3 c1b2 a3b2 b1a2 b3a2
+info depth 40 seldepth 29 multipv 5 score mate -14 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv c2c3 b4c3 b2c3 a5b4 a1b2 a4a3 b2a3 b4a3 b1c2 d4c3 d2c3 b5b4 e1d2 b4c3 d2c3 e5d4 d1d2 d4d3 c2d3 e4d3 e2d3 c4d3 c3d4 c5d4 d2c3 d3c2 c3d4 c2b1
+info depth 40 seldepth 27 multipv 6 score mate -13 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv b2a3 b4a3 e2e3 d4d3 c2d3 c4d3 c1c2 b5c4 d2c3 a5b4 b1b2 a3b2 a1b2 b4b3 c2b3 a4b3 c3d4 c5d4 e3d4 e5d4 a2b3 c4b3 d1c2 d3c2 e1d2 c2b1
+info depth 40 seldepth 27 multipv 7 score mate -13 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv c2d3 e4d3 e2d3 c4d3 b2b3 a4b3 a2b3 a5a4 b3a4 b5a4 c1b2 d5c4 d2c3 d4c3 b2c3 e5d4 c3d4 c5d4 a1b2 c4b3 e1d2 d4e3 d2c3 e3d2 c3b4 d2c1
+info depth 40 seldepth 27 multipv 8 score mate -13 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv a2b3 a4b3 c2b3 c4b3 e2e3 d4e3 d2e3 a5a4 c1c2 b3c2 d1c2 b5c4 c2b3 c4b3 e1e2 a4a3 e3d4 e5d4 b2a3 b4a3 e2d3 a3a2 b1a2 b3c2 d3e4 c2b1
+info depth 40 seldepth 27 multipv 9 score mate -13 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv c2b3 a4b3 a2b3 c4b3 e2e3 d4e3 d2e3 a5a4 c1c2 b3c2 d1c2 b5c4 c2b3 c4b3 e1e2 a4a3 e3d4 e5d4 b2a3 b4a3 e2d3 a3a2 b1a2 b3c2 d3e4 c2b1
+info depth 40 seldepth 25 multipv 10 score mate -12 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv d2e3 d4e3 b2b3 a4b3 a2b3 e5d4 a1b2 a5a4 b1a2 c4b3 c2b3 d5c4 b3a4 b5a4 b2a3 b4a3 d1c2 c4c3 e1d2 e3d2 c1d2 c3d2 a2b3 d2c1
+info depth 40 seldepth 25 multipv 11 score mate -12 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv e2d3 e4d3 c2d3 c4d3 b1c2 c5c4 c2d3 c4d3 b2b3 d5c4 b3c4 b5c4 c1c2 d3c2 d1c2 b4b3 a2b3 a4b3 c2b3 c4b3 d2d3 b3a2 e1e2 a2b1
+info depth 40 seldepth 25 multipv 12 score mate -12 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv d2c3 d4c3 e2e3 d5d4 b2c3 b4c3 e3d4 e5d4 a2a3 c4b3 e1d2 c3d2 c1d2 b3c2 b1c2 e4e3 a3b4 a5b4 d2e3 d4e3 c2c3 e3d2 c3b4 d2c1
+info depth 40 seldepth 25 multipv 13 score mate -12 nodes 573510947 nps 1440146 hashfull 869 tbhits 0 time 398231 pv b2c3 d4c3 d2c3 b4c3 a2a3 b5b4 a3b4 a5b4 e2e3 e5d4 c2b3 a4b3 e1d2 c3d2 c1d2 b4c3 d2c3 d4c3 e3d4 c5d4 d1c2 c3d2 c2b3 d2c1
+```
