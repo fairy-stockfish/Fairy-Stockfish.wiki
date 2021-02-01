@@ -2,10 +2,10 @@
 Fairy-Stockfish outperforms most chess variant engines, except for variants where many highly specialized engines exist (e.g., Shogi), and is the strongest engine in a variety of variants such as Janggi, Sittuyin, Capablanca chess, etc. For some variants NNUE networks are available that can further improve playing strength, see the [patreon page](https://www.patreon.com/ianfab) and [this spreadsheet](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing). All statements below however refer to usage with the built-in classical handcrafted evaluation, i.e., without NNUE.
 
 ### Chess
-For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (>2x) due to overhead for fairy pieces and variants leads to >100 Elo weaker performance.
+For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (>2x) due to overhead for fairy pieces and variants leads to >100 Elo weaker performance. When using NNUE the performance difference is lower, since the variant code has much less impact on NNUE than on classical evaluation. Actually, NNUE evaluation even is faster than classical, which is why Fairy-Stockfish uses pure NNUE instead of hybrid evaluation.
 
 ### Lichess variants
-For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines.
+For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines. Strong NNUE networks are available for king of the hill, 3check, and racing kings.
 
 ### Fairy chess variants
 For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi), except for Shogi and Xiangqi, see below.
@@ -17,23 +17,26 @@ For Janggi the playing strength of Fairy-Stockfish seems to be at least on par w
 Playing strength in Xiangqi is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level.
 
 ### Shogi
-In shogi, playing strength is more than 1000 Elo below top engines using NNUE evaluation (such as YaneuraOu or apery using elmo evaluation), since it uses a simple handcrafted evaluation. Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)) should be around 2600. Compared to human players it should be on top amateur to professional level. In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., winning the [11th UEC cup in minishogi](http://minerva.cs.uec.ac.jp/~uec55shogi/wiki.cgi?page=%C2%E811%B2%F3UEC%C7%D5+in+GAT%A3%B5%B8%DE%BE%AD%B4%FD%C2%E7%B2%F1), and is able to practically [solve small-sized shogi variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
+In shogi, playing strength is more than 1000 Elo below top engines using NNUE evaluation (such as YaneuraOu or apery using elmo evaluation), since it uses a simple handcrafted evaluation. Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)) should be around 2700. Compared to human players it should be on top amateur to professional level. In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., winning the [11th UEC cup in minishogi](http://minerva.cs.uec.ac.jp/~uec55shogi/wiki.cgi?page=%C2%E811%B2%F3UEC%C7%D5+in+GAT%A3%B5%B8%DE%BE%AD%B4%FD%C2%E7%B2%F1), and is able to practically [solve small-sized shogi variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
 
 ## Compared to engine opponents
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
 
+For variants marked with `*` a stronger NNUE network exists, see [the variant NNUE overview](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing), but the given test results always are for classical/handcrafted evaluation.
+
 ### Normal version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| chess  | [-154.70 +-14.7](http://www.variantfishtest.org:6543/tests/view/5f8fec3a6e23db221d9e932d)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| crazyhouse  | [-114.45 +-22.5](http://www.variantfishtest.org:6543/tests/view/5f8fec306e23db221d9e932b)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| giveaway  | [+106.39 +-20.5](http://www.variantfishtest.org:6543/tests/view/5f8fec256e23db221d9e9329)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| 3check  | [-69.71 +-21.7](http://www.variantfishtest.org:6543/tests/view/5f8fec526e23db221d9e9333)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| king of the hill  | [-127.36 +-22.0](http://www.variantfishtest.org:6543/tests/view/5f8fec456e23db221d9e932f)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| racing kings  | [-81.37 +-17.4](http://www.variantfishtest.org:6543/tests/view/5f8fec4b6e23db221d9e9331)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| horde  | [-223.94 +-26.1](http://www.variantfishtest.org:6543/tests/view/5f92afa56e23db221d9e935e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| chess  | [-129.55 +-10.1](http://www.variantfishtest.org:6543/tests/view/6016d52b6e23db669974e6df) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | [-74.79 +-15.5](http://www.variantfishtest.org:6543/tests/view/6016db1c6e23db669974e6f8)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| giveaway  | [+36.79 +-14.1](http://www.variantfishtest.org:6543/tests/view/6016db266e23db669974e6fa)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| atomic| [-278.55 +-17.1](http://www.variantfishtest.org:6543/tests/view/6016db166e23db669974e6f6)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| 3check  | [+258.46 +-19.6](http://www.variantfishtest.org:6543/tests/view/6016db506e23db669974e702) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| king of the hill  | [-95.63 +-15.1](http://www.variantfishtest.org:6543/tests/view/6016db456e23db669974e6fe) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| racing kings  | [-50.91 +-12.3](http://www.variantfishtest.org:6543/tests/view/6016db4b6e23db669974e700) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| horde  | [-132.54 +-16.3](http://www.variantfishtest.org:6543/tests/view/6016db326e23db669974e6fc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
-| losers  | [+53.58 +-21.0](http://www.variantfishtest.org:6543/tests/view/5f91af886e23db221d9e9337)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| losers  | [+53.58 +-21.0](http://www.variantfishtest.org:6543/tests/view/5f91af886e23db221d9e9337) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [+515.19 +-50.7](http://www.variantfishtest.org:6543/tests/view/5e87aed16e23db4f73614b7e) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | seirawan  | [-109.83 +-19.4](http://www.variantfishtest.org:6543/tests/view/5f5d0de36e23db221d9e9177) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
@@ -94,4 +97,3 @@ Below is a list of mostly rough estimates about the playing strength compared to
 | shogi | master/professional |
 | minishogi | superhuman |
 | makruk | grandmaster/superhuman |
-| breakthrough | master? |
