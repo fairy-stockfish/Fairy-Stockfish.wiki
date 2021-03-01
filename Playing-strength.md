@@ -27,17 +27,17 @@ For variants marked with `*` a stronger NNUE network exists, see [the variant NN
 ### Normal version
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| chess  | [-129.55 +-10.1](http://www.variantfishtest.org:6543/tests/view/6016d52b6e23db669974e6df) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| crazyhouse  | [-74.79 +-15.5](http://www.variantfishtest.org:6543/tests/view/6016db1c6e23db669974e6f8)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| giveaway  | [+36.79 +-14.1](http://www.variantfishtest.org:6543/tests/view/6016db266e23db669974e6fa)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| atomic| [-278.55 +-17.1](http://www.variantfishtest.org:6543/tests/view/6016db166e23db669974e6f6)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| 3check  | [+258.46 +-19.6](http://www.variantfishtest.org:6543/tests/view/6016db506e23db669974e702) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| king of the hill  | [-95.63 +-15.1](http://www.variantfishtest.org:6543/tests/view/6016db456e23db669974e6fe) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| racing kings  | [-50.91 +-12.3](http://www.variantfishtest.org:6543/tests/view/6016db4b6e23db669974e700) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| chess  | [-109.26 +-9.7](http://www.variantfishtest.org:6543/tests/view/603ba3cb6e23db669974e982) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | [-83.94 +-15.5](http://www.variantfishtest.org:6543/tests/view/603ba6316e23db669974e98a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| giveaway  | [+76.06 +-14.2](http://www.variantfishtest.org:6543/tests/view/603ba6436e23db669974e98e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| atomic| [-268.47 +-17.3](http://www.variantfishtest.org:6543/tests/view/603ba46a6e23db669974e988) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| 3check  | [+278.24 +-20.3](http://www.variantfishtest.org:6543/tests/view/603ba65a6e23db669974e994) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| king of the hill  | [-87.63 +-15.0](http://www.variantfishtest.org:6543/tests/view/603ba64c6e23db669974e990) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| racing kings  | [-32.05 +-12.1](http://www.variantfishtest.org:6543/tests/view/603ba6536e23db669974e992) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | horde  | [-132.54 +-16.3](http://www.variantfishtest.org:6543/tests/view/6016db326e23db669974e6fc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
 | losers  | [+53.58 +-21.0](http://www.variantfishtest.org:6543/tests/view/5f91af886e23db221d9e9337) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| extinction  | [+515.19 +-50.7](http://www.variantfishtest.org:6543/tests/view/5e87aed16e23db4f73614b7e) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| extinction  | [+600.90 +-44.5](http://www.variantfishtest.org:6543/tests/view/603bbc776e23db669974e99a) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | seirawan  | [-109.83 +-19.4](http://www.variantfishtest.org:6543/tests/view/5f5d0de36e23db221d9e9177) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
 | shatranj  | [-0.69 +-12.4](http://www.variantfishtest.org:6543/tests/view/5f5d0d936e23db221d9e9175) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
