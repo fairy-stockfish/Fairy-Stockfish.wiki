@@ -5,7 +5,7 @@ Fairy-Stockfish outperforms most chess variant engines, except for variants wher
 For standard chess, functionality is almost identical with [official](https://github.com/official-stockfish/Stockfish) or [multi-variant Stockfish](https://github.com/ddugovic/Stockfish), but the slowdown (>2x) due to overhead for fairy pieces and variants leads to >100 Elo weaker performance. When using NNUE the performance difference is lower, since the variant code has much less impact on NNUE than on classical evaluation. Actually, NNUE evaluation even is faster than classical, which is why Fairy-Stockfish uses pure NNUE instead of hybrid evaluation.
 
 ### Lichess variants
-For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines. Strong NNUE networks are available for king of the hill, 3check, and racing kings.
+For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines. Strong NNUE networks are available for king of the hill, atomic, 3check, and racing kings.
 
 ### Fairy chess variants
 For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, e.g., Bilis (makruk) or Shokidoki (minishogi), except for Shogi and Xiangqi, see below.
@@ -17,7 +17,9 @@ For Janggi the playing strength of Fairy-Stockfish seems to be at least on par w
 Playing strength in Xiangqi is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level.
 
 ### Shogi
-In shogi, playing strength is more than 1000 Elo below top engines using NNUE evaluation (such as YaneuraOu or apery using elmo evaluation), since it uses a simple handcrafted evaluation. Its playing strength in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)) should be around 2700. Compared to human players it should be on top amateur to professional level. In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., winning the [11th UEC cup in minishogi](http://minerva.cs.uec.ac.jp/~uec55shogi/wiki.cgi?page=%C2%E811%B2%F3UEC%C7%D5+in+GAT%A3%B5%B8%DE%BE%AD%B4%FD%C2%E7%B2%F1), and is able to practically [solve small-sized shogi variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
+In shogi, playing strength is more than 1000 Elo below top engines when using the handcrafted/classical evaluation, estimated around 2700 in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)). Compared to human players this should be on top amateur to professional level. When using the same NNUE evaluation as the top engine(s), Fairy-Stockfish only is a few hundred Elo below them, currently around 4100.
+
+In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., being [2x winner of the UEC cup for Minishogi](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results). Furthermore, it is able to practically [solve small-sized shogi variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
 
 ## Compared to engine opponents
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
@@ -74,14 +76,12 @@ For variants that are also supported by the normal version (i.e., variants on bo
 | xiangqi  | +100 | [Elephant Eye 3.31](https://github.com/xqbase/eleeye)
 | xiangqi  | +300  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | xiangqi  | >+500 | [MaxQi](http://home.hccnet.nl/h.g.muller/XQmaxqi.html)
-| shogi  | <-1000 | [YaneuraOu](https://github.com/yaneurao/YaneuraOu) using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view)
-| shogi  | <-1000 | [apery](https://github.com/HiraokaTakuya/apery) using [elmo](https://drive.google.com/file/d/0B0XpI3oPiCmFalVGclpIZjBmdGs/view)
-| shogi  | -400 | [apery wcsc26](https://github.com/HiraokaTakuya/apery/releases)
-| shogi  | 0 | [Gikou 2 D9](https://github.com/gikou-official/Gikou) |
-| shogi  | +300 | [apery (no eval file)](https://github.com/HiraokaTakuya/apery) |
-| shogi  | +300  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
-| shogi  | >+400  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
-| shogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| shogi  | -400 * | [apery wcsc26](https://github.com/HiraokaTakuya/apery/releases)
+| shogi  | 0 * | [Gikou 2 D9](https://github.com/gikou-official/Gikou) |
+| shogi  | +300 * | [apery (no eval file)](https://github.com/HiraokaTakuya/apery) |
+| shogi  | +300 *  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+| shogi  | >+400 *  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
+| shogi  | >+400 *  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | capablanca  | +700  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
 | capablanca  | +700  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 
