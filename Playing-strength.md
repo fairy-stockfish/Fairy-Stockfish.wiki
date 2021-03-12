@@ -17,7 +17,7 @@ For Janggi the playing strength of Fairy-Stockfish seems to be at least on par w
 Playing strength in Xiangqi is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level.
 
 ### Shogi
-In shogi, playing strength is more than 1000 Elo below top engines when using the handcrafted/classical evaluation, estimated around 2700 in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)). Compared to human players this should be on top amateur to professional level. When using the same NNUE evaluation as the top engine(s), Fairy-Stockfish only is a few hundred Elo below them, currently around 4100.
+When using the same NNUE evaluation as the top engine(s), Fairy-Stockfish plays on superhuman level, only a few hundred Elo below the top engines, corresponding to around 4100 in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)). When using the handcrafted/classical evaluation, playing strength is more than 1000 Elo lower, estimated around 2700. Compared to human players this should be on top amateur to professional level.
 
 In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., being [2x winner of the UEC cup for Minishogi](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results). Furthermore, it is able to practically [solve small-sized shogi variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
 
