@@ -1,3 +1,5 @@
+Fairy-Stockfish can be used on various websites online, either as the official playing and analysis engine of the site, or as a bot interacting with it.
+
 ## Pychess
 On [Pychess](https://www.pychess.org/) you can play various chess variants against Fairy-Stockfish, e.g., Xiangqi, Shogi, Makruk, Janggi, and more.
 
