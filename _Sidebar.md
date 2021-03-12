@@ -1,7 +1,7 @@
 - [Home](https://github.com/ianfab/Fairy-Stockfish/wiki)
 - [FAQ](https://github.com/ianfab/Fairy-Stockfish/wiki/FAQ)
 - [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
-  - [GUIs](https://github.com/ianfab/Fairy-Stockfish/wiki/GUIs)
+  - [Graphical user interfaces](https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces)
   - [Command line](https://github.com/ianfab/Fairy-Stockfish/wiki/Command-line)
   - [Settings](https://github.com/ianfab/Fairy-Stockfish/wiki/Settings)
   - [Variant configuration](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration)
