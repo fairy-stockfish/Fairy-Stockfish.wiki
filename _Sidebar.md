@@ -1,9 +1,9 @@
 - [Home](https://github.com/ianfab/Fairy-Stockfish/wiki)
 - [FAQ](https://github.com/ianfab/Fairy-Stockfish/wiki/FAQ)
 - [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
-  - [Online](https://github.com/ianfab/Fairy-Stockfish/wiki/Online)
   - [Graphical user interfaces](https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces)
   - [Settings](https://github.com/ianfab/Fairy-Stockfish/wiki/Settings)
+  - [Online](https://github.com/ianfab/Fairy-Stockfish/wiki/Online)
 - Advanced usage
   - [Compiling Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish)
   - [Command line](https://github.com/ianfab/Fairy-Stockfish/wiki/Command-line)
