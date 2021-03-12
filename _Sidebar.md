@@ -1,6 +1,7 @@
 - [Home](https://github.com/ianfab/Fairy-Stockfish/wiki)
 - [FAQ](https://github.com/ianfab/Fairy-Stockfish/wiki/FAQ)
 - [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
+  - [Online](https://github.com/ianfab/Fairy-Stockfish/wiki/Online)
   - [Graphical user interfaces](https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces)
   - [Command line](https://github.com/ianfab/Fairy-Stockfish/wiki/Command-line)
   - [API](https://github.com/ianfab/Fairy-Stockfish/wiki/API)
