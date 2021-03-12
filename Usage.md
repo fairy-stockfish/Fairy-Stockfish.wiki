@@ -47,10 +47,11 @@ On [Pychess](https://www.pychess.org/) you can play various chess variants again
 ## FICS
 To play bughouse against Fairy-Stockfish on FICS, you need to set up [Fairy-Stockfish with XBoard/Winboard zippy mode](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS).
 
-# CLI & API
-## Command line
-Fairy-Stockfish supports the [UCI](http://wbec-ridderkerk.nl/html/UCIProtocol.html), [UCCI](http://www.xqbase.com/protocol/cchess_ucci.htm), [USI](http://hgm.nubati.net/usi.html), and [CECP/XBoard](https://www.gnu.org/software/xboard/engine-intf.html) protocol. A variant can be selected via the `UCI_Variant` option in UCI/UCCI/USI or with the `variant` command in CECP. For variants that are not supported by any GUI, the CECP protocol is the least verbose for manual use via the command line.
+# CLI
 
+Fairy-Stockfish supports the [UCI](http://wbec-ridderkerk.nl/html/UCIProtocol.html), [UCCI](http://www.xqbase.com/protocol/cchess_ucci.htm), UCI-cyclone, [USI](http://hgm.nubati.net/usi.html), and [CECP/XBoard](https://www.gnu.org/software/xboard/engine-intf.html) protocol. A variant can be selected via the `UCI_Variant` option in UCI/UCCI/USI or with the `variant` command in CECP. For variants that are not supported by any GUI, the CECP protocol is the least verbose for manual use via the command line. For programmatic use, the UCI protocol is the recommended choice.
+
+## CECP
 E.g., to begin a game of Kyoto shogi after starting Fairy-Stockfish, enter:
 1. `xboard` to set the protocol.
 2. `variant kyotoshogi` to select the variant.
@@ -61,7 +62,34 @@ E.g., to begin a game of Kyoto shogi after starting Fairy-Stockfish, enter:
 
 See https://www.gnu.org/software/xboard/engine-intf.html for more info on the CECP/XBoard protocol, e.g., on how to set the time control or the like.
 
+## UCI
+1. `uci` to set the protocol
+2. `setoption name UCI_Variant value seirawan` to select the variant.
+3. `position startpos` to set up the starting position. Note: The position command is strictly required after setting a new variant, otherwise the engine will continue to play the previously set position, i.e., also the previous variant.
+4. `go movetime 1000` to ask the engine to search.
 
+See http://wbec-ridderkerk.nl/html/UCIProtocol.html for the documentation of the UCI protocol.
 
-## Python binding
+## USI
+1. `usi` to set the protocol
+2. `setoption name UCI_Variant value minishogi` to select the variant. Can be skipped for playing shogi (the default).
+3. `position startpos` to set up the starting position. Note: The position command is strictly required after setting a new variant, otherwise the engine will continue to play the previously set position, i.e., also the previous variant.
+4. `go movetime 1000` to ask the engine to search.
+
+## UCCI
+1. `ucci` to set the protocol
+2. `setoption UCI_Variant minixiangqi` to select the variant. Can be skipped for playing xiangqi (the default).
+3. `position startpos` to set up the starting position. Note: The position command is strictly required after setting a new variant, otherwise the engine will continue to play the previously set position, i.e., also the previous variant.
+4. `go movetime 1000` to ask the engine to search.
+
+## UCI-cyclone
+The UCI-cyclone protocol is supposed to be only used for Xiangqi.
+1. `uci` to set the protocol
+3. `startpos` to set up the starting position. Important: Skipping the `position` keyword indicated to the engine that it should use the UCI-cyclone dialect instead of standard UCI.
+4. `go movetime 1000` to ask the engine to search.
+
+# API
+## Python
 A [python binding](https://pypi.org/project/pyffish/) is also maintained in the repository and can be installed via the `setup.py` or as `pyffish` via pip. It can be used to query the engine for legal moves, FEN, etc. from python.
+## Javascript
+The [ffishjs](https://www.npmjs.com/package/ffish) library also is part of this project, and can be used as a library for chess variant game logic in javascript.
