@@ -3,6 +3,7 @@
 - [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
   - [Graphical user interfaces](https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces)
   - [Command line](https://github.com/ianfab/Fairy-Stockfish/wiki/Command-line)
+  - [API](https://github.com/ianfab/Fairy-Stockfish/wiki/API)
   - [Settings](https://github.com/ianfab/Fairy-Stockfish/wiki/Settings)
   - [Variant configuration](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration)
     - [User-defined variants in WinBoard](https://github.com/ianfab/Fairy-Stockfish/wiki/User-defined-variants-in-WinBoard)
