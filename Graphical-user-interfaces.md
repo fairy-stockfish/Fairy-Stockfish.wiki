@@ -21,6 +21,9 @@ For Janggi there is a [youtube video (스톡피쉬 장기 간편 설치 방법 -
 ### Setup steps on Linux
 See this guide to [compile XBoard on Linux](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS#linux). You can skip the `--enable-zippy` flag if you do not intend to use XBoard to run an engine on ICS/FICS.
 
+## LiGround
+[LiGround](https://github.com/ml-research/liground) is a modern cross-platform chess variant GUI. It supports all lichess variants, as well as all major regional variants. Its game logic uses the Fairy-Stockfish based ffishjs library.
+
 ## Cutechess
 [Cutechess](https://github.com/cutechess/cutechess) supports many of the built-in variants supported by Fairy-Stockfish. It is very well suited for playing games (engine/human), but analysis functionality is very limited.
 
