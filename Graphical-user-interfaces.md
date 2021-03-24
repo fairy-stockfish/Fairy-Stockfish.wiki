@@ -37,5 +37,5 @@ Fairy-Stockfish can be used in [gShogi](http://johncheetham.com/projects/gshogi/
 
 Fairy-Stockfish also has basic support for byoyomi time controls that are supported by some Shogi GUIs.
 
-## Xiangqi GUIs (UCCI-compatible)
-Fairy-Stockfish can be used in Xiangqi GUIs by adding it as a UCCI engine. In case of problems make sure in the engine configuration that the options `Protocol` and `UCI_Variant` are set to their defaults for the UCCI protocol, namely `ucci` and `xiangqi`, respectively, and that you downloaded the large-board version (`fairy-stockfish-largeboard...`).
+## Xiangqi GUIs (UCCI/UCI-compatible)
+Fairy-Stockfish can be used in Xiangqi GUIs by adding it as a UCCI or UCI engine. In case of problems make sure that you downloaded the large-board version (`fairy-stockfish-largeboard...`), and that you are using a recent version, at least Fairy-Stockfish 13.
