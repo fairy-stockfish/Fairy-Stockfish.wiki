@@ -29,8 +29,8 @@ The following UCI options are added or changed compared to official Stockfish. S
   * #### EvalFile
     The name of the file of the NNUE evaluation parameters. Since an NNUE file is only valid for a specific variant,
     in Fairy-Stockfish the `EvalFile` option can be a list of NNUE files. Multiple
-    files are to be separated by ";" on Windows and by ":" on Unix-based
-    operating systems. Do not use spaces around the ";" or ":".
+    files are to be separated by `;` on Windows and by `:` on Unix-based
+    operating systems. Do not use spaces around the `;` or `:`.
 
     Example: `nn-2eb2e0707c2b.nnue;kingofthehill-86a538a53974.nnue`
 
