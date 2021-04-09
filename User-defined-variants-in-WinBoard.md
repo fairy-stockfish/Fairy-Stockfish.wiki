@@ -1,5 +1,5 @@
 ## Setup
-If you have not done already, follow the steps in https://github.com/ianfab/Fairy-Stockfish/wiki/Usage#setup-steps-on-windows to set up Winboard or XBoard together with Fairy-Stockfish.
+If you have not done already, follow the steps in https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces#xboardwinboard to set up Winboard or XBoard together with Fairy-Stockfish.
 
 ## Adding variants
 1. Download the variants.ini from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
