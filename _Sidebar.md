@@ -14,7 +14,7 @@
     - [lichess](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-lichess)
     - [lishogi](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-lishogi)
     - [FICS](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS)
-- [Results](https://github.com/ianfab/Fairy-Stockfish/wiki/Results)
+- Results
   - [Playing strength](https://github.com/ianfab/Fairy-Stockfish/wiki/Playing-strength)
   - [Tournament results](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results)
   - [Solved games](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games)
