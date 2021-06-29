@@ -10,7 +10,18 @@ For playing strength, mainly `Threads`/`cores` (`Maximum number of CPUs` in Winb
 
 #### Which "Skill Level" should I use?
 
-Skill Level 20 means that Fairy-Stockfish plays to the best of its abilities, the levels lower between -20 and +19 are artificially weakened.
+Skill Level 20 means that Fairy-Stockfish plays to the best of its abilities, the levels between -20 and +19 are artificially weakened.
+
+#### Can the game/variant XYZ be supported?
+
+Due to its design Fairy-Stockfish has several constraints on which variants are feasible to support. The games have to fulfill at least the following properties so that they can be considered:
+* Two player (e.g., rules out four player chess)
+* Alternate turns (e.g., rules out avalanche chess)
+* Perfect information (e.g., rules out fog of war)
+* Rectangular board (e.g., rules out Hex)
+* Board size <= 12x10 (e.g., rules out Go)
+
+If those criteria are fulfilled, there there can still be other factors that make it difficult to support in practice, but at least it should be theoretically possible. Therefore, if you want to suggest a variant that passes the above mentioned criteria and you can not find it in the [issues](https://github.com/ianfab/Fairy-Stockfish/issues) yet, feel free to create one yourself for it.
 
 ## Janggi / 장기
 
