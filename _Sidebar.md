@@ -3,6 +3,7 @@
 - [Usage](https://github.com/ianfab/Fairy-Stockfish/wiki/Usage)
   - [Graphical user interfaces](https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces)
   - [Settings](https://github.com/ianfab/Fairy-Stockfish/wiki/Settings)
+  - [NNUE](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE)
   - [Online](https://github.com/ianfab/Fairy-Stockfish/wiki/Online)
 - Advanced usage
   - [Compiling Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish)
