@@ -25,6 +25,13 @@ If those criteria are fulfilled, there there can still be other factors that mak
 
 ## Janggi / 장기
 
+#### Which graphical user interfaces can I use for Janggi
+There are two recommended GUIs for Janggi that can be used with Fairy-Stockfish:
+* [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip)
+* [LiGround](https://github.com/ml-research/liground)
+
+Also see https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces for more info.
+
 #### Which variant should I use?
 
 There are four supported rule sets, reflecting all combinations of bikjang enabled/disabled and material counting enabled/disabled:
