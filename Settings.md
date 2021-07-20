@@ -19,7 +19,7 @@ The following UCI options are added or changed compared to official Stockfish. S
 
   * #### VariantPath
     The path to the configuration file for user-defined variants.
-    Alternatively, the [`load`](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#loading-variant-configuration) command can be used.
+    This parameter internally is also set by the [`load`](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#loading-variant-configuration) command, which is the preferred way of loading variants, since it helps the GUI to update its UCI_Variant selection list.
 
   * #### TsumeMode
     When enabled assumes that the side without a king has to strive for a forced mate, and otherwise loses.
@@ -27,7 +27,7 @@ The following UCI options are added or changed compared to official Stockfish. S
     Although it mainly targets Shogi, the option can be used for any variant where checkmate is the goal.
 
   * #### EvalFile
-    The name of the file of the NNUE evaluation parameters. Since an NNUE file is only valid for a specific variant,
+    The name of the NNUE evaluation parameter file. Since an NNUE file is only valid for a specific variant,
     in Fairy-Stockfish the `EvalFile` option can be a list of NNUE files. Multiple
     files are to be separated by `;` on Windows and by `:` on Unix-based
     operating systems. Do not use spaces around the `;` or `:`.
@@ -37,5 +37,5 @@ The following UCI options are added or changed compared to official Stockfish. S
     Fairy-Stockfish automatically selects the matching NNUE file when loading a variant based on the prefix of the file name.
     For all variants except `chess` the file name has to start with the variant name. For standard chess, `nn-` is also accepted as prefix.
 
-    Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file.
+    Depending on the location on the file system, the filename might have to include the full path to the folder/directory that contains the file.
     Other locations, such as the directory that contains the binary and the working directory, are also searched.
