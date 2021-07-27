@@ -8,5 +8,8 @@ Just add `largeboards=yes` to your normal `make` command, e.g., use `make build 
 ### Compiling on Windows
 See https://github.com/glinscott/fishtest/wiki/Building-stockfish-on-Windows for instructions on how to compile Stockfish on Windows. It works analogous for Fairy-Stockfish, you just need to clone/download this repository instead of official Stockfish, i.e., replace `https://github.com/official-stockfish/Stockfish` by `https://github.com/ianfab/Fairy-Stockfish` and `Stockfish-master` by `Fairy-Stockfish-master`.
 
+### Compiling on MacOS
+See https://github.com/glinscott/fishtest/wiki/Building-Stockfish-on-macOS for instructions on how to compile Stockfish on MacOS. It works analogous for Fairy-Stockfish, you just need to clone/download this repository instead of official Stockfish.
+
 ### Troubleshooting
 If you encounter errors when compiling with certain compilers or hardware, please [create an issue](https://github.com/ianfab/Fairy-Stockfish/issues/new). Most of the common compilers (gcc, clang, mingw, MSVC), OS (Windows/Linux), and hardware (64/32 bit) are tested and should work. 
