@@ -23,12 +23,22 @@ Due to its design Fairy-Stockfish has several constraints on which variants are 
 
 If those criteria are fulfilled, there there can still be other factors that make it difficult to support in practice, but at least it should be theoretically possible. Therefore, if you want to suggest a variant that passes the above mentioned criteria and you can not find it in the [issues](https://github.com/ianfab/Fairy-Stockfish/issues) yet, feel free to create one yourself for it.
 
+## Xiangqi / 象棋
+
+#### Which graphical user interfaces can I use for Xiangqi?
+Since Fairy-Stockfish supports the common UCCI and UCI(-cyclone) protocols, likely Fairy-Stockfish works just fine with your favorite Xiangqi GUI if it supports loading external engines. Otherwise there are also multi-variant GUIs that among others support Xiangqi:
+* [LiGround](https://github.com/ml-research/liground)
+* [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip)
+
+#### Does Fairy-Stockfish follow chasing rules?
+Fairy-Stockfish only has very limited support for chasing rules. Perpetual check is prohibited, but other than that it allows any kind of chasing and repetition. Also see https://github.com/ianfab/Fairy-Stockfish/issues/55 for discussion.
+
 ## Janggi / 장기
 
-#### Which graphical user interfaces can I use for Janggi
+#### Which graphical user interfaces can I use for Janggi?
 There are two recommended GUIs for Janggi that can be used with Fairy-Stockfish:
-* [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip)
 * [LiGround](https://github.com/ml-research/liground)
+* [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip)
 
 Also see https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces for more info.
 
