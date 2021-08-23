@@ -1,4 +1,4 @@
-To set up a lichess bot with Fairy-Stockfish, it is recommended to use the lichess bot client https://github.com/ShailChoksi/lichess-bot. Follow the instructions in its readme to set up your bot account and your bot client.
+To set up a lichess bot with Fairy-Stockfish, it is recommended to use the lichess bot client https://github.com/ShailChoksi/lichess-bot. Follow the instructions in its readme to set up your bot account and your bot client. Also check the initial blog post introducing lichess bots https://lichess.org/blog/WvDNticAAMu_mHKP/welcome-lichess-bots.
 
 See https://lichess.org/@/Fairy-Stockfish for an example of a bot set up with Fairy-Stockfish.
 
