@@ -42,15 +42,15 @@ For variants marked with `*` a stronger NNUE network exists, see [the variant NN
 | extinction  | [+600.90 +-44.5](http://www.variantfishtest.org:6543/tests/view/603bbc776e23db669974e99a) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | seirawan  | [-109.83 +-19.4](http://www.variantfishtest.org:6543/tests/view/5f5d0de36e23db221d9e9177) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
-| shatranj  | [-0.69 +-12.4](http://www.variantfishtest.org:6543/tests/view/5f5d0d936e23db221d9e9175) | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
+| shatranj  | [-0.69 +-12.4](http://www.variantfishtest.org:6543/tests/view/5f5d0d936e23db221d9e9175) * | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | makruk  | [+230.16 +-16.7](http://www.variantfishtest.org:6543/tests/view/5f5d0def6e23db221d9e9179) * | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 |   |   |   |
 | makruk  | +300 +-100 * | [Bilis v1.0](https://sites.google.com/site/deuteriumengine/files/makruk) |
 | makruk  | +400 +-100 * | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home) |
 | makruk  | >+400 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html) |
-| shatranj  | >+400  | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
-| shatranj  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| shatranj  | >+400  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
+| shatranj  | >+400 * | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
+| shatranj  | >+400 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| shatranj  | >+400 * | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
 | ASEAN  | >+400 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html) |
 | sittuyin  | >+400 | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatar  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
@@ -82,8 +82,8 @@ For variants that are also supported by the normal version (i.e., variants on bo
 | shogi  | +300 *  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | shogi  | >+400 *  | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
 | shogi  | >+400 *  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| capablanca  | +700  | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
-| capablanca  | +700  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| capablanca  | +700 * | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
+| capablanca  | +700 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 
 ## Compared to human opponents
 Below is a list of mostly rough estimates about the playing strength compared to human level. Feel free to update this table if you have some information about a variant.
