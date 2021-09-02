@@ -1,6 +1,12 @@
 In order to improve playing strength compared to the classical/handcrafted evaluation, NNUE (efficiently updatable neural network) evaluation - if available for the variant - can be used to enhance playing strength. An overview of available NNUE evaluation files for variants can be found in [this spreadsheet](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing).
 
-In order to use NNUE evaluation, follow the below steps:
+### What is NNUE?
+NNUE are efficiently updateable neural networks, that were first applied to shogi, then later also applied to official Stockfish. From there it made its way into Fairy-Stockfish. Several generalizations have been applied to the architecture of the neural network, so that it can be used for different board sizes, arbitrary piece types, as well as variants with piece drops.
+
+An overview over NNUE in Stockfish can be found in the [chessprogramming wiki](https://www.chessprogramming.org/Stockfish_NNUE). 
+
+### How to use it?
+In order to use NNUE evaluation for chess variants in Fairy-Stockfish, follow the below steps:
 * Download the NNUE evaluation file you want to use from [patreon](https://www.patreon.com/ianfab). Also see the above spreadsheet for an overview.
   * [public networks](https://www.patreon.com/ianfab/posts?filters[tag]=NNUE&filters[is_public]=true)
   * [early access networks](https://www.patreon.com/ianfab/posts?filters[tag]=NNUE&filters[is_public]=false) for supporters
@@ -8,3 +14,4 @@ In order to use NNUE evaluation, follow the below steps:
   * For HalfKP networks (v1.x) use [Fairy-Stockfish 13.1](https://github.com/ianfab/Fairy-Stockfish/releases/tag/fairy_sf_13_1).
   * For HalfKA networks (v2.x) use the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases), at least Fairy-Stockfish 14. (As of now Fairy-Stockfish 14 is not released yet, so please use the latest development version)
 * Set the path of the downloaded NNUE file in the [`EvalFile` parameter](https://github.com/ianfab/Fairy-Stockfish/wiki/Settings#evalfile), either in your GUI or via the command line.
+* When you select a variant for which an NNUE file was defined in the `EvalFile`, it will start using NNUE automatically. If the GUI you are using supports to print engine debug output (such as cutechess), you can check there whether Fairy-Stockfish prints a message starting like `NNUE evaluation using ... enabled` to make sure that it correctly detected it. 
