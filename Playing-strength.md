@@ -5,7 +5,7 @@ Fairy-Stockfish outperforms most chess variant engines, except for variants wher
 For standard chess, functionality is almost identical with [official Stockfish](https://github.com/official-stockfish/Stockfish), but the slowdown (>2x) due to overhead for fairy pieces and variants leads to >100 Elo weaker performance. When using NNUE the speed difference is lower than with classical evaluation, since the variant code has much less impact on NNUE than on classical evaluation. Actually, NNUE evaluation even is faster than classical, which is why Fairy-Stockfish uses pure NNUE instead of hybrid evaluation.
 
 ### Lichess variants
-For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines. Strong NNUE networks are available for king of the hill, atomic, 3check, and racing kings.
+For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines. Strong NNUE networks are available for king of the hill, atomic, 3check, racing kings, and crazyhouse.
 
 ### Fairy chess variants
 For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, except for Shogi and Xiangqi, see below.
@@ -30,7 +30,7 @@ For variants marked with `*` a stronger NNUE network exists, see [the variant NN
 |  variant | relative elo | reference engine  |
 |---|---|---|
 | chess  | [-109.26 +-9.7](http://www.variantfishtest.org:6543/tests/view/603ba3cb6e23db669974e982) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| crazyhouse  | [-83.94 +-15.5](http://www.variantfishtest.org:6543/tests/view/603ba6316e23db669974e98a)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| crazyhouse  | [-83.94 +-15.5](http://www.variantfishtest.org:6543/tests/view/603ba6316e23db669974e98a) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | giveaway  | [+76.06 +-14.2](http://www.variantfishtest.org:6543/tests/view/603ba6436e23db669974e98e)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | atomic| [-268.47 +-17.3](http://www.variantfishtest.org:6543/tests/view/603ba46a6e23db669974e988) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | 3check  | [+278.24 +-20.3](http://www.variantfishtest.org:6543/tests/view/603ba65a6e23db669974e994) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
