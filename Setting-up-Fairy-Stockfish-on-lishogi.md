@@ -4,7 +4,11 @@ See https://lishogi.org/@/Fairy-Stockfish for an example of a bot set up with Fa
 
 ## Configuration
 ### NNUE
-If you want to use NNUE networks to improve the strength of your Fairy-Stockfish bot, make sure to define the `EvalFile` option in the `usi_options` section according to https://github.com/ianfab/Fairy-Stockfish/wiki/Settings#evalfile. Please make sure that the NNUE file (commonly named `nn.bin`) is renamed to be starting with `shogi`, e.g., `shogi.nnue`, so that the engine knows it can use this network for shogi.
+If you want to use NNUE networks to improve the strength of your Fairy-Stockfish bot, make sure to define the `EvalFile` option in the `usi_options` section according to https://github.com/ianfab/Fairy-Stockfish/wiki/Settings#evalfile.
+
+You can download an NNUE network from [patreon](https://www.patreon.com/ianfab?filters[tag]=Shogi) to use together with the latest release Fairy-Stockfish.
+
+If you instead want to use one of the NNUE networks from well known shogi engines, commonly named `nn.bin`, please use Fairy-Stockfish 13.1, since more recent releases use a different architecture, and rename the `nn.bin` to be starting with `shogi`, e.g., `shogi.nnue`, so that the engine knows it can use this network for shogi.
 
 Some options for downloading strong shogi NNUE networks:
 * Suisho4: https://t.co/xkY2oXKKJW?amp=1 -> `水匠4(210718).zip`
