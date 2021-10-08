@@ -5,13 +5,13 @@ Fairy-Stockfish outperforms most chess variant engines, except for variants wher
 For standard chess, functionality is almost identical with [official Stockfish](https://github.com/official-stockfish/Stockfish), but the slowdown (>2x) due to overhead for fairy pieces and variants leads to >100 Elo weaker performance. When using NNUE the speed difference is lower than with classical evaluation, since the variant code has much less impact on NNUE than on classical evaluation. Actually, NNUE evaluation even is faster than classical, which is why Fairy-Stockfish uses pure NNUE instead of hybrid evaluation.
 
 ### Lichess variants
-For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines. Strong NNUE networks are available for king of the hill, atomic, 3check, racing kings, and crazyhouse.
+For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines. Strong NNUE networks are available for king of the hill, atomic, 3check, racing kings, horde, and crazyhouse.
 
 ### Fairy chess variants
 For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, except for Shogi and Xiangqi, see below.
 
 ### Shogi
-When using the same NNUE evaluation as the top engine(s), Fairy-Stockfish plays on superhuman level, only a few hundred Elo below the top engines, corresponding to around 4100 in the [shogi engine rating list](https://www.qhapaq.org/shogi/) ([old](http://www.uuunuuun.com/english)). When using the handcrafted/classical evaluation, playing strength is more than 1000 Elo lower, estimated around 2700. Compared to human players this should be on top amateur to professional level.
+When using NNUE evaluation Fairy-Stockfish plays on superhuman level, at around 3800 in the [shogi engine rating list](https://www.qhapaq.org/shogi/). When using the handcrafted/classical evaluation, playing strength is more than 1000 Elo lower, estimated around 2700. Compared to human players this should be on top amateur to professional level.
 
 In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., being [2x winner of the UEC cup for Minishogi](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results). Furthermore, it is able to practically [solve small-sized shogi variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
 
@@ -36,12 +36,12 @@ For variants marked with `*` a stronger NNUE network exists, see [the variant NN
 | 3check  | [+278.24 +-20.3](http://www.variantfishtest.org:6543/tests/view/603ba65a6e23db669974e994) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | king of the hill  | [-87.63 +-15.0](http://www.variantfishtest.org:6543/tests/view/603ba64c6e23db669974e990) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | racing kings  | [-32.05 +-12.1](http://www.variantfishtest.org:6543/tests/view/603ba6536e23db669974e992) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| horde  | [-132.54 +-16.3](http://www.variantfishtest.org:6543/tests/view/6016db326e23db669974e6fc)  | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| horde  | [-132.54 +-16.3](http://www.variantfishtest.org:6543/tests/view/6016db326e23db669974e6fc) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 |   |   |   |
 | losers  | [+53.58 +-21.0](http://www.variantfishtest.org:6543/tests/view/5f91af886e23db221d9e9337) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
 | extinction  | [+600.90 +-44.5](http://www.variantfishtest.org:6543/tests/view/603bbc776e23db669974e99a) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) | [MV-SF](https://github.com/ddugovic/Stockfish)  |
-| seirawan  | [-109.83 +-19.4](http://www.variantfishtest.org:6543/tests/view/5f5d0de36e23db221d9e9177) | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
+| placement  | [+748.80 +-68.8](http://www.variantfishtest.org:6543/tests/view/5daff2676e23db1ffe4a2651) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
+| seirawan  | [-109.83 +-19.4](http://www.variantfishtest.org:6543/tests/view/5f5d0de36e23db221d9e9177) * | [Seirawan-Stockfish](https://github.com/ianfab/Seirawan-Stockfish)  |
 | shatranj  | [-0.69 +-12.4](http://www.variantfishtest.org:6543/tests/view/5f5d0d936e23db221d9e9175) * | [Shatranj-Stockfish](https://github.com/ianfab/Shatranj-Stockfish)  |
 | makruk  | [+230.16 +-16.7](http://www.variantfishtest.org:6543/tests/view/5f5d0def6e23db221d9e9179) * | [Makruk-Stockfish](https://github.com/ianfab/Makruk-Stockfish)  |
 |   |   |   |
@@ -57,15 +57,15 @@ For variants marked with `*` a stronger NNUE network exists, see [the variant NN
 | losalamos  | +600 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html) |
 | losalamos  | +700 * | [NebiyuAlien 1.45](https://sites.google.com/site/dshawul/home) |
 |   |   |   |
-| minishogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| minishogi  | +400   | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
-| minishogi  | +250  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
-| minishogi  | +250  | [Lima v2-00](https://sites.google.com/site/deuteriumengine/files/shogi-5x5)  |
-| minishogi  | +200  | [Lima v4](https://sites.google.com/view/minishogi/engines/lima)  |
+| minishogi  | >+400 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| minishogi  | +400 * | [Crazywa](http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=crazywa.git;a=summary)  |
+| minishogi  | +250 * | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
+| minishogi  | +250 * | [Lima v2-00](https://sites.google.com/site/deuteriumengine/files/shogi-5x5)  |
+| minishogi  | +200 * | [Lima v4](https://sites.google.com/view/minishogi/engines/lima)  |
 | euroshogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | euroshogi  | +400  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 |   |   |   |
-| breakthrough  | >+400  | [GameMaster 2.0](https://dke.maastrichtuniversity.nl/m.winands/loa/download.html)  |
+| breakthrough  | >+400 * | [GameMaster 2.0](https://dke.maastrichtuniversity.nl/m.winands/loa/download.html)  |
 
 ### Large-board version
 For variants that are also supported by the normal version (i.e., variants on boards <= 8x8), using the version for large boards decreases playing strength by 50-200 Elo due to lower speed and a few functional differences. Playing strength estimates for variants with large boards are given below.
