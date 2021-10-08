@@ -26,7 +26,7 @@ When no statistical uncertainty is specified, the estimate is derived from very 
 
 For variants marked with `*` a stronger NNUE network exists, see [the variant NNUE overview](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing), but the given test results always are for classical/handcrafted evaluation.
 
-### Normal version
+### 8x8 version
 |  variant | relative elo | reference engine  |
 |---|---|---|
 | chess  | [-109.26 +-9.7](http://www.variantfishtest.org:6543/tests/view/603ba3cb6e23db669974e982) * | [MV-SF](https://github.com/ddugovic/Stockfish)  |
@@ -62,8 +62,6 @@ For variants marked with `*` a stronger NNUE network exists, see [the variant NN
 | minishogi  | +250 * | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 | minishogi  | +250 * | [Lima v2-00](https://sites.google.com/site/deuteriumengine/files/shogi-5x5)  |
 | minishogi  | +200 * | [Lima v4](https://sites.google.com/view/minishogi/engines/lima)  |
-| euroshogi  | >+400  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| euroshogi  | +400  | [Shokidoki ICGA15](http://home.hccnet.nl/h.g.muller/shokidoki.html)  |
 |   |   |   |
 | breakthrough  | >+400 * | [GameMaster 2.0](https://dke.maastrichtuniversity.nl/m.winands/loa/download.html)  |
 
