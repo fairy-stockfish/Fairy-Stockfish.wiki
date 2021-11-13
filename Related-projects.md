@@ -9,8 +9,9 @@
 * Opening books: https://github.com/ianfab/books
 * Helper script for code modification: https://github.com/ianfab/fishutils
 
-### Usages of Fairy-Stockfish/pyffish
+### Usages of Fairy-Stockfish/pyffish/ffishjs
 * Chess variant server: https://github.com/gbtami/pychess-variants
+* Chess variant GUI: https://github.com/ml-research/liground
 * Distributed analysis with Fairy-Stockfish: https://github.com/gbtami/fairyfishnet
 * WASM port of Fairy-Stockfish: https://github.com/ianfab/stockfish.wasm
 
