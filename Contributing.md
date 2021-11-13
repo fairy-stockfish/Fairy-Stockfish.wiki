@@ -9,10 +9,10 @@ If you would like to contribute to this project, there are multiple ways to do s
   * bugfixes, see the [bug list](https://github.com/ianfab/Fairy-Stockfish/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
   * refactorings/cleanups
   * merging upstream changes (from https://github.com/official-stockfish/Stockfish)
-* related projects, see https://github.com/ianfab/Fairy-Stockfish/wiki/Related-projects
+* contribute to related projects, see https://github.com/ianfab/Fairy-Stockfish/wiki/Related-projects
 * documentation
   * improve/extend wiki
-  * add relevant translations to wiki (e.g., Korean, Thai, Chinese, Japanese)
+  * add relevant translations to wiki (e.g., Korean, Thai, Chinese, Japanese), or reduce language barriers by other means such as comments, posts, videos, or the like, in the respective language
 * testing
   * strength compared to other engines and human players
   * compatibility with GUIs
