@@ -8,8 +8,7 @@ An overview over NNUE in Stockfish can be found in the [chessprogramming wiki](h
 ### How to use it?
 In order to use NNUE evaluation for chess variants in Fairy-Stockfish, follow the below steps:
 * Download the NNUE evaluation file you want to use from [patreon](https://www.patreon.com/ianfab). Also see the above spreadsheet for an overview.
-  * [public networks](https://www.patreon.com/ianfab/posts?filters[tag]=NNUE&filters[is_public]=true)
-  * [early access networks](https://www.patreon.com/ianfab/posts?filters[tag]=NNUE&filters[is_public]=false) for supporters
+  * [public networks](https://www.patreon.com/ianfab/posts?filters[tag]=NNUE)
 * Download a compatible Fairy-Stockfish release.
   * For HalfKP networks (v1.x) use [Fairy-Stockfish 13.1](https://github.com/ianfab/Fairy-Stockfish/releases/tag/fairy_sf_13_1).
   * For HalfKA networks (v2.x) use the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases), at least Fairy-Stockfish 14.
