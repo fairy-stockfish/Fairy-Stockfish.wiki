@@ -16,10 +16,10 @@ When using NNUE evaluation Fairy-Stockfish plays on superhuman level, at around 
 In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., being [2x winner of the UEC cup for Minishogi](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results). Furthermore, it is able to practically [solve small-sized shogi variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
 
 ### Xiangqi
-Playing strength in Xiangqi is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level.
+When using NNUE evaluation, Fairy-Stockfish plays Xiangqi at superhuman level and is competitive with top engines. Using classical evaluation playing strength is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level.
 
 ### Janggi
-For Janggi the playing strength of Fairy-Stockfish is at least on par with professional players as well as strong engines (such as Janggidosa), see e.g. https://www.youtube.com/playlist?list=PLGE6rVolMRXZwprT9CQYz3CAvU2Y5zNnj.
+With NNUE evaluation Fairy-Stockfish in Janggi is the strongest available engine and also stronger than human players. Without NNUE playing strength still is at least on par with professional players as well as strong engines (such as Janggidosa), see e.g. https://www.youtube.com/playlist?list=PLGE6rVolMRXZwprT9CQYz3CAvU2Y5zNnj.
 
 ## Compared to engine opponents
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
@@ -70,10 +70,10 @@ For variants that are also supported by the normal version (i.e., variants on bo
 
 |  variant | relative elo | reference engine  |
 |---|---|---|
-| xiangqi  | +100 | [Cyclone 0.55](http://www.xqbase.com/league/xqcyclone.htm)
-| xiangqi  | +100 | [Elephant Eye 3.31](https://github.com/xqbase/eleeye)
-| xiangqi  | +300  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-| xiangqi  | >+500 | [MaxQi](http://home.hccnet.nl/h.g.muller/XQmaxqi.html)
+| xiangqi  | +100 * | [Cyclone 0.55](http://www.xqbase.com/league/xqcyclone.htm)
+| xiangqi  | +100 * | [Elephant Eye 3.31](https://github.com/xqbase/eleeye)
+| xiangqi  | +300 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
+| xiangqi  | >+500 * | [MaxQi](http://home.hccnet.nl/h.g.muller/XQmaxqi.html)
 | shogi  | -400 * | [apery wcsc26](https://github.com/HiraokaTakuya/apery/releases)
 | shogi  | 0 * | [Gikou 2 D9](https://github.com/gikou-official/Gikou) |
 | shogi  | +300 * | [apery (no eval file)](https://github.com/HiraokaTakuya/apery) |
@@ -82,16 +82,3 @@ For variants that are also supported by the normal version (i.e., variants on bo
 | shogi  | >+400 *  | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | capablanca  | +700 * | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
 | capablanca  | +700 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
-
-## Compared to human opponents
-Below is a list of mostly rough estimates about the playing strength compared to human level. Feel free to update this table if you have some information about a variant.
-
-|  variant | level  |
-|---|---|
-| chess | superhuman |
-| crazyhouse | superhuman |
-| janggi | superhuman |
-| xiangqi | master/grandmaster |
-| shogi | master/professional |
-| minishogi | superhuman |
-| makruk | grandmaster/superhuman |
