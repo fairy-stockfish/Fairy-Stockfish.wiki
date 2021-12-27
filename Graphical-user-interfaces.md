@@ -28,8 +28,6 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 5. Add one line similar to `"Fairy-SF" /variant=janggi -fcp "C:\fairy-stockfish-largeboard_x86-64.exe"` (adjust the path to where you put the .exe in step 1, and replace `janggi` by the default variant of your choice). Click on `commit changes` and `OK`.
 6. Click on `Engines`>`Load New 1st Engine...` and double click on Fairy-SF.
 7. The default variant you entered in step 5 should now be loaded automatically.
-#### Janggi / 장기
-For Janggi there is a [youtube video (스톡피쉬 장기 간편 설치 방법 - 업데이트)](https://www.youtube.com/watch?v=Uw_ZQ-RAb8w) explaining the installation process in Korean, including a description how to replace the fonts of the pieces. If you do not speak Korean, turn on auto-translated subtitles.
 
 #### Troubleshooting
 * If an engine-defined variant uses special moves or adjudication like, e.g., Janggi, `Test Legality` under `Options`>`General...` needs to be disabled or otherwise Winboard/XBoard might reject some engine moves or win claims.
@@ -45,3 +43,6 @@ Fairy-Stockfish also has basic support for byoyomi time controls that are suppor
 
 ## Xiangqi GUIs (UCCI/UCI-compatible)
 Fairy-Stockfish can be used in Xiangqi GUIs by adding it as a UCCI or UCI engine. In case of problems make sure that you downloaded the large-board version (`fairy-stockfish-largeboard...`), and that you are using a recent version, at least Fairy-Stockfish 13.
+
+## Janggi / 장기 GUIs
+For Janggi there is a [youtube video (신경망 이 장착 된 스톡 피쉬 장기 엔진 및 GUI 비교)](https://www.youtube.com/watch?v=nFr8E-vmlww) explaining the installation process in Korean for multiple GUIs, namely [LiGround](https://github.com/ml-research/liground), [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip), and [Gulbi](https://gulbijanggi.com/).
