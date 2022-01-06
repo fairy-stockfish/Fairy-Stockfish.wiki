@@ -14,5 +14,6 @@ In order to use NNUE evaluation for chess variants in Fairy-Stockfish, follow th
 * Download a compatible Fairy-Stockfish release.
   * For HalfKP networks (v1.x) use [Fairy-Stockfish 13.1](https://github.com/ianfab/Fairy-Stockfish/releases/tag/fairy_sf_13_1).
   * For HalfKA networks (v2.x) use the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases), at least Fairy-Stockfish 14.
+    * For Half(K)A networks after the architecture generalization (>=v2.5) at least Fairy-Stockfish 14.0.1 is required.
 * Set the path of the downloaded NNUE file in the [`EvalFile` parameter](https://github.com/ianfab/Fairy-Stockfish/wiki/Settings#evalfile), either in your GUI or via the command line.
 * When you select a variant for which an NNUE file was defined in the `EvalFile`, it will start using NNUE automatically. If the GUI you are using supports to print engine debug output (such as cutechess), you can check there whether Fairy-Stockfish prints a message starting like `NNUE evaluation using ... enabled` to make sure that it correctly detected it. 
