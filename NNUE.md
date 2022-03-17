@@ -1,16 +1,20 @@
-In order to improve playing strength compared to the classical/handcrafted evaluation, NNUE (efficiently updatable neural network) evaluation - if available for the variant - can be used to enhance playing strength. An overview of available NNUE evaluation files for variants can be found in [this spreadsheet](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing).
+In order to improve playing strength compared to the classical/handcrafted evaluation, NNUE (efficiently updatable neural network) evaluation - if available for the variant - can be used to enhance playing strength. An overview of available NNUE evaluation files for variants can be found in [this spreadsheet](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing) and the [list of networks in this wiki](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks).
 
 ### What is NNUE?
 NNUE are efficiently updateable neural networks, which were first applied to shogi, then later also applied to official Stockfish. From there it made its way into Fairy-Stockfish. Several generalizations have been applied to the architecture of the neural network so that it can be used for different board sizes, arbitrary piece types, as well as variants with piece drops.
 
-An overview over NNUE in Stockfish can be found in the [chessprogramming wiki](https://www.chessprogramming.org/Stockfish_NNUE).
+An overview over NNUE in official Stockfish can be found in the [chessprogramming wiki](https://www.chessprogramming.org/Stockfish_NNUE).
 
 ### How is it trained?
-For official Stockfish NNUE networks are trained using https://github.com/glinscott/nnue-pytorch. Variant NNUE evaluation files for Fairy-Stockfish are trained using a fork of that code which contains many generalizations for variants with respect to board size, piece types, etc. This generalized training code currently is private.
+For official Stockfish NNUE networks are trained using https://github.com/glinscott/nnue-pytorch. Variant NNUE evaluation files for Fairy-Stockfish are trained using a fork of that code which contains many generalizations for variants with respect to board size, piece types, etc.
+* Variant NNUE training code: https://github.com/ianfab/variant-nnue-pytorch
+* Fairy-Stockfish based training data generation: https://github.com/ianfab/Fairy-Stockfish/tree/tools
+
+Trained networks can be uploaded using a [form](https://forms.gle/8Am9LTqXQJo43ps79) and are then available for download [here](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing). The [list of networks](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks) should be updated accordingly.
 
 ### How to use it?
 In order to use NNUE evaluation for chess variants in Fairy-Stockfish, follow the below steps:
-* Download the NNUE evaluation file you want to use from [patreon](https://www.patreon.com/ianfab). Also see the above spreadsheet for an overview.
+* Download the NNUE evaluation file you want to use from [patreon](https://www.patreon.com/ianfab) or [google drive](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing).
 * Download a compatible Fairy-Stockfish release.
   * For HalfKP networks (v1.x) use [Fairy-Stockfish 13.1](https://github.com/ianfab/Fairy-Stockfish/releases/tag/fairy_sf_13_1).
   * For HalfKA networks (v2.x) use the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases), at least Fairy-Stockfish 14.
