@@ -4,6 +4,7 @@
   - [Graphical user interfaces](https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces)
   - [Settings](https://github.com/ianfab/Fairy-Stockfish/wiki/Settings)
   - [NNUE](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE)
+    - [List of networks](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks)
   - [Online](https://github.com/ianfab/Fairy-Stockfish/wiki/Online)
 - Advanced usage
   - [Compiling Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish)
