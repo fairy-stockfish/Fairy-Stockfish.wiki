@@ -4,6 +4,11 @@
 * Testing for bughouse based on pyffish: https://github.com/ianfab/fairyfishtest
 * Local tuning: https://github.com/ianfab/spsa
 
+### NNUE
+* Variant NNUE training: https://github.com/ianfab/variant-nnue-pytorch
+* Old variant NNUE training: https://github.com/ianfab/variant-nnue
+* Releases with built-in NNUE: https://github.com/ianfab/Fairy-Stockfish-NNUE
+
 ### Utilities for testing and development
 * Opening book generator: https://github.com/ianfab/bookgen
 * Opening books: https://github.com/ianfab/books
