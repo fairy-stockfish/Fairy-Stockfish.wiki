@@ -6,6 +6,9 @@ This is a list of current best variant NNUE networks available at [this google d
 
 |  variant | network | Elo vs. classical | comment |
 |---|---|---|---|
+| breakthrough  | [breakthrough-eac5be6c3984.nnue](https://drive.google.com/file/d/1GD4yp6qSyo7W1NDD00oAwkJ9Jqr2oZBe/view) | [+275](https://www.patreon.com/posts/57328383) |
+| bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) |
+| losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 |
 | xiangqi  | [xiangqi-83f16c17fe26.nnue](https://drive.google.com/file/d/1V26iPwxI1Jg1n5qrQLlogOFRRUcpjNQ_/view) | +541 |
 
 ### Other networks
