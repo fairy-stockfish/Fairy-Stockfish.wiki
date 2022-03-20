@@ -6,9 +6,14 @@ This is a list of current best variant NNUE networks available at [this google d
 
 |  variant | network | Elo vs. classical | comment |
 |---|---|---|---|
+| 3check  | [3check-313cc226a173.nnue](https://drive.google.com/file/d/1r5o5jboZRqND8picxuAbA0VXXMJM1HuS/view) | +276 |
+| atomic  | [atomic-1656b556971c.nnue](https://drive.google.com/file/d/1qkmSNhGWc37s2TTCsYp63VxRwXS9Ccs6/view) | +571 |
 | breakthrough  | [breakthrough-eac5be6c3984.nnue](https://drive.google.com/file/d/1GD4yp6qSyo7W1NDD00oAwkJ9Jqr2oZBe/view) | [+275](https://www.patreon.com/posts/57328383) |
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) |
+| crazyhouse  | [crazyhouse-f200ec88b240.nnue](https://drive.google.com/file/d/18mglRNQJHiYN5lL4U4gOQlXfp2rB8vkP/view) | +411 |
+| horde  | [horde-44e236c323d7.nnue](https://drive.google.com/file/d/1BRxiB8SzapdOt3oUUU1hIdGhzAeLptuO/view) | +438 |
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 |
+| racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/file/d/1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF/view) | +312 |
 | xiangqi  | [xiangqi-83f16c17fe26.nnue](https://drive.google.com/file/d/1V26iPwxI1Jg1n5qrQLlogOFRRUcpjNQ_/view) | +541 |
 
 ### Other networks
