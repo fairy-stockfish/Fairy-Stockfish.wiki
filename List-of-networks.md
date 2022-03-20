@@ -12,6 +12,7 @@ This is a list of current best variant NNUE networks available at [this google d
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) |
 | crazyhouse  | [crazyhouse-f200ec88b240.nnue](https://drive.google.com/file/d/18mglRNQJHiYN5lL4U4gOQlXfp2rB8vkP/view) | +411 |
 | horde  | [horde-44e236c323d7.nnue](https://drive.google.com/file/d/1BRxiB8SzapdOt3oUUU1hIdGhzAeLptuO/view) | +438 |
+| kingofthehill  | [kingofthehill-2103ec0a1135.nnue](https://drive.google.com/file/d/1flzNGhqwO5jKZDXbQcO1tN9xpLxFMNqi/view) | +600 | slightly weaker than the now incompatible 581cd1c0b2e5
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 |
 | racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/file/d/1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF/view) | +312 |
 | xiangqi  | [xiangqi-83f16c17fe26.nnue](https://drive.google.com/file/d/1V26iPwxI1Jg1n5qrQLlogOFRRUcpjNQ_/view) | +541 |
