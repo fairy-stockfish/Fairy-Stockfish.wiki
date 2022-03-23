@@ -10,7 +10,7 @@ This is a list of current best variant NNUE networks available at [this google d
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) |
 | capablanca  | [capablanca-e605d6d3dd31.nnue](https://drive.google.com/file/d/1-qu72tgfAmv8uRXVi-KQUiOm5edR-_lC/view) | [+191](https://www.patreon.com/posts/55257611) |
 | crazyhouse  | [crazyhouse-f200ec88b240.nnue](https://drive.google.com/file/d/18mglRNQJHiYN5lL4U4gOQlXfp2rB8vkP/view) | +411 |
-| grasshopper | [grasshopper-6cec546dadec.nnue](https://drive.google.com/file/d/1V_ljMhhBNEAESVMIcKCwn1y1I9LH58Ax/view) | +139 | Trained by @Belzedar94
+| grasshopper | [grasshopper-d138797fceaf.nnue](https://drive.google.com/file/d/1_6lBiA-1AQgRbNslgRSd_gdztkZ2-cmU/view) | +229 | Trained by @Belzedar94
 | horde  | [horde-44e236c323d7.nnue](https://drive.google.com/file/d/1BRxiB8SzapdOt3oUUU1hIdGhzAeLptuO/view) | +438 |
 | janggi  | [janggi-ffbf1d95cea2.nnue](https://drive.google.com/file/d/1FBMt_XfXz8YNfcSnrh9X122hhdMGVQpi/view) | +449 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/janggi-ffbf1d95cea2)
 | kingofthehill  | [kingofthehill-2103ec0a1135.nnue](https://drive.google.com/file/d/1flzNGhqwO5jKZDXbQcO1tN9xpLxFMNqi/view) | +600 | slightly weaker than the now incompatible 581cd1c0b2e5
