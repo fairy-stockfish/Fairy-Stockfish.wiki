@@ -22,6 +22,7 @@ This is a list of current best variant NNUE networks available at [this google d
 | racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/file/d/1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF/view) | +312 |
 | shatranj  | [shatranj-a02db369a1e2.nnue](https://drive.google.com/file/d/1KEsybaYWS-YbN4eoX2bKsF2-ennRfCu5/view) | [+156](https://www.patreon.com/posts/55404369) |
 | seirawan  | [seirawan-d6ec9a356fa8.nnue](https://drive.google.com/file/d/1SyOGCd45vr8a8W3zhYe0lUehM57NPay2/view) | [+104](https://www.patreon.com/posts/56237569) |
+| shinobi | [shinobi-4abe32d99161.nnue](https://drive.google.com/file/d/1KQF1eIfUSAqXRMPtcKR3Ewjh56nKmZwf/view) | +400 | Only compatible with Largeboards binary. Trained by @Belzedar94
 | shogi  | [shogi-878ca61334a7.nnue](https://drive.google.com/file/d/1RA0mstKWi_tH98DVdLGBamEdE8FXiSgB/view) | >+1000 |
 | xiangqi  | [xiangqi-83f16c17fe26.nnue](https://drive.google.com/file/d/1V26iPwxI1Jg1n5qrQLlogOFRRUcpjNQ_/view) | +541 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-83f16c17fe26)
 
