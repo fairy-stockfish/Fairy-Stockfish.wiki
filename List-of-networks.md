@@ -9,6 +9,7 @@ This is a list of current best variant NNUE networks available at [this google d
 | breakthrough  | [breakthrough-eac5be6c3984.nnue](https://drive.google.com/file/d/1GD4yp6qSyo7W1NDD00oAwkJ9Jqr2oZBe/view) | [+275](https://www.patreon.com/posts/57328383) |
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) |
 | capablanca  | [capablanca-e605d6d3dd31.nnue](https://drive.google.com/file/d/1-qu72tgfAmv8uRXVi-KQUiOm5edR-_lC/view) | [+191](https://www.patreon.com/posts/55257611) |
+| chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | Trained by @Belzedar94
 | crazyhouse  | [crazyhouse-f200ec88b240.nnue](https://drive.google.com/file/d/18mglRNQJHiYN5lL4U4gOQlXfp2rB8vkP/view) | +411 |
 | grasshopper | [grasshopper-d138797fceaf.nnue](https://drive.google.com/file/d/1_6lBiA-1AQgRbNslgRSd_gdztkZ2-cmU/view) | +229 | Trained by @Belzedar94
 | horde  | [horde-44e236c323d7.nnue](https://drive.google.com/file/d/1BRxiB8SzapdOt3oUUU1hIdGhzAeLptuO/view) | +438 |
