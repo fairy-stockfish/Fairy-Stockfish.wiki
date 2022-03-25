@@ -19,6 +19,7 @@ This is a list of current best variant NNUE networks available at [this google d
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 |
 | makruk  | [makruk-e14ecd7ae145.nnue](https://drive.google.com/file/d/1nqeLSEYi6YYiM1iH1F7T1MDnC2bC3ak3/view) | +199 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/makruk-e14ecd7ae145)
 | minishogi  | [minishogi-32efe2ac350b.nnue](https://drive.google.com/file/d/1i27PTJjDBukTzSRYIrADqssmDoa-nn_b/view) | +100 |
+| nightrider | [nightrider-797ce077f032](https://drive.google.com/file/d/1QqtLEDpWWS7ohja758BTVe0hYpPFBjiA/view) | +158 | Trained by @Belzedar94
 | racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/file/d/1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF/view) | +312 |
 | shatranj  | [shatranj-a02db369a1e2.nnue](https://drive.google.com/file/d/1KEsybaYWS-YbN4eoX2bKsF2-ennRfCu5/view) | [+156](https://www.patreon.com/posts/55404369) |
 | seirawan  | [seirawan-d6ec9a356fa8.nnue](https://drive.google.com/file/d/1SyOGCd45vr8a8W3zhYe0lUehM57NPay2/view) | [+104](https://www.patreon.com/posts/56237569) |
