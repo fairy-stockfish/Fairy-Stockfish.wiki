@@ -6,7 +6,8 @@
 
 ### NNUE
 * Variant NNUE training: https://github.com/ianfab/variant-nnue-pytorch
-* Old variant NNUE training: https://github.com/ianfab/variant-nnue
+* Training data generator: https://github.com/ianfab/Fairy-Stockfish/tree/tools
+* Old training data generator and trainer: https://github.com/ianfab/variant-nnue
 * Releases with built-in NNUE: https://github.com/ianfab/Fairy-Stockfish-NNUE
 
 ### Utilities for testing and development
@@ -17,8 +18,10 @@
 ### Usages of Fairy-Stockfish/pyffish/ffishjs
 * Chess variant server: https://github.com/gbtami/pychess-variants
 * Chess variant GUI: https://github.com/ml-research/liground
+* Minimalistic generic chess variant GUI: https://github.com/ianfab/FairyFishGUI
 * Distributed analysis with Fairy-Stockfish: https://github.com/gbtami/fairyfishnet
 * WASM port of Fairy-Stockfish: https://github.com/ianfab/stockfish.wasm
+* Chess variant puzzle generator: https://github.com/ianfab/chess-variant-puzzler
 
 ### Other more specialized Stockfish variant forks (mostly superseded Fairy-Stockfish)
 * Multi-variant Stockfish: https://github.com/ddugovic/Stockfish
