@@ -4,6 +4,9 @@ For offline usage of Fairy-Stockfish, download the [latest release](https://gith
 
 There are several chess variant GUIs with different strengths and weaknesses, so please check which one best suits your use case. If you want to do analysis for common chess variants, LiGround and PyChess should be good options for easy to use GUIs. If you are more interested in running engine matches, cutechess is a very good choice. For custom variants and the most feature-rich GUI you can use WinBoard/XBoard, which however is less stable than the other options.
 
+## FairyFishGUI
+[FairyFishGUI](https://github.com/ianfab/FairyFishGUI) is a minimalistic generic GUI for Fairy-Stockfish supporting the same set of variants as Fairy-Stockfish, including user-defined variants from a variants.ini file. It is very limited in its features and design, so in case one of the other below GUIs supports a variant they likely are preferable. However, for arbitrary variants this GUI can serve as a fallback when none of the other alternatives supports a given variant.
+
 ## LiGround
 [LiGround](https://github.com/ml-research/liground) is a modern cross-platform chess variant GUI. It supports all lichess variants, as well as all major regional variants (Xiangqi, Shogi, Janggi, Makruk). Since the project still is rather new, it is not as feature rich as the other GUIs yet.
 
