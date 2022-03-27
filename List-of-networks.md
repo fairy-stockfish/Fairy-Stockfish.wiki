@@ -18,7 +18,7 @@ This is a list of current best variant NNUE networks available at [this google d
 | kinglet | [kinglet-7e7b5aaa851e.nnue](https://drive.google.com/file/d/1id95-uZiDCxIO2ywhNzh8X3cvEUlXjmM/view) | +127 | Trained by @Belzedar94
 | kingofthehill  | [kingofthehill-2103ec0a1135.nnue](https://drive.google.com/file/d/1flzNGhqwO5jKZDXbQcO1tN9xpLxFMNqi/view) | +600 | slightly weaker than the now incompatible 581cd1c0b2e5
 | knightmate  | [knightmate-2bf8280665d3.nnue](https://drive.google.com/file/d/1c2d8aiMfOyrKHwl-yAriHIFDf0pYbKQz/view) | [+171](https://www.patreon.com/posts/55758807) |
-| los alamos | [losalamos-dd80f372e2f7.nnue](https://drive.google.com/file/d/1_st5a2TOP1WtgG-WeiD5jHBMIKBnfqk0/view) | +40 | Trained by @Belzedar94
+| losalamos | [losalamos-dd80f372e2f7.nnue](https://drive.google.com/file/d/1_st5a2TOP1WtgG-WeiD5jHBMIKBnfqk0/view) | +40 | Trained by @Belzedar94
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 |
 | makruk  | [makruk-e14ecd7ae145.nnue](https://drive.google.com/file/d/1nqeLSEYi6YYiM1iH1F7T1MDnC2bC3ak3/view) | +199 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/makruk-e14ecd7ae145)
 | minishogi  | [minishogi-32efe2ac350b.nnue](https://drive.google.com/file/d/1i27PTJjDBukTzSRYIrADqssmDoa-nn_b/view) | +100 |
