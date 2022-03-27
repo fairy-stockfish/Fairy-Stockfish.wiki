@@ -1,5 +1,5 @@
 ## Overview
-Fairy-Stockfish outperforms most chess variant engines, except for variants where many highly specialized engines exist (e.g., Shogi), and is the strongest engine in a variety of variants such as Janggi, Sittuyin, Capablanca chess, etc. For some variants NNUE networks are available that can further improve playing strength, see the [patreon page](https://www.patreon.com/ianfab) and the [variant NNUE overview spreadsheet](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing).
+Fairy-Stockfish outperforms most chess variant engines, except for variants where many highly specialized engines exist (e.g., Shogi), and is the strongest engine in a variety of variants such as Janggi, Sittuyin, Capablanca chess, etc. For some variants NNUE networks are available that can further improve playing strength, see the [list of NNUE networks](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks).
 
 ### Chess
 For standard chess, functionality is almost identical with [official Stockfish](https://github.com/official-stockfish/Stockfish), but the slowdown (>2x) due to overhead for fairy pieces and variants leads to >100 Elo weaker performance. When using NNUE the speed difference is lower than with classical evaluation, since the variant code has much less impact on NNUE than on classical evaluation. Actually, NNUE evaluation even is faster than classical, which is why Fairy-Stockfish uses pure NNUE instead of hybrid evaluation.
@@ -13,13 +13,13 @@ For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), p
 ### Shogi
 When using NNUE evaluation Fairy-Stockfish plays on superhuman level, at around 3800 in the [shogi engine rating list](https://www.qhapaq.org/shogi/). When using the handcrafted/classical evaluation, playing strength is more than 1000 Elo lower, estimated around 2700. Compared to human players this should be on top amateur to professional level.
 
-In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., being [2x winner of the UEC cup for Minishogi](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results). Furthermore, it is able to practically [solve small-sized shogi variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
+In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., being [3x winner of the UEC cup for Minishogi](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results). Furthermore, it is able to practically [solve small-sized shogi variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
 
 ### Xiangqi
 When using NNUE evaluation, Fairy-Stockfish plays Xiangqi at superhuman level and is competitive with top engines. Using classical evaluation playing strength is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level.
 
 ### Janggi
-With NNUE evaluation Fairy-Stockfish in Janggi is the strongest available engine and also stronger than human players. Without NNUE playing strength still is at least on par with professional players as well as strong engines (such as Janggidosa), see e.g. https://www.youtube.com/playlist?list=PLGE6rVolMRXZwprT9CQYz3CAvU2Y5zNnj.
+With NNUE evaluation Fairy-Stockfish in Janggi is the strongest available engine and also stronger than pro players. Without NNUE playing strength still is at least on par with professional players as well as strong engines (such as Janggidosa), see e.g. https://www.youtube.com/playlist?list=PLGE6rVolMRXZwprT9CQYz3CAvU2Y5zNnj.
 
 ## Compared to engine opponents
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
