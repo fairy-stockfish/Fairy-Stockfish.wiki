@@ -24,7 +24,7 @@ This is a list of current best variant NNUE networks available at [this google d
 | minishogi  | [minishogi-32efe2ac350b.nnue](https://drive.google.com/file/d/1i27PTJjDBukTzSRYIrADqssmDoa-nn_b/view) | +100 |
 | nightrider | [nightrider-797ce077f032.nnue](https://drive.google.com/file/d/1QqtLEDpWWS7ohja758BTVe0hYpPFBjiA/view) | +158 | Trained by @Belzedar94
 | orda | [orda-af8fab8f210b.nnue](https://drive.google.com/file/d/1feTfj9CnhHYht-Ij1irQ1PLu6UFhucqd/view) | +205 | Trained by @Belzedar94
-| ordamirror | [ordamirror-b432a42e3738.nnue]https://drive.google.com/file/d/1Fn1D5bUvgig0kj3xN_T20xKA9aauKQQ0/view) | +473 | Trained by @Belzedar94
+| ordamirror | [ordamirror-b432a42e3738.nnue](https://drive.google.com/file/d/1Fn1D5bUvgig0kj3xN_T20xKA9aauKQQ0/view) | +473 | Trained by @Belzedar94
 | racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/file/d/1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF/view) | +312 |
 | shatranj  | [shatranj-a02db369a1e2.nnue](https://drive.google.com/file/d/1KEsybaYWS-YbN4eoX2bKsF2-ennRfCu5/view) | [+156](https://www.patreon.com/posts/55404369) |
 | seirawan  | [seirawan-d6ec9a356fa8.nnue](https://drive.google.com/file/d/1SyOGCd45vr8a8W3zhYe0lUehM57NPay2/view) | [+104](https://www.patreon.com/posts/56237569) |
