@@ -1,6 +1,6 @@
-### Current best networks
+### Current best NNUE networks
 
-This is a list of current best variant NNUE networks available at [this google drive folder](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing) that are compatible with latest official Fairy-Stockfish. 
+This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE) networks available at [this google drive folder](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing) that are compatible with latest official Fairy-Stockfish. 
 
 |  variant | network | Elo vs. classical | comment |
 |---|---|---|---|
