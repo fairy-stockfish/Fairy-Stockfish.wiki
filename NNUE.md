@@ -10,7 +10,7 @@ For official Stockfish NNUE networks are trained using https://github.com/glinsc
 * Variant NNUE training code: https://github.com/ianfab/variant-nnue-pytorch
 * Fairy-Stockfish based training data generation: https://github.com/ianfab/Fairy-Stockfish/tree/tools
 
-Trained networks can be uploaded using a [form](https://forms.gle/8Am9LTqXQJo43ps79) and are then available for download [here](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing). The [list of networks](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks) should be updated accordingly.
+Documentation about the data generation and training process is available at https://github.com/ianfab/variant-nnue-pytorch/wiki. Trained networks can be uploaded using a [google form](https://forms.gle/8Am9LTqXQJo43ps79) and are then available for download [here](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing). The [list of networks](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks) should be updated accordingly after a new strongest network has been uploaded.
 
 ### How to use it?
 In order to use NNUE evaluation for chess variants in Fairy-Stockfish, follow the below steps:
