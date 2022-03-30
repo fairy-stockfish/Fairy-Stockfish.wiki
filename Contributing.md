@@ -9,6 +9,7 @@ If you would like to contribute to this project, there are multiple ways to do s
   * bugfixes, see the [bug list](https://github.com/ianfab/Fairy-Stockfish/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
   * refactorings/cleanups
   * merging upstream changes (from https://github.com/official-stockfish/Stockfish)
+* training variant NNUE evaluation, also see https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE
 * contribute to related projects, see https://github.com/ianfab/Fairy-Stockfish/wiki/Related-projects
 * documentation
   * improve/extend wiki
