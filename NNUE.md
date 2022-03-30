@@ -1,4 +1,4 @@
-In order to improve playing strength compared to the classical/handcrafted evaluation, NNUE (efficiently updatable neural network) evaluation - if available for the variant - can be used to enhance playing strength. An overview of available NNUE evaluation files for variants can be found in the [list of networks in this wiki](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks).
+In order to improve playing strength compared to the classical/handcrafted evaluation, NNUE (efficiently updatable neural network) evaluation - if available for the variant - can be used. An overview of available NNUE evaluation files for variants can be found in the [list of networks in this wiki](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks).
 
 ### What is NNUE?
 NNUE are efficiently updateable neural networks, which were first applied to shogi, then later also applied to official Stockfish. From there it made its way into Fairy-Stockfish. Several generalizations have been applied to the architecture of the neural network so that it can be used for different board sizes, arbitrary piece types, as well as variants with piece drops.
