@@ -12,7 +12,7 @@ This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-St
 | chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | Trained by @Belzedar94
 | crazyhouse  | [crazyhouse-c9e0558c0f73.nnue](https://drive.google.com/file/d/1vx-cgA4GtM_8ruZG_tIhGExrv5Antm9D/view) | +570 | Trained by @Belzedar94
 | empire | [empire-d14c0d04359e.nnue](https://drive.google.com/file/d/1SmUWE2cvU1N2SFD9qRoWq8o2_9Bk9CGV/view) | +227 | Trained by @Belzedar94
-| extinction | [extinction-1c3bc69b8acb.nnue](https://drive.google.com/file/d/1IvtkkL7PwJEAb5B2vTwPY8TskLRzB4Xs/view) | +210 | Still weaker than the incompatible v1.4. Trained by @Belzedar94
+| extinction | [extinction-085f1d6d7cf9.nnue](https://drive.google.com/file/d/1a4a45Q4V4sXHPJz0pe0r-kAqAmqzDvJr/view) | +448 | Still weaker than the incompatible v1.4. Trained by @Belzedar94
 | grand | [grand-596776a80f03.nnue](https://drive.google.com/file/d/1Cpc_XRsnrDR4lMdyt6VGmWEp6bFx3yQ_/view) | +119 | Trained by @Belzedar94
 | grasshopper | [grasshopper-d138797fceaf.nnue](https://drive.google.com/file/d/1_6lBiA-1AQgRbNslgRSd_gdztkZ2-cmU/view) | +229 | Trained by @Belzedar94
 | horde  | [horde-44e236c323d7.nnue](https://drive.google.com/file/d/1BRxiB8SzapdOt3oUUU1hIdGhzAeLptuO/view) | +438 |
