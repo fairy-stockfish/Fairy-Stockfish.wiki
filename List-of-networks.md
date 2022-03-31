@@ -10,7 +10,7 @@ This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-St
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) |
 | capablanca  | [capablanca-e605d6d3dd31.nnue](https://drive.google.com/file/d/1-qu72tgfAmv8uRXVi-KQUiOm5edR-_lC/view) | [+191](https://www.patreon.com/posts/55257611) |
 | chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | Trained by @Belzedar94
-| crazyhouse  | [crazyhouse-c9e0558c0f73.nnue](https://drive.google.com/file/d/1vx-cgA4GtM_8ruZG_tIhGExrv5Antm9D/view) | +570 | Trained by @Belzedar94
+| crazyhouse  | [crazyhouse-f0782c10a2d4.nnue](https://drive.google.com/file/d/1t1Wuvz0sZtgwu9iSLdgYyxwh0JMhSEAn/view) | +649 | Trained by @Belzedar94
 | empire | [empire-d14c0d04359e.nnue](https://drive.google.com/file/d/1SmUWE2cvU1N2SFD9qRoWq8o2_9Bk9CGV/view) | +227 | Trained by @Belzedar94
 | extinction | [extinction-085f1d6d7cf9.nnue](https://drive.google.com/file/d/1a4a45Q4V4sXHPJz0pe0r-kAqAmqzDvJr/view) | +448 | Still weaker than the incompatible v1.4. Trained by @Belzedar94
 | grand | [grand-596776a80f03.nnue](https://drive.google.com/file/d/1Cpc_XRsnrDR4lMdyt6VGmWEp6bFx3yQ_/view) | +119 | Trained by @Belzedar94
