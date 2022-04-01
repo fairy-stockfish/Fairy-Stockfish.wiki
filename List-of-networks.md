@@ -39,7 +39,7 @@ This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-St
 | sittuyin | [sittuyin-3c3ed74dbe54.nnue](https://drive.google.com/file/d/1ddJCD22XqZhkz1VHdrxCy1_OTYYDWf0Y/view) | +86 | Trained by @Belzedar94
 | synochess | [synochess-42aaabb0581f.nnue](https://drive.google.com/file/d/1-XufM85Ijt5rH0CRwXrDKBDcRcM0kuzY/view) | +105 | Only compatible with Largeboards binary. Trained by @Belzedar94
 | torishogi | [torishogi-0c3670e88a63.nnue](https://drive.google.com/file/d/12IgQRwjzny6oRTeu_7nZapwHskk1GmZR/view) | +368 | Trained by @Belzedar94
-| xiangqi  | [xiangqi-83f16c17fe26.nnue](https://drive.google.com/file/d/1V26iPwxI1Jg1n5qrQLlogOFRRUcpjNQ_/view) | +541 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-83f16c17fe26)
+| xiangqi  | [xiangqi-28d6221e2440.nnue](https://drive.google.com/file/d/1DHn3oU_XG1WrWdjtv9-lH3LrRA_5fTB5/view) | +585 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-28d6221e2440)
 
 ### Other networks
 
