@@ -41,6 +41,8 @@ This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-St
 | torishogi | [torishogi-0c3670e88a63.nnue](https://drive.google.com/file/d/12IgQRwjzny6oRTeu_7nZapwHskk1GmZR/view) | +368 | Trained by @Belzedar94
 | xiangqi  | [xiangqi-28d6221e2440.nnue](https://drive.google.com/file/d/1DHn3oU_XG1WrWdjtv9-lH3LrRA_5fTB5/view) | +585 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-28d6221e2440)
 
+For all the variants that benefit from using a standard chess NNUE net such as for Placement, the strongest compatible net is [46832cfbead3.nnue](https://tests.stockfishchess.org/api/nn/nn-46832cfbead3.nnue).
+
 ### Other networks
 
 This is a list of older or experimental NNUE networks. You can also find an overview of some older networks in [this spreadsheet](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing).
