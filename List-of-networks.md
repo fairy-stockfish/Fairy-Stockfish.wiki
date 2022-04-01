@@ -11,7 +11,7 @@ This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-St
 | cambodian | [cambodian-61446a01a1ed.nnue](https://drive.google.com/file/d/1rBH7_b9C2fpNs21p7m_B7EkSs1TMY89Z/view) | +69 | Trained by @Belzedar94
 | capablanca  | [capablanca-e605d6d3dd31.nnue](https://drive.google.com/file/d/1-qu72tgfAmv8uRXVi-KQUiOm5edR-_lC/view) | [+191](https://www.patreon.com/posts/55257611) | Also compatible to gothic, embassy, caparandom
 | chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | Trained by @Belzedar94
-| chess | [nn-3475407dc199.nnue](https://tests.stockfishchess.org/api/nn/nn-3475407dc199.nnue) | +300 | Net from official SF
+| chess | [nn-46832cfbead3.nnue](https://tests.stockfishchess.org/api/nn/nn-46832cfbead3.nnue) | +300 | Net from official SF
 | crazyhouse  | [crazyhouse-f0782c10a2d4.nnue](https://drive.google.com/file/d/1t1Wuvz0sZtgwu9iSLdgYyxwh0JMhSEAn/view) | +649 | Trained by @Belzedar94
 | empire | [empire-d14c0d04359e.nnue](https://drive.google.com/file/d/1SmUWE2cvU1N2SFD9qRoWq8o2_9Bk9CGV/view) | +227 | Trained by @Belzedar94
 | extinction | [extinction-085f1d6d7cf9.nnue](https://drive.google.com/file/d/1a4a45Q4V4sXHPJz0pe0r-kAqAmqzDvJr/view) | +448 | Still weaker than the incompatible v1.4. Trained by @Belzedar94
@@ -40,8 +40,6 @@ This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-St
 | synochess | [synochess-42aaabb0581f.nnue](https://drive.google.com/file/d/1-XufM85Ijt5rH0CRwXrDKBDcRcM0kuzY/view) | +105 | Only compatible with Largeboards binary. Trained by @Belzedar94
 | torishogi | [torishogi-0c3670e88a63.nnue](https://drive.google.com/file/d/12IgQRwjzny6oRTeu_7nZapwHskk1GmZR/view) | +368 | Trained by @Belzedar94
 | xiangqi  | [xiangqi-28d6221e2440.nnue](https://drive.google.com/file/d/1DHn3oU_XG1WrWdjtv9-lH3LrRA_5fTB5/view) | +585 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-28d6221e2440)
-
-For all the variants that benefit from using a standard chess NNUE net such as for Placement, the strongest compatible net is [46832cfbead3.nnue](https://tests.stockfishchess.org/api/nn/nn-46832cfbead3.nnue).
 
 ### Other networks
 
