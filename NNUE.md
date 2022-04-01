@@ -3,7 +3,7 @@ In order to improve playing strength compared to the classical/handcrafted evalu
 ### What is NNUE?
 NNUE are efficiently updateable neural networks, which were first applied to shogi, then later also applied to official Stockfish. From there it made its way into Fairy-Stockfish. Several generalizations have been applied to the architecture of the neural network so that it can be used for different board sizes, arbitrary piece types, as well as variants with piece drops.
 
-An overview over NNUE in official Stockfish can be found in the [chessprogramming wiki](https://www.chessprogramming.org/Stockfish_NNUE).
+An overview over NNUE in official Stockfish can be found in the [chessprogramming wiki](https://www.chessprogramming.org/Stockfish_NNUE) as well as in the [documentation of the training code](https://github.com/ianfab/variant-nnue-pytorch/blob/master/docs/nnue.md).
 
 ### How is it trained?
 For official Stockfish NNUE networks are trained using https://github.com/glinscott/nnue-pytorch. Variant NNUE evaluation files for Fairy-Stockfish are trained using a fork of that code which contains many generalizations for variants with respect to board size, piece types, etc.
