@@ -1,14 +1,17 @@
+If you are not familiar with NNUE yet, see the [introduction in this wiki](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE) for more information.
+
 ### Current best NNUE networks
 
 This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE) networks available at [this google drive folder](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing) that are compatible with latest official Fairy-Stockfish. 
 
 |  variant | network | Elo vs. classical | comment |
 |---|---|---|---|
-| 3check  | [3check-313cc226a173.nnue](https://drive.google.com/file/d/1r5o5jboZRqND8picxuAbA0VXXMJM1HuS/view) | +276 | Also compatible to 5check
+| 3check  | [3check-313cc226a173.nnue](https://drive.google.com/file/d/1r5o5jboZRqND8picxuAbA0VXXMJM1HuS/view) | +276 |
+| 5check  |  |  | Compatible to 3check networks
 | atomic  | [atomic-1656b556971c.nnue](https://drive.google.com/file/d/1qkmSNhGWc37s2TTCsYp63VxRwXS9Ccs6/view) | +571 |
 | breakthrough  | [breakthrough-eac5be6c3984.nnue](https://drive.google.com/file/d/1GD4yp6qSyo7W1NDD00oAwkJ9Jqr2oZBe/view) | [+275](https://www.patreon.com/posts/57328383) |
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) |
-| cambodian | [cambodian-61446a01a1ed.nnue](https://drive.google.com/file/d/1rBH7_b9C2fpNs21p7m_B7EkSs1TMY89Z/view) | +69 | Trained by @Belzedar94
+| cambodian |  |  | Compatible with makruk networks
 | capablanca  | [capablanca-e605d6d3dd31.nnue](https://drive.google.com/file/d/1-qu72tgfAmv8uRXVi-KQUiOm5edR-_lC/view) | [+191](https://www.patreon.com/posts/55257611) | Also compatible to gothic, embassy, caparandom
 | chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | Trained by @Belzedar94
 | chess | [nn-46832cfbead3.nnue](https://tests.stockfishchess.org/api/nn/nn-46832cfbead3.nnue) | +300 | Net from official SF
@@ -26,11 +29,11 @@ This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-St
 | losalamos | [losalamos-dd80f372e2f7.nnue](https://drive.google.com/file/d/1_st5a2TOP1WtgG-WeiD5jHBMIKBnfqk0/view) | +40 | Trained by @Belzedar94
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 |
 | makruk  | [makruk-e14ecd7ae145.nnue](https://drive.google.com/file/d/1nqeLSEYi6YYiM1iH1F7T1MDnC2bC3ak3/view) | +199 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/makruk-e14ecd7ae145)
-| minishogi  | [minishogi-32efe2ac350b.nnue](https://drive.google.com/file/d/1i27PTJjDBukTzSRYIrADqssmDoa-nn_b/view) | +100 |
+| minishogi  | [minishogi-32efe2ac350b.nnue](https://drive.google.com/file/d/1i27PTJjDBukTzSRYIrADqssmDoa-nn_b/view) | +100 | 1st place in [14th UEC cup](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results#14th-uec-cup-minishogi-2022)
 | nightrider | [nightrider-797ce077f032.nnue](https://drive.google.com/file/d/1QqtLEDpWWS7ohja758BTVe0hYpPFBjiA/view) | +158 | Trained by @Belzedar94
 | orda | [orda-af8fab8f210b.nnue](https://drive.google.com/file/d/1feTfj9CnhHYht-Ij1irQ1PLu6UFhucqd/view) | +205 | Trained by @Belzedar94
 | ordamirror | [ordamirror-b432a42e3738.nnue](https://drive.google.com/file/d/1Fn1D5bUvgig0kj3xN_T20xKA9aauKQQ0/view) | +473 | Trained by @Belzedar94
-| placement |  | +300 | Compatible with chess nets
+| placement |  | | Compatible with chess (`nn-...`) networks
 | racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/file/d/1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF/view) | +312 |
 | shatranj  | [shatranj-a02db369a1e2.nnue](https://drive.google.com/file/d/1KEsybaYWS-YbN4eoX2bKsF2-ennRfCu5/view) | [+156](https://www.patreon.com/posts/55404369) |
 | seirawan  | [seirawan-d6ec9a356fa8.nnue](https://drive.google.com/file/d/1SyOGCd45vr8a8W3zhYe0lUehM57NPay2/view) | [+104](https://www.patreon.com/posts/56237569) |
@@ -41,6 +44,8 @@ This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-St
 | synochess | [synochess-42aaabb0581f.nnue](https://drive.google.com/file/d/1-XufM85Ijt5rH0CRwXrDKBDcRcM0kuzY/view) | +105 | Only compatible with Largeboards binary. Trained by @Belzedar94
 | torishogi | [torishogi-0c3670e88a63.nnue](https://drive.google.com/file/d/12IgQRwjzny6oRTeu_7nZapwHskk1GmZR/view) | +368 | Trained by @Belzedar94
 | xiangqi  | [xiangqi-28d6221e2440.nnue](https://drive.google.com/file/d/1DHn3oU_XG1WrWdjtv9-lH3LrRA_5fTB5/view) | +585 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-28d6221e2440)
+
+When a variant is specified as compatible to networks of a different variant, such as cambodian->makruk, the NNUE network can simply be used with the current name, it does **not** need to be renamed. E.g., `makruk-....nnue` can be directly used for cambodian as well as makruk.
 
 ### Other networks
 
