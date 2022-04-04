@@ -15,6 +15,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | capablanca  | [capablanca-e605d6d3dd31.nnue](https://drive.google.com/file/d/1-qu72tgfAmv8uRXVi-KQUiOm5edR-_lC/view) | [+191](https://www.patreon.com/posts/55257611) | Also compatible to gothic, embassy, caparandom
 | chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | Trained by @Belzedar94
 | chess | [nn-46832cfbead3.nnue](https://tests.stockfishchess.org/api/nn/nn-46832cfbead3.nnue) | +300 | Net from official SF
+| coregal | [coregal-fd05f101ebca.nnue](https://drive.google.com/file/d/1dYHcHl4BHxQv_Y2topc61gSswshnY5V5/view) | +49 | Trained by @Belzedar94
 | courier | [courier-3c1762801b7a.nnue](https://drive.google.com/file/d/1vX1CbKhUBWjkHm0V9gdKDzAhbMPKrs-T/view) | +54 | Trained by @Belzedar94
 | crazyhouse  | [crazyhouse-f0782c10a2d4.nnue](https://drive.google.com/file/d/1t1Wuvz0sZtgwu9iSLdgYyxwh0JMhSEAn/view) | +649 | Trained by @Belzedar94
 | empire | [empire-d14c0d04359e.nnue](https://drive.google.com/file/d/1SmUWE2cvU1N2SFD9qRoWq8o2_9Bk9CGV/view) | +227 | Trained by @Belzedar94
