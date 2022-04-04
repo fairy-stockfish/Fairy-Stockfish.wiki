@@ -2,7 +2,7 @@ If you are not familiar with NNUE yet, see the [introduction in this wiki](https
 
 ### Current best NNUE networks
 
-This is an alphabetical list of current best variant [NNUE](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE) networks available at [this google drive folder](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing) that are compatible with latest official Fairy-Stockfish. 
+This is an alphabetical list of current best variant [NNUE](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE) networks available at [this google drive folder](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing) that are compatible with the latest Fairy-Stockfish release and development version. 
 
 |  variant | network | Elo vs. classical | comment |
 |---|---|---|---|
