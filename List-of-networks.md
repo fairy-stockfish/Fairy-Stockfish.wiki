@@ -12,6 +12,7 @@ This is a list of current best variant [NNUE](https://github.com/ianfab/Fairy-St
 | capablanca  | [capablanca-e605d6d3dd31.nnue](https://drive.google.com/file/d/1-qu72tgfAmv8uRXVi-KQUiOm5edR-_lC/view) | [+191](https://www.patreon.com/posts/55257611) | Also compatible to gothic, embassy, caparandom
 | chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | Trained by @Belzedar94
 | chess | [nn-46832cfbead3.nnue](https://tests.stockfishchess.org/api/nn/nn-46832cfbead3.nnue) | +300 | Net from official SF
+| courier | [courier-3c1762801b7a.nnue](https://drive.google.com/file/d/1vX1CbKhUBWjkHm0V9gdKDzAhbMPKrs-T/view) | +54 | Trained by @Belzedar94
 | crazyhouse  | [crazyhouse-f0782c10a2d4.nnue](https://drive.google.com/file/d/1t1Wuvz0sZtgwu9iSLdgYyxwh0JMhSEAn/view) | +649 | Trained by @Belzedar94
 | empire | [empire-d14c0d04359e.nnue](https://drive.google.com/file/d/1SmUWE2cvU1N2SFD9qRoWq8o2_9Bk9CGV/view) | +227 | Trained by @Belzedar94
 | extinction | [extinction-085f1d6d7cf9.nnue](https://drive.google.com/file/d/1a4a45Q4V4sXHPJz0pe0r-kAqAmqzDvJr/view) | +448 | Still weaker than the incompatible v1.4. Trained by @Belzedar94
