@@ -18,7 +18,8 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | coregal | [coregal-fd05f101ebca.nnue](https://drive.google.com/file/d/1dYHcHl4BHxQv_Y2topc61gSswshnY5V5/view) | +49 | Trained by @Belzedar94
 | courier | [courier-3c1762801b7a.nnue](https://drive.google.com/file/d/1vX1CbKhUBWjkHm0V9gdKDzAhbMPKrs-T/view) | +54 | Trained by @Belzedar94
 | crazyhouse  | [crazyhouse-f0782c10a2d4.nnue](https://drive.google.com/file/d/1t1Wuvz0sZtgwu9iSLdgYyxwh0JMhSEAn/view) | +649 | Trained by @Belzedar94
-| empire | [empire-d14c0d04359e.nnue](https://drive.google.com/file/d/1SmUWE2cvU1N2SFD9qRoWq8o2_9Bk9CGV/view) | +227 | Trained by @Belzedar94
+| empire | [empire-d14c0d04359e.nnue](https://drive.google.com/file/d/1SmUWE2cvU1N2SFD9qRoWq8o2_9Bk9CGV/view) | +367 | Trained by @Belzedar94
+| euroshogi | [euroshogi-19fc87111c01.nnue](https://drive.google.com/file/d/1y18kXO2LmPl24Rm0QtgJUmY4K_r-nUcA/view) | +227 | Trained by @Belzedar94
 | extinction | [extinction-4866c9c5c2b6.nnue](https://drive.google.com/file/d/1Z5Tw7_rOn03d_MiTgQMFbflqQdnJVA1x/view) | +556 | slightly weaker than the now incompatible v1.4 (60 elo). Trained by @Belzedar94
 | grand | [grand-596776a80f03.nnue](https://drive.google.com/file/d/1Cpc_XRsnrDR4lMdyt6VGmWEp6bFx3yQ_/view) | +119 | Trained by @Belzedar94
 | grasshopper | [grasshopper-d138797fceaf.nnue](https://drive.google.com/file/d/1_6lBiA-1AQgRbNslgRSd_gdztkZ2-cmU/view) | +229 | Trained by @Belzedar94
