@@ -34,8 +34,8 @@ The following UCI options are added or changed compared to official Stockfish. S
 
     Example: `nn-2eb2e0707c2b.nnue;kingofthehill-86a538a53974.nnue`
 
-    Fairy-Stockfish automatically selects the matching NNUE file when loading a variant based on the prefix of the file name.
-    For all variants except `chess` the file name has to start with the variant name. For standard chess, `nn-` is also accepted as prefix.
+    Fairy-Stockfish automatically selects the matching NNUE file from the list in `EvalFile` based on comparison of the variant name with the prefix of the file name, therefore you do not need to reset this option when switching variants.
+    For all variants except `chess` the file name has to start with the variant name. For standard chess, `nn-` is accepted as prefix.
 
     Depending on the location on the file system, the filename might have to include the full path to the folder/directory that contains the file.
     Other locations, such as the directory that contains the binary and the working directory, are also searched.
