@@ -31,6 +31,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | knightmate  | [knightmate-2bf8280665d3.nnue](https://drive.google.com/file/d/1c2d8aiMfOyrKHwl-yAriHIFDf0pYbKQz/view) | [+171](https://www.patreon.com/posts/55758807) |
 | losalamos | [losalamos-dd80f372e2f7.nnue](https://drive.google.com/file/d/1_st5a2TOP1WtgG-WeiD5jHBMIKBnfqk0/view) | +40 | Trained by @Belzedar94
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 |
+| makpong | [makpong-75299b96ab1d.nnue](https://drive.google.com/file/d/17i5qmRIvFNCgcvqxxX3aR5Uioi4dJi0M/view) | +492 | Trained by @Belzedar94
 | makruk  | [makruk-e14ecd7ae145.nnue](https://drive.google.com/file/d/1nqeLSEYi6YYiM1iH1F7T1MDnC2bC3ak3/view) | +199 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/makruk-e14ecd7ae145)
 | makrukhouse | [makrukhouse-200da8bf0331.nnue](https://drive.google.com/file/d/1pSMfM0qAaxwPdTCNZejFvzuD5meRncB1/view) | +275 | Trained by @Belzedar94
 | minishogi  | [minishogi-32efe2ac350b.nnue](https://drive.google.com/file/d/1i27PTJjDBukTzSRYIrADqssmDoa-nn_b/view) | +100 | 1st place in [14th UEC cup](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results#14th-uec-cup-minishogi-2022)
