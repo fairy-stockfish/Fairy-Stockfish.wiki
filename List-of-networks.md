@@ -8,6 +8,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 |---|---|---|---|
 | 3check  | [3check-313cc226a173.nnue](https://drive.google.com/file/d/1r5o5jboZRqND8picxuAbA0VXXMJM1HuS/view) | +276 |
 | 5check  |  |  | Compatible to 3check networks
+| asean | [asean-88c4f9118f34.nnue](https://drive.google.com/file/d/1ChM8AhBafoMeyJJDVTxBs9oJ6uIqcEnX/view) | +200 | Trained by @Belzedar94
 | atomic  | [atomic-1656b556971c.nnue](https://drive.google.com/file/d/1qkmSNhGWc37s2TTCsYp63VxRwXS9Ccs6/view) | +571 |
 | breakthrough  | [breakthrough-eac5be6c3984.nnue](https://drive.google.com/file/d/1GD4yp6qSyo7W1NDD00oAwkJ9Jqr2oZBe/view) | [+275](https://www.patreon.com/posts/57328383) |
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) |
