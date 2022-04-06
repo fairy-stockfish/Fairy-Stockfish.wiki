@@ -24,7 +24,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | extinction | [extinction-4866c9c5c2b6.nnue](https://drive.google.com/file/d/1Z5Tw7_rOn03d_MiTgQMFbflqQdnJVA1x/view) | +556 | slightly weaker than the now incompatible v1.4 (60 elo). Trained by @Belzedar94
 | grand | [grand-596776a80f03.nnue](https://drive.google.com/file/d/1Cpc_XRsnrDR4lMdyt6VGmWEp6bFx3yQ_/view) | +119 | Trained by @Belzedar94
 | grasshopper | [grasshopper-d138797fceaf.nnue](https://drive.google.com/file/d/1_6lBiA-1AQgRbNslgRSd_gdztkZ2-cmU/view) | +229 | Trained by @Belzedar94
-| horde  | [horde-44e236c323d7.nnue](https://drive.google.com/file/d/1BRxiB8SzapdOt3oUUU1hIdGhzAeLptuO/view) | +438 |
+| horde  | [horde-28173ddccabe.nnue](https://drive.google.com/file/d/16BQztGqFIS1n_dYtmdfFVE2EexF-KagX/view) | +52 | Trained by @Belzedar94
 | janggi  | [janggi-ffbf1d95cea2.nnue](https://drive.google.com/file/d/1FBMt_XfXz8YNfcSnrh9X122hhdMGVQpi/view) | +449 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/janggi-ffbf1d95cea2)
 | jesonmor | [jesonmor-ed9259390055.nnue](https://drive.google.com/file/d/1QUhX4Qu_Qo-0RyaPU1tZaA5Kvnm4dhWD/view) | +68 | Trained by @Belzedar94
 | kinglet | [kinglet-7e7b5aaa851e.nnue](https://drive.google.com/file/d/1id95-uZiDCxIO2ywhNzh8X3cvEUlXjmM/view) | +127 | Trained by @Belzedar94
