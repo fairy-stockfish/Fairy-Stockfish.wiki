@@ -20,7 +20,7 @@
 * Chess variant GUI: https://github.com/ml-research/liground
 * Minimalistic generic chess variant GUI: https://github.com/ianfab/FairyFishGUI
 * Distributed analysis with Fairy-Stockfish: https://github.com/gbtami/fairyfishnet
-* WASM port of Fairy-Stockfish: https://github.com/ianfab/stockfish.wasm
+* WASM port of Fairy-Stockfish: https://github.com/ianfab/fairy-stockfish.wasm
 * Chess variant puzzle generator: https://github.com/ianfab/chess-variant-puzzler
 
 ### Other more specialized Stockfish variant forks (mostly superseded Fairy-Stockfish)
