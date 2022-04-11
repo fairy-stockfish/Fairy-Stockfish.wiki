@@ -23,7 +23,7 @@
 * WASM port of Fairy-Stockfish: https://github.com/ianfab/fairy-stockfish.wasm
 * Chess variant puzzle generator: https://github.com/ianfab/chess-variant-puzzler
 
-### Other more specialized Stockfish variant forks (mostly superseded Fairy-Stockfish)
+### Other more specialized Stockfish variant forks (mostly superseded by Fairy-Stockfish)
 * Multi-variant Stockfish: https://github.com/ddugovic/Stockfish
 * S-Chess: https://github.com/ianfab/Seirawan-Stockfish
 * Makruk: https://github.com/ianfab/Makruk-Stockfish
