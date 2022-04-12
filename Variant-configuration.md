@@ -92,3 +92,15 @@ startFen = rbbknnr/ppppppp/7/7/7/PPPPPPP/RBBKNNR[] w - - 0 1
 extinctionValue = win
 extinctionPieceTypes = r
 ```
+
+### Racing Chess
+```ini
+# Win by campmate. No checks allowed
+# Credits to Procyon for the definition
+[racingchess:chess]
+flagPiece = k
+whiteFlag = *8
+blackFlag = *1
+flagMove = true
+checking = false
+```
