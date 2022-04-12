@@ -83,3 +83,12 @@ dropNoDoubled = p
 dropNoDoubledCount = 0
 startFen = rbbknnr/ppppppp/7/7/7/PPPPPPP/RBBKNNR[] w - - 0 1
 ```
+
+### Kamikaze Rooks
+```ini
+# The objective of the game is to lose both rooks
+# Credits to Procyon for the definition
+[kamikazerooks:chess]
+extinctionValue = win
+extinctionPieceTypes = r
+```
