@@ -62,3 +62,24 @@ mobilityRegionBlackFers = d3 e3 f3 d4 e4 f4 d5 e5 f5
 mobilityRegionBlackElephant = *1 *2 *3 *4 *5
 soldierPromotionRank = 4
 ```
+
+### Dragonfly chess
+https://en.wikipedia.org/wiki/Dragonfly_(chess_variant)
+```ini
+# Two rules have been removed from the original definition (Removing captured pawns and special pawn promotion)
+# Credits to Procyon for the definition
+[dragonfly:chess]
+maxFile = 7
+maxRank = 7
+pocketSize = 7
+castlingKingsideFile = f
+castlingQueensideFile = b
+pieceDrops = true
+capturesToHand = true
+promotionRank = 7
+promotionPieceTypes = nbr
+doubleStep = false
+dropNoDoubled = p
+dropNoDoubledCount = 0
+startFen = rbbknnr/ppppppp/7/7/7/PPPPPPP/RBBKNNR[] w - - 0 1
+```
