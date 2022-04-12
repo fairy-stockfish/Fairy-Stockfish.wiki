@@ -19,7 +19,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | coregal | [coregal-fd05f101ebca.nnue](https://drive.google.com/file/d/1dYHcHl4BHxQv_Y2topc61gSswshnY5V5/view) | +49 | | Belzedar94 |
 | courier | [courier-3c1762801b7a.nnue](https://drive.google.com/file/d/1vX1CbKhUBWjkHm0V9gdKDzAhbMPKrs-T/view) | +54 | | Belzedar94 |
 | crazyhouse  | [crazyhouse-ca0dab479c68.nnue](https://drive.google.com/file/d/1Z-gzzD_4W-xz7IZ-4CW5YfSIN1qVjdOO/view) | +804 | 2022/04/11 | Belzedar94 |
-| dragonfly | [dragonfly-f810e661ca8b.nnue](https://drive.google.com/file/d/1qaFibACiHYaM9ExdqAr-Y_RGb6HI5zoC/view) | +424 | 2022/04/12 | Belzedar94 | [custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#dragonfly-chess)
+| dragonfly | [dragonfly-f810e661ca8b.nnue](https://drive.google.com/file/d/1qaFibACiHYaM9ExdqAr-Y_RGb6HI5zoC/view) | +424 | 2022/04/12 | Belzedar94 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#dragonfly-chess)
 | empire | [empire-d14c0d04359e.nnue](https://drive.google.com/file/d/1SmUWE2cvU1N2SFD9qRoWq8o2_9Bk9CGV/view) | +227 | | Belzedar94 |
 | euroshogi | [euroshogi-19fc87111c01.nnue](https://drive.google.com/file/d/1y18kXO2LmPl24Rm0QtgJUmY4K_r-nUcA/view) | +367 | | Belzedar94 |
 | extinction | [extinction-4866c9c5c2b6.nnue](https://drive.google.com/file/d/1Z5Tw7_rOn03d_MiTgQMFbflqQdnJVA1x/view) | +556 | | Belzedar94 | slightly weaker than the now incompatible v1.4 (60 elo). |
