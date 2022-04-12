@@ -44,6 +44,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | orda | [orda-af8fab8f210b.nnue](https://drive.google.com/file/d/1feTfj9CnhHYht-Ij1irQ1PLu6UFhucqd/view) | +205 | | Belzedar94 |
 | ordamirror | [ordamirror-b432a42e3738.nnue](https://drive.google.com/file/d/1Fn1D5bUvgig0kj3xN_T20xKA9aauKQQ0/view) | +473 | | Belzedar94 |
 | placement |  | | | | Compatible with chess (`nn-...`) networks
+| racingchess | [racingchess-2d84b5d38001.nnue](https://drive.google.com/file/d/1_bm2ZzDBWaCToXyrDhFDyAQ7xvXQPhZw/view) | +492 | 2022/04/12 | Belzedar94 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#racing-chess)
 | racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/file/d/1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF/view) | +312 | | ianfab |
 | shatranj  | [shatranj-a02db369a1e2.nnue](https://drive.google.com/file/d/1KEsybaYWS-YbN4eoX2bKsF2-ennRfCu5/view) | [+156](https://www.patreon.com/posts/55404369) | | ianfab |
 | seirawan  | [seirawan-d6ec9a356fa8.nnue](https://drive.google.com/file/d/1SyOGCd45vr8a8W3zhYe0lUehM57NPay2/view) | [+104](https://www.patreon.com/posts/56237569) | | ianfab |
