@@ -39,6 +39,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | makruk  | [makruk-e14ecd7ae145.nnue](https://drive.google.com/file/d/1nqeLSEYi6YYiM1iH1F7T1MDnC2bC3ak3/view) | +199 | | ianfab | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/makruk-e14ecd7ae145)
 | makrukhouse | [makrukhouse-200da8bf0331.nnue](https://drive.google.com/file/d/1pSMfM0qAaxwPdTCNZejFvzuD5meRncB1/view) | +275 | | Belzedar94 |
 | minishogi  | [minishogi-32efe2ac350b.nnue](https://drive.google.com/file/d/1i27PTJjDBukTzSRYIrADqssmDoa-nn_b/view) | +100 | | ianfab | 1st place in [14th UEC cup](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results#14th-uec-cup-minishogi-2022)
+| minixiangqi | [minixiangqi-e405be9a6bba.nnue](https://drive.google.com/file/d/15b4YRiMgK_dyEVrjqsu17NNA7RQFa9NY/view) | +398 | 2022/04/13 | Belzedar94 |
 | newzealand | [newzealand-0dab2349cc44.nnue](https://drive.google.com/file/d/1HMlzQYxwBqnRXxJiIjH6YRFyEj6_dcBP/view) | +147 | | Belzedar94 |
 | nightrider | [nightrider-797ce077f032.nnue](https://drive.google.com/file/d/1QqtLEDpWWS7ohja758BTVe0hYpPFBjiA/view) | +158 | | Belzedar94 |
 | orda | [orda-af8fab8f210b.nnue](https://drive.google.com/file/d/1feTfj9CnhHYht-Ij1irQ1PLu6UFhucqd/view) | +205 | | Belzedar94 |
