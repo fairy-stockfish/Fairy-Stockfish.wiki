@@ -49,7 +49,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | racingchess | [racingchess-2d84b5d38001.nnue](https://drive.google.com/file/d/1_bm2ZzDBWaCToXyrDhFDyAQ7xvXQPhZw/view) | +492 | 2022/04/12 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#racing-chess)
 | racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/file/d/1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF/view) | +312 | | ianfab |
 | shatranj  | [shatranj-a02db369a1e2.nnue](https://drive.google.com/file/d/1KEsybaYWS-YbN4eoX2bKsF2-ennRfCu5/view) | [+156](https://www.patreon.com/posts/55404369) | | ianfab |
-| seirawan  | [seirawan-11923f7962b3.nnue](https://drive.google.com/file/d/1j_glrGiCvv_WunJhpoPjDuoTcrFbAJdD/view) | [+191] | 2022/04/15 | Belzedar#8832 |
+| seirawan  | [seirawan-11923f7962b3.nnue](https://drive.google.com/file/d/1j_glrGiCvv_WunJhpoPjDuoTcrFbAJdD/view) | +191 | 2022/04/15 | Belzedar#8832 |
 | shinobi | [shinobi-4abe32d99161.nnue](https://drive.google.com/file/d/1KQF1eIfUSAqXRMPtcKR3Ewjh56nKmZwf/view) | +400 | | Belzedar#8832 | Only compatible with Largeboards binary. |
 | shogi  | [shogi-878ca61334a7.nnue](https://drive.google.com/file/d/1RA0mstKWi_tH98DVdLGBamEdE8FXiSgB/view) | >+1000 | | ianfab |
 | shogun | [shogun-04b4fe4bbad7.nnue](https://drive.google.com/file/d/1LirTEu-I-ACi2UA_Wpt8hMx0F3zEVFfK/view) | +263 | | Belzedar#8832 | Only compatible with Largeboards binary. |
