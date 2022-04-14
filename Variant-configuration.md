@@ -12,40 +12,6 @@ If you want to test your variant in a GUI, you can use [FairyFishGUI](https://gi
 ## Variant configuration collection
 This is a collection of user-defined variant configurations that can be copied into a variants.ini. See the default [variants.ini](https://github.com/ianfab/Fairy-Stockfish/blob/master/src/variants.ini) for more examples. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
 
-### Checkmateless chess
-https://lichess.org/forum/team-variant-testers/checkmateless-chess
-```ini
-[checkmateless:chess]
-checking = false
-stalemateValue = loss
-```
-
-### Sixth-rank chess
-https://lichess.org/forum/team-variant-testers/sixth-rank-chess
-```ini
-[sixthrank:chess]
-flagPiece = p
-whiteFlag = *6
-blackFlag = *3
-```
-
-### Fullmoon chess
-https://lichess.org/forum/team-variant-testers/fullmoon-chess-variant
-```ini
-[fullmoon:chess]
-pieceToCharTable = PNBRQ..AC............Kpnbrq..ac............k
-archbishop = a
-chancellor = c
-startFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR[CAca] w - - 0 1
-promotionPieceTypes = qcarbn
-pieceDrops = true
-whiteDropRegion = *1
-blackDropRegion = *8
-castling = false
-doubleStep = false
-stalemateValue = loss
-```
-
 ### Crowded Xiangqi
 https://yawnoc.github.io/crowded-xiangqi
 ```ini
