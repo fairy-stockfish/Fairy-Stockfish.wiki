@@ -106,8 +106,8 @@ checking = false
 ```
 
 ### Double Army
+https://vchess.club/#/variants/Doublearmy
 ```ini
-# https://vchess.club/#/variants/Doublearmy
 # Same as chess, but both armies are doubled. The second King is a Commoner.
 [doublearmy:chess]
 pieceToCharTable = PNBRQ.....C...........Kpnbrq.....c...........k
