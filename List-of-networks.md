@@ -31,6 +31,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | janggi  | [janggi-ffbf1d95cea2.nnue](https://drive.google.com/file/d/1FBMt_XfXz8YNfcSnrh9X122hhdMGVQpi/view) | +449 | | ianfab | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/janggi-ffbf1d95cea2)
 | jesonmor | [jesonmor-ed9259390055.nnue](https://drive.google.com/file/d/1QUhX4Qu_Qo-0RyaPU1tZaA5Kvnm4dhWD/view) | +68 | | Belzedar#8832 |
 | kamikazerooks | [kamikazerooks-3d016a410ddd.nnue](https://drive.google.com/file/d/1Mc2XVzklT1FaTP3YfrGAQv1YOf66Lsl2/view) | +447 | 2022/04/12 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#kamikaze-rooks)
+| karouk | [karouk-b32b2113c722.nnue](https://drive.google.com/file/d/1SIbElgATJE_2xUvt6iJN-Xm7lN7pDzsU/view) | +349 | 2022/04/15 | Belzedar#8832 |
 | kinglet | [kinglet-7e7b5aaa851e.nnue](https://drive.google.com/file/d/1id95-uZiDCxIO2ywhNzh8X3cvEUlXjmM/view) | +127 | | Belzedar#8832 |
 | kingofthehill  | [kingofthehill-2103ec0a1135.nnue](https://drive.google.com/file/d/1flzNGhqwO5jKZDXbQcO1tN9xpLxFMNqi/view) | +600 | | ianfab | slightly weaker than the now incompatible 581cd1c0b2e5
 | knightmate  | [knightmate-2bf8280665d3.nnue](https://drive.google.com/file/d/1c2d8aiMfOyrKHwl-yAriHIFDf0pYbKQz/view) | [+171](https://www.patreon.com/posts/55758807) | | ianfab | |
