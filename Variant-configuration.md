@@ -104,3 +104,13 @@ blackFlag = *1
 flagMove = true
 checking = false
 ```
+
+### Double Army
+```ini
+# https://vchess.club/#/variants/Doublearmy
+# Same as chess, but both armies are doubled. The second King is a Commoner.
+[doublearmy:chess]
+pieceToCharTable = PNBRQ.....C...........Kpnbrq.....c...........k
+commoner = c
+startFen = rnbqkbnr/pppppppp/rnbqcbnr/pppppppp/PPPPPPPP/RNBQCBNR/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+```
