@@ -80,3 +80,10 @@ pieceToCharTable = PNBRQ.....C...........Kpnbrq.....c...........k
 commoner = c
 startFen = rnbqkbnr/pppppppp/rnbqcbnr/pppppppp/PPPPPPPP/RNBQCBNR/PPPPPPPP/RNBQKBNR w KQkq - 0 1
 ```
+
+### Capture Chess
+```ini
+# Same as chess, but captures are mandatory.
+[capture:chess]
+mustCapture = true
+```
