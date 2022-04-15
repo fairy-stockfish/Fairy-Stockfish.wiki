@@ -97,3 +97,29 @@ lance = l
 shogiKnight = n
 promotedPieceType = l:g n:g
 ```
+
+### Mounted
+```ini
+# Custom variant playable in Pychess' discord server
+# Credits to Procyon for the definition
+[mounted]
+maxRank = 7
+maxFile = 7
+pieceDrops = true
+capturesToHand = true
+stalemateValue = loss
+nFoldValue = loss
+extinctionValue = loss
+extinctionPseudoRoyal = true
+extinctionPieceTypes = k
+flagPiece = k
+whiteFlag = *7
+blackFlag = *1
+centaur = k
+bishop = b
+rook = r
+cannon = c
+customPiece1 = a:mBcpB 
+customPiece2 = s:FsfW
+startFen = 1cbkra1/2s1s2/7/7/7/2S1S2/1CBKRA1 w - - 0 1
+```
