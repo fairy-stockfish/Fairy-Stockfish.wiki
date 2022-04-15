@@ -87,3 +87,13 @@ startFen = rnbqkbnr/pppppppp/rnbqcbnr/pppppppp/PPPPPPPP/RNBQCBNR/PPPPPPPP/RNBQKB
 [capture:chess]
 mustCapture = true
 ```
+
+### Goro Goro Plus
+https://www.pychess.org/variants/gorogoroplus
+```ini
+[gorogoroplus:gorogoro]
+startFen = sgkgs/5/1ppp1/1PPP1/5/SGKGS[LNln] w 0 1
+lance = l
+shogiKnight = n
+promotedPieceType = l:g n:g
+```
