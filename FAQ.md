@@ -46,7 +46,7 @@ Also see https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interface
 #### Which variant should I use?
 
 There are four supported rule sets, reflecting all combinations of bikjang enabled/disabled and material counting enabled/disabled:
-* `janggi`: Tournament rules with bikjang and material enabled.
+* `janggi`: Tournament rules with bikjang and material counting enabled.
 * `janggitraditional`: Traditional rules with bikjang ruled as a draw and without material counting.
 * `janggimodern`: Modern rules equivalent to Kakao Janggi, with bikjang disabled and material counting enabled.
 * `janggicasual`: No bikjang or material counting.
