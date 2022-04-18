@@ -8,7 +8,7 @@ There are several chess variant GUIs with different strengths and weaknesses, so
 [FairyFishGUI](https://github.com/ianfab/FairyFishGUI) is a minimalistic generic GUI for Fairy-Stockfish supporting the same set of variants as Fairy-Stockfish, including user-defined variants from a variants.ini file. It is very limited in its features and design, so in case one of the other below GUIs supports a variant they likely are preferable. However, for arbitrary variants this GUI can serve as a fallback when none of the other alternatives supports a given variant.
 
 ## LiGround
-[LiGround](https://github.com/ml-research/liground) is a modern cross-platform chess variant GUI. It supports all lichess variants, as well as all major regional variants (Xiangqi, Shogi, Janggi, Makruk). Since the project still is rather new, it is not as feature rich as the other GUIs yet.
+[LiGround](https://github.com/ml-research/liground) is a modern cross-platform chess variant GUI. It supports all lichess variants, as well as all major regional variants (Xiangqi, Shogi, Janggi, Makruk). Since the project still is rather new, it is not as feature rich as the other GUIs yet. Precompiled versions for each OS can be downloaded from the [releases](https://github.com/ml-research/liground/releases).
 
 Its game logic uses the Fairy-Stockfish based ffishjs library, therefore it is very well compatible with Fairy-Stockfish.
 
