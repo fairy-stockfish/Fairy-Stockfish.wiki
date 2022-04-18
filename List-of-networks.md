@@ -56,10 +56,10 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/file/d/1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF/view) | +312 | | ianfab |
 | seirawan  | [seirawan-11923f7962b3.nnue](https://drive.google.com/file/d/1j_glrGiCvv_WunJhpoPjDuoTcrFbAJdD/view) | +191 | 2022/04/15 | Belzedar#8832 |
 | shatranj  | [shatranj-a02db369a1e2.nnue](https://drive.google.com/file/d/1KEsybaYWS-YbN4eoX2bKsF2-ennRfCu5/view) | [+156](https://www.patreon.com/posts/55404369) | | ianfab |
-| shouse | [shouse-a9ca0fc73863.nnue](https://drive.google.com/file/d/1tG1seU2zmLKIlF8IkcAdkejY7aQ_Iad4/view) | +372 | 2022/04/18 | Belzedar#8832 | Seirawan + Crazyhouse
 | shinobi | [shinobi-4abe32d99161.nnue](https://drive.google.com/file/d/1KQF1eIfUSAqXRMPtcKR3Ewjh56nKmZwf/view) | +400 | | Belzedar#8832 | Only compatible with Largeboards binary. |
 | shogi  | [shogi-878ca61334a7.nnue](https://drive.google.com/file/d/1RA0mstKWi_tH98DVdLGBamEdE8FXiSgB/view) | >+1000 | | ianfab |
 | shogun | [shogun-04b4fe4bbad7.nnue](https://drive.google.com/file/d/1LirTEu-I-ACi2UA_Wpt8hMx0F3zEVFfK/view) | +263 | | Belzedar#8832 | Only compatible with Largeboards binary. |
+| shouse | [shouse-a9ca0fc73863.nnue](https://drive.google.com/file/d/1tG1seU2zmLKIlF8IkcAdkejY7aQ_Iad4/view) | +372 | 2022/04/18 | Belzedar#8832 | Seirawan + Crazyhouse
 | sittuyin | [sittuyin-3c3ed74dbe54.nnue](https://drive.google.com/file/d/1ddJCD22XqZhkz1VHdrxCy1_OTYYDWf0Y/view) | +86 | | Belzedar#8832 |
 | synochess | [synochess-42aaabb0581f.nnue](https://drive.google.com/file/d/1-XufM85Ijt5rH0CRwXrDKBDcRcM0kuzY/view) | +105 | | Belzedar#8832 | Only compatible with Largeboards binary. |
 | threekings | [threekings-e72e1eda465f.nnue](https://drive.google.com/file/d/1X3SFN_khp_FtLXZ1_148oMWS-kLPoaH1/view) | +100 | | Belzedar#8832 |
