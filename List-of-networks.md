@@ -45,6 +45,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | makpong | [makpong-75299b96ab1d.nnue](https://drive.google.com/file/d/17i5qmRIvFNCgcvqxxX3aR5Uioi4dJi0M/view) | +492 | | Belzedar#8832 |
 | makruk  | [makruk-e14ecd7ae145.nnue](https://drive.google.com/file/d/1nqeLSEYi6YYiM1iH1F7T1MDnC2bC3ak3/view) | +199 | | ianfab | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/makruk-e14ecd7ae145)
 | makrukhouse | [makrukhouse-200da8bf0331.nnue](https://drive.google.com/file/d/1pSMfM0qAaxwPdTCNZejFvzuD5meRncB1/view) | +275 | | Belzedar#8832 |
+| massacre | [massacre-06c1f5400bba.nnue](https://drive.google.com/file/d/1u1cPi0ffvNe06IPWzQ6vC6DOZJIk88Sq/view) | +284 | 2022/04/18 | mtaktikos#8757 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#massacre-chess)
 | minishogi  | [minishogi-32efe2ac350b.nnue](https://drive.google.com/file/d/1i27PTJjDBukTzSRYIrADqssmDoa-nn_b/view) | +100 | | ianfab | 1st place in [14th UEC cup](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results#14th-uec-cup-minishogi-2022)
 | minixiangqi | [minixiangqi-e405be9a6bba.nnue](https://drive.google.com/file/d/15b4YRiMgK_dyEVrjqsu17NNA7RQFa9NY/view) | +398 | 2022/04/13 | Belzedar#8832 |
 | mounted | [mounted-7a5dfe301eaf.nnue](https://drive.google.com/file/d/1xjLRsSP0io5yaXS8yY9oANML7o4wA-Ut/view) | +297 | 2022/04/15 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#mounted)
