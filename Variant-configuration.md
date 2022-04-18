@@ -123,3 +123,11 @@ customPiece1 = a:mBcpB
 customPiece2 = s:FsfW
 startFen = 1cbkra1/2s1s2/7/7/7/2S1S2/1CBKRA1 w - - 0 1
 ```
+
+### Checkmateless Chess
+```ini
+# Checks and checkmates can't be played. You have to get your enemy into a position where they are forced to make an illegal move (moving your king into check, checking, and checkmating your enemy are included as illegal moves) to win the variant.
+[checkmateless:chess]
+checking = false
+stalemateValue = loss
+```
