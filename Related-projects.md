@@ -14,6 +14,7 @@
 * Opening book generator: https://github.com/ianfab/bookgen
 * Opening books: https://github.com/ianfab/books
 * Helper script for code modification: https://github.com/ianfab/fishutils
+* Cutechess binaries for fishtest: https://github.com/ianfab/FishCooking
 
 ### Usages of Fairy-Stockfish/pyffish/ffishjs
 * Chess variant server: https://github.com/gbtami/pychess-variants
@@ -21,6 +22,7 @@
 * Minimalistic generic chess variant GUI: https://github.com/ianfab/FairyFishGUI
 * Distributed analysis with Fairy-Stockfish: https://github.com/gbtami/fairyfishnet
 * WASM port of Fairy-Stockfish: https://github.com/ianfab/fairy-stockfish.wasm
+* Fairy-Stockfish WASM demo: https://github.com/ianfab/fairy-stockfish-nnue-wasm-demo
 * Chess variant puzzle generator: https://github.com/ianfab/chess-variant-puzzler
 
 ### Other more specialized Stockfish variant forks (mostly superseded by Fairy-Stockfish)
