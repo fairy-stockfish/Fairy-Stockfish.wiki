@@ -131,3 +131,24 @@ startFen = 1cbkra1/2s1s2/7/7/7/2S1S2/1CBKRA1 w - - 0 1
 checking = false
 stalemateValue = loss
 ```
+
+### Massacre Chess
+https://brainking.com/en/GameRules?tp=128
+```ini
+# Credit to Mtaktikos for the definition
+[massacre:giveaway]
+commoner = -
+queen = -
+rook = -
+bishop = -
+knight = -
+pawn = -
+customPiece1 = q:cQ
+customPiece2 = b:cB
+customPiece3 = n:cN
+customPiece4 = r:cR
+startFen = rBbnbqNn/bQrnQRRr/rrqbNqQb/bBNqbNBN/bNRrrrBQ/QRQqRnNB/qBRnnqNQ/BBQnqnRR w - - 0 1
+stalemateValue = loss
+extinctionValue = loss
+extinctionPieceTypes = * 
+```
