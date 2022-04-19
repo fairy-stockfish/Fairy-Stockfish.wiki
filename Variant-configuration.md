@@ -152,3 +152,12 @@ stalemateValue = loss
 extinctionValue = loss
 extinctionPieceTypes = * 
 ```
+
+### Sixth Rank Chess
+```ini
+# The objective of the game is to get any of the pawns to the sixth rank (third for black).
+[sixthrank:chess]
+flagPiece = p
+whiteFlag = *6
+blackFlag = *3
+```
