@@ -161,3 +161,11 @@ flagPiece = p
 whiteFlag = *6
 blackFlag = *3
 ```
+
+### Crossing
+```ini
+# Similar to KOTH, but the objective is to get the King to the 5th rank (4th if black)
+[crossing:kingofthehill]
+whiteFlag = *5
+blackFlag = *4
+```
