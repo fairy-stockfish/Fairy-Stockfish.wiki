@@ -38,7 +38,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | kamikazerooks | [kamikazerooks-3d016a410ddd.nnue](https://drive.google.com/file/d/1Mc2XVzklT1FaTP3YfrGAQv1YOf66Lsl2/view) | +447 | 2022/04/12 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#kamikaze-rooks)
 | karouk | [karouk-b32b2113c722.nnue](https://drive.google.com/file/d/1SIbElgATJE_2xUvt6iJN-Xm7lN7pDzsU/view) | +349 | 2022/04/15 | Belzedar#8832 |
 | kinglet | [kinglet-7e7b5aaa851e.nnue](https://drive.google.com/file/d/1id95-uZiDCxIO2ywhNzh8X3cvEUlXjmM/view) | +127 | | Belzedar#8832 |
-| kingofthehill  | [kingofthehill-2103ec0a1135.nnue](https://drive.google.com/file/d/1flzNGhqwO5jKZDXbQcO1tN9xpLxFMNqi/view) | +600 | | ianfab | slightly weaker than the now incompatible 581cd1c0b2e5
+| kingofthehill  | [kingofthehill-978b86d0e6a4.nnue](https://drive.google.com/file/d/1x25r_1PgB5XqttkfR494M4rseiIm0BAV/view) | +644 | 2022/04/19 | Belzedar#8832 |
 | knightmate  | [knightmate-2bf8280665d3.nnue](https://drive.google.com/file/d/1c2d8aiMfOyrKHwl-yAriHIFDf0pYbKQz/view) | [+171](https://www.patreon.com/posts/55758807) | | ianfab | |
 | losalamos | [losalamos-dd80f372e2f7.nnue](https://drive.google.com/file/d/1_st5a2TOP1WtgG-WeiD5jHBMIKBnfqk0/view) | +40 | | Belzedar#8832 |
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 | | ianfab |
