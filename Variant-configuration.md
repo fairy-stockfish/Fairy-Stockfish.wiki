@@ -169,3 +169,15 @@ blackFlag = *3
 whiteFlag = *5
 blackFlag = *4
 ```
+
+### Two Kings 2
+```ini
+# Slightly different implementation of Two Kings chess, playable in Pychess discord server.
+[twokings2:chess]
+commoner = k
+extinctionValue = loss
+extinctionPseudoRoyal = true
+extinctionPieceTypes = k
+extinctionPieceCount = 1
+startFen = rnbkkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBKKBNR w - - 0 1
+```
