@@ -63,6 +63,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | shogun | [shogun-04b4fe4bbad7.nnue](https://drive.google.com/file/d/1LirTEu-I-ACi2UA_Wpt8hMx0F3zEVFfK/view) | +263 | | Belzedar#8832 | Only compatible with Largeboards binary. |
 | shouse | [shouse-a9ca0fc73863.nnue](https://drive.google.com/file/d/1tG1seU2zmLKIlF8IkcAdkejY7aQ_Iad4/view) | +372 | 2022/04/18 | Belzedar#8832 | Seirawan + Crazyhouse
 | sittuyin | [sittuyin-3c3ed74dbe54.nnue](https://drive.google.com/file/d/1ddJCD22XqZhkz1VHdrxCy1_OTYYDWf0Y/view) | +86 | | Belzedar#8832 |
+| sixthrank | [sixthrank-a4350d92b723.nnue](https://drive.google.com/file/d/1Wb4hX4OxHlSbBXSCKL06YVMt2ODnI1lu/view) | +420 | 2022/04/19 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#sixth-rank-chess)
 | synochess | [synochess-42aaabb0581f.nnue](https://drive.google.com/file/d/1-XufM85Ijt5rH0CRwXrDKBDcRcM0kuzY/view) | +105 | | Belzedar#8832 | Only compatible with Largeboards binary. |
 | threekings | [threekings-e72e1eda465f.nnue](https://drive.google.com/file/d/1X3SFN_khp_FtLXZ1_148oMWS-kLPoaH1/view) | +100 | | Belzedar#8832 |
 | torishogi | [torishogi-0c3670e88a63.nnue](https://drive.google.com/file/d/12IgQRwjzny6oRTeu_7nZapwHskk1GmZR/view) | +368 | | Belzedar#8832 |
