@@ -22,7 +22,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | chess | [nn-46832cfbead3.nnue](https://tests.stockfishchess.org/api/nn/nn-46832cfbead3.nnue) | +300 | | | Net from official SF
 | coregal | [coregal-fd05f101ebca.nnue](https://drive.google.com/file/d/1dYHcHl4BHxQv_Y2topc61gSswshnY5V5/view) | +49 | | Belzedar#8832 |
 | courier | [courier-3c1762801b7a.nnue](https://drive.google.com/file/d/1vX1CbKhUBWjkHm0V9gdKDzAhbMPKrs-T/view) | +54 | | Belzedar#8832 |
-| crazyhouse  | [crazyhouse-ca0dab479c68.nnue](https://drive.google.com/file/d/1Z-gzzD_4W-xz7IZ-4CW5YfSIN1qVjdOO/view) | +804 | 2022/04/11 | Belzedar#8832 |
+| crazyhouse  | [crazyhouse-0adf5579efa2.nnue](https://drive.google.com/file/d/14ggQpnqNMul0yzgCwi8xQ1l3SyK7Naqb/view) | +867 | 2022/04/20 | Belzedar#8832 |
 | crossing | [crossing-826f9ef7f1ee.nnue](https://drive.google.com/file/d/1ur46ZvHatLGR02srAuD6Aw9VwmTafltU/view) | +308 | 2022/04/19 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#crossing)
 | doublearmy | [doublearmy-85e8181920b1.nnue](https://drive.google.com/file/d/1CXszbxxS7MJS16xV9tGsuZ-_UrJnDzyn/view) | +208 | 2022/04/14 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#double-army)
 | dragonfly | [dragonfly-f810e661ca8b.nnue](https://drive.google.com/file/d/1qaFibACiHYaM9ExdqAr-Y_RGb6HI5zoC/view) | +424 | 2022/04/12 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#dragonfly-chess)
