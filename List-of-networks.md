@@ -11,7 +11,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | ai-wok | [ai-wok-530fdd028e59.nnue](https://drive.google.com/file/d/1x0Yk__LJEU91D0kjyCmdJc0qcf_nYDYU/view) | +352 | 2022/04/15 | Belzedar#8832 |
 | asean | [asean-88c4f9118f34.nnue](https://drive.google.com/file/d/1ChM8AhBafoMeyJJDVTxBs9oJ6uIqcEnX/view) | +200 | | Belzedar#8832 |
 | atomic  | [atomic-4ecb2067c716.nnue](https://drive.google.com/file/d/1j-iHpmx37z88-3agaAM4ZAWh45hUwnJ2/view) | +601 | 2022/04/07 | Belzedar#8832 |
-| breakthrough  | [breakthrough-eac5be6c3984.nnue](https://drive.google.com/file/d/1GD4yp6qSyo7W1NDD00oAwkJ9Jqr2oZBe/view) | [+275](https://www.patreon.com/posts/57328383) | | ianfab |
+| breakthrough  | [breakthrough-bf62fe1a3390.nnue](https://drive.google.com/file/d/1YbeLoTtKOW6rOSZydl0neme1TZ97tKsP/view) | +558 | 2022/04/22 | Belzedar#8832 |
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) | | ianfab |
 | cambodian |  | |  | | Compatible with makruk networks
 | capablanca  | [capablanca-f362875966da.nnue](https://drive.google.com/file/d/1LAA03DlWfPGZHO6IBrUX2eXp6Gon4Y-_/view) | +217 | 2022/04/21 | Belzedar#8832 | Also compatible to gothic, embassy, caparandom
