@@ -14,7 +14,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | breakthrough  | [breakthrough-eac5be6c3984.nnue](https://drive.google.com/file/d/1GD4yp6qSyo7W1NDD00oAwkJ9Jqr2oZBe/view) | [+275](https://www.patreon.com/posts/57328383) | | ianfab |
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) | | ianfab |
 | cambodian |  | |  | | Compatible with makruk networks
-| capablanca  | [capablanca-e605d6d3dd31.nnue](https://drive.google.com/file/d/1-qu72tgfAmv8uRXVi-KQUiOm5edR-_lC/view) | [+191](https://www.patreon.com/posts/55257611) | | ianfab | Also compatible to gothic, embassy, caparandom
+| capablanca  | [capablanca-f362875966da.nnue](https://drive.google.com/file/d/1LAA03DlWfPGZHO6IBrUX2eXp6Gon4Y-_/view) | +217 | 2022/04/21 | Belzedar#8832 | Also compatible to gothic, embassy, caparandom
 | capahouse | [capahouse-9410dee8f2a3.nnue](https://drive.google.com/file/d/1xEHbRv1DBgIGDjQJKjWBb5ccw75Ynshv/view) | +100 | 2022/04/18 | mtaktikos#8757 | Capablanca + Crazyhouse
 | capture | [capture-492a6ee1f0e2.nnue](https://drive.google.com/file/d/1bqGXGfdar6M1KbdIOn83jerDIlIzqmBs/view) | +237 | 2022/04/15 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#capture-chess)
 | chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | | Belzedar#8832 |
@@ -72,7 +72,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | threekings | [threekings-e72e1eda465f.nnue](https://drive.google.com/file/d/1X3SFN_khp_FtLXZ1_148oMWS-kLPoaH1/view) | +100 | | Belzedar#8832 |
 | torishogi | [torishogi-0c3670e88a63.nnue](https://drive.google.com/file/d/12IgQRwjzny6oRTeu_7nZapwHskk1GmZR/view) | +368 | | Belzedar#8832 |
 | twokings2 | [twokings2-7a85df6f13ff.nnue](https://drive.google.com/file/d/1ES6d6zkOip--hjDqQxfvgX41W0CfS0Ay/view) | +244 | 2022/04/20 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#two-kings-2)
-| xiangqi  | [xiangqi-28d6221e2440.nnue](https://drive.google.com/file/d/1DHn3oU_XG1WrWdjtv9-lH3LrRA_5fTB5/view) | +585 | | ianfab | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-28d6221e2440)
+| xiangqi  | [xiangqi-bd62afd13f7c.nnue](https://drive.google.com/file/d/1gN3sVyT_Z1yH4XnLCZjBDelAC3gvi0TC/view) | +626 | 2022/04/21 | Belzedar#8832 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-bd62afd13f7c)
 
 When a variant is specified as compatible to networks of a different variant, such as cambodian->makruk, the NNUE network can simply be used with the current name, it does **not** need to be renamed. E.g., `makruk-....nnue` can be directly used for cambodian as well as makruk.
 
