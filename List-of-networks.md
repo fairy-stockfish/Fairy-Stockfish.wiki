@@ -32,6 +32,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | extinction | [extinction-4866c9c5c2b6.nnue](https://drive.google.com/file/d/1Z5Tw7_rOn03d_MiTgQMFbflqQdnJVA1x/view) | +556 | | Belzedar#8832 | slightly weaker than the now incompatible v1.4 (60 elo). |
 | gorogoroplus | [gorogoroplus-7bc64726c1c1.nnue](https://drive.google.com/file/d/1-k87I3fKHrpfbZwEgqDzYVlZivL4emcE/view) | +230 | 2022/04/15 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#goro-goro-plus)
 | grand | [grand-596776a80f03.nnue](https://drive.google.com/file/d/1Cpc_XRsnrDR4lMdyt6VGmWEp6bFx3yQ_/view) | +119 | | Belzedar#8832 |
+| grandhouse | [grandhouse-35c216476fc5.nnue](https://drive.google.com/file/d/1gxcRdtiUDUdBA0MPFZljlV43TO5eXdPD/view) | +360 | 2022/04/21 | Belzedar#8832 |
 | grasshopper | [grasshopper-d138797fceaf.nnue](https://drive.google.com/file/d/1_6lBiA-1AQgRbNslgRSd_gdztkZ2-cmU/view) | +229 | | Belzedar#8832 |
 | hoppelpoppel | [hoppelpoppel-ca81db235bbe.nnue](https://drive.google.com/file/d/13P0Pne-h5zZorckiAvLEwTih1sSOAsBC/view) | +223 | 2022/04/07 | Belzedar#8832 |
 | horde  | [horde-28173ddccabe.nnue](https://drive.google.com/file/d/16BQztGqFIS1n_dYtmdfFVE2EexF-KagX/view) | +490 | | Belzedar#8832 |
