@@ -20,6 +20,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | | Belzedar#8832 |
 | chaturanga  | [chaturanga-1889e98f8d54.nnue](https://drive.google.com/file/d/1kqqsa-sY-Azrqe0pFMPNPN2ztIYpg0OA/view) | +156 | 2022/04/20 | Belzedar#8832 |
 | checkmateless | [checkmateless-b6c205ca535b.nnue](https://drive.google.com/file/d/1LSNQVAiriIpTXCAOKzxhtC_hmKz17S5h/view) | +333 | 2022/04/18 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#checkmateless-chess)
+| chennis | [chennis-88897e88b42a](https://drive.google.com/file/d/1ELt8LhwSaB_qP9cMq6EHEvO_f4UGHbzy/view) | +367 | 2022/04/22 | Belzedar#8832 |
 | chess | [nn-46832cfbead3.nnue](https://tests.stockfishchess.org/api/nn/nn-46832cfbead3.nnue) | +300 | | | Net from official SF
 | coregal | [coregal-fd05f101ebca.nnue](https://drive.google.com/file/d/1dYHcHl4BHxQv_Y2topc61gSswshnY5V5/view) | +49 | | Belzedar#8832 |
 | courier | [courier-3c1762801b7a.nnue](https://drive.google.com/file/d/1vX1CbKhUBWjkHm0V9gdKDzAhbMPKrs-T/view) | +54 | | Belzedar#8832 |
