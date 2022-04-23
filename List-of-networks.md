@@ -18,6 +18,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | capablanca  | [capablanca-f362875966da.nnue](https://drive.google.com/file/d/1LAA03DlWfPGZHO6IBrUX2eXp6Gon4Y-_/view) | +217 | 2022/04/21 | Belzedar#8832 | Also compatible to gothic, embassy, caparandom
 | capahouse | [capahouse-9410dee8f2a3.nnue](https://drive.google.com/file/d/1xEHbRv1DBgIGDjQJKjWBb5ccw75Ynshv/view) | +100 | 2022/04/18 | mtaktikos#8757 | Capablanca + Crazyhouse
 | capture | [capture-492a6ee1f0e2.nnue](https://drive.google.com/file/d/1bqGXGfdar6M1KbdIOn83jerDIlIzqmBs/view) | +237 | 2022/04/15 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#capture-chess)
+| captureall | [captureall-319f16ac33aa.nnue](https://drive.google.com/file/d/1hOmgBNrByjXndmgCAA_48_AKwdoeDAHK/view) | +154 | 2022/04/24 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#capture-all)
 | chak | [chak-0dfa519b8ee7.nnue](https://drive.google.com/file/d/1WNxkiXxpB7dGW4Idpo5pLVSA4BK-KR0r/view) | +391 | | Belzedar#8832 |
 | chaturanga  | [chaturanga-1889e98f8d54.nnue](https://drive.google.com/file/d/1kqqsa-sY-Azrqe0pFMPNPN2ztIYpg0OA/view) | +156 | 2022/04/20 | Belzedar#8832 |
 | checkmateless | [checkmateless-b6c205ca535b.nnue](https://drive.google.com/file/d/1LSNQVAiriIpTXCAOKzxhtC_hmKz17S5h/view) | +333 | 2022/04/18 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#checkmateless-chess)
