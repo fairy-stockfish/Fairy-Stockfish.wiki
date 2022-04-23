@@ -181,3 +181,11 @@ extinctionPieceTypes = k
 extinctionPieceCount = 1
 startFen = rnbkkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBKKBNR w - - 0 1
 ```
+
+### Capture All
+https://greenchess.net/rules.php?v=capture-all
+```ini
+# Capture-all Chess
+[captureall:extinction]
+extinctionPieceTypes = *
+```
