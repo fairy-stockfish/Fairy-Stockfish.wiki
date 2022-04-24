@@ -46,7 +46,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | karouk | [karouk-b32b2113c722.nnue](https://drive.google.com/file/d/1SIbElgATJE_2xUvt6iJN-Xm7lN7pDzsU/view) | +349 | 2022/04/15 | Belzedar#8832 |
 | kinglet | [kinglet-7e7b5aaa851e.nnue](https://drive.google.com/file/d/1id95-uZiDCxIO2ywhNzh8X3cvEUlXjmM/view) | +127 | | Belzedar#8832 |
 | kingofthehill  | [kingofthehill-978b86d0e6a4.nnue](https://drive.google.com/file/d/1x25r_1PgB5XqttkfR494M4rseiIm0BAV/view) | +644 | 2022/04/19 | Belzedar#8832 |
-| knightmate  | [knightmate-2bf8280665d3.nnue](https://drive.google.com/file/d/1c2d8aiMfOyrKHwl-yAriHIFDf0pYbKQz/view) | [+171](https://www.patreon.com/posts/55758807) | | ianfab | |
+| knightmate  | [knightmate-79005add86eb.nnue](https://drive.google.com/file/d/1kjuWnMV0zFMiPDATo56-4A5fc8YH_4hD/view) | +361 | 2022/04/24 | Belzedar#8832 | |
 | losalamos | [losalamos-dd80f372e2f7.nnue](https://drive.google.com/file/d/1_st5a2TOP1WtgG-WeiD5jHBMIKBnfqk0/view) | +40 | | Belzedar#8832 |
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 | | ianfab |
 | makpong | [makpong-20d44213187f.nnue](https://drive.google.com/file/d/1ImC_eoHMmW3XwQ2zqXK6yWyILjFwsKHm/view) | +745 | 2022/04/24 | Belzedar#8832 |
