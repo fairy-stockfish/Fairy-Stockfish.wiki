@@ -189,3 +189,25 @@ https://greenchess.net/rules.php?v=capture-all
 [captureall:extinction]
 extinctionPieceTypes = *
 ```
+
+### 6x6 Breakthrough
+```ini
+# 6x6 breakthrough
+[breakthrough6:breakthrough]
+maxFile = 6
+maxRank = 6
+startFen = pppppp/pppppp/6/6/PPPPPP/PPPPPP w 0 1
+whiteFlag = *6
+blackFlag = *1
+```
+
+### 7x7 Breakthrough
+```ini
+# 7x7 breakthrough
+[breakthrough7:breakthrough]
+maxFile = 7
+maxRank = 7
+startFen = ppppppp/ppppppp/7/7/7/PPPPPPP/PPPPPPP w 0 1
+whiteFlag = *7
+blackFlag = *1
+```
