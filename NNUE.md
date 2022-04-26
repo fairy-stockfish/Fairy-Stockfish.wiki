@@ -8,7 +8,7 @@ An overview over NNUE in general (not specific to variants or Fairy-Stockfish) c
 ### How is it trained?
 For official Stockfish NNUE networks are trained using https://github.com/glinscott/nnue-pytorch. Variant NNUE evaluation files for Fairy-Stockfish are trained using a fork of that code which contains many generalizations for variants with respect to board size, piece types, etc.
 * Variant NNUE training code: https://github.com/ianfab/variant-nnue-pytorch
-* Fairy-Stockfish based training data generation: https://github.com/ianfab/Fairy-Stockfish/tree/tools
+* Fairy-Stockfish based training data generation: https://github.com/ianfab/variant-nnue-tools
 
 Documentation about the data generation and training process is available at https://github.com/ianfab/variant-nnue-pytorch/wiki. Trained networks can be uploaded using a [google form](https://forms.gle/8Am9LTqXQJo43ps79) and are then available for download [here](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing). The [list of networks](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks) should be updated accordingly after a new strongest network has been uploaded.
 
