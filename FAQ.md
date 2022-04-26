@@ -36,10 +36,10 @@ Fairy-Stockfish only has very limited support for chasing rules. Perpetual check
 ## Janggi / 장기
 
 #### Which graphical user interfaces can I use for Janggi?
-There are two recommended GUIs for Janggi that can be used with Fairy-Stockfish:
+There are three recommended GUIs for Janggi that can be used with Fairy-Stockfish:
 * [LiGround](https://github.com/ml-research/liground)
 * [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip)
-* [Gulbi](https://gulbijanggi.com/)
+* [Gulbi](https://gulbijanggi.com/) (Korean)
 
 Also see https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces for more info.
 
