@@ -1,4 +1,4 @@
-If you are not familiar with NNUE yet, see the [introduction in this wiki](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE) for more information.
+If you are not familiar with NNUE yet, see the [introduction in this wiki](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE) for more information. After downloading an NNUE network you need to set the `EvalFile` parameter in Fairy-Stockfish as described in https://github.com/ianfab/Fairy-Stockfish/wiki/Settings#evalfile to enable it.
 
 ### Current best NNUE networks
 
