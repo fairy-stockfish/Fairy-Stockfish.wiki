@@ -56,7 +56,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | makrukhouse | [makrukhouse-200da8bf0331.nnue](https://drive.google.com/file/d/1pSMfM0qAaxwPdTCNZejFvzuD5meRncB1/view) | +275 | | Belzedar#8832 |
 | massacre | [massacre-06c1f5400bba.nnue](https://drive.google.com/file/d/1u1cPi0ffvNe06IPWzQ6vC6DOZJIk88Sq/view) | +284 | 2022/04/18 | mtaktikos#8757 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#massacre-chess)
 | minishogi  | [minishogi-32efe2ac350b.nnue](https://drive.google.com/file/d/1i27PTJjDBukTzSRYIrADqssmDoa-nn_b/view) | +100 | | ianfab | 1st place in [14th UEC cup](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results#14th-uec-cup-minishogi-2022)
-| minixiangqi | [minixiangqi-e405be9a6bba.nnue](https://drive.google.com/file/d/15b4YRiMgK_dyEVrjqsu17NNA7RQFa9NY/view) | +398 | 2022/04/13 | Belzedar#8832 |
+| minixiangqi | [minixiangqi-12c45d5da817.nnue](https://drive.google.com/file/d/1olNzEqMDtqLC7lnt7Rsst39ar1tzsv86/view) | +604 | 2022/04/26 | Belzedar#8832 |
 | mounted | [mounted-7a5dfe301eaf.nnue](https://drive.google.com/file/d/1xjLRsSP0io5yaXS8yY9oANML7o4wA-Ut/view) | +297 | 2022/04/15 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#mounted)
 | newzealand | [newzealand-0dab2349cc44.nnue](https://drive.google.com/file/d/1HMlzQYxwBqnRXxJiIjH6YRFyEj6_dcBP/view) | +147 | | Belzedar#8832 |
 | nightrider | [nightrider-797ce077f032.nnue](https://drive.google.com/file/d/1QqtLEDpWWS7ohja758BTVe0hYpPFBjiA/view) | +158 | | Belzedar#8832 |
