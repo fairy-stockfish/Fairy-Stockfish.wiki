@@ -11,6 +11,4 @@ You can download a [Shogi NNUE network from patreon](https://www.patreon.com/ian
 If you instead want to use one of the NNUE networks from well known shogi engines, commonly named `nn.bin`, please use Fairy-Stockfish 13.1, since more recent releases use a different architecture, and rename the `nn.bin` to be starting with `shogi`, e.g., `shogi.nnue`, so that the engine knows it can use this network for shogi.
 
 Some options for downloading strong shogi NNUE networks:
-* Suisho4: https://t.co/xkY2oXKKJW?amp=1 -> `水匠4(210718).zip`
 * Tanuki WCSC31: https://github.com/nodchip/tanuki-/releases/tag/tanuki-wcsc31-2021-05-04
-* Suisho3: https://web.archive.org/web/20210127170100/https://www.uuunuuun.com/single-post/2019/05/28/installation-instruction-of-shogi-engines-v2019-may
