@@ -6,7 +6,7 @@
 
 ### NNUE
 * Variant NNUE training: https://github.com/ianfab/variant-nnue-pytorch
-* Training data generator: https://github.com/ianfab/Fairy-Stockfish/tree/tools
+* Training data generator: https://github.com/ianfab/variant-nnue-tools
 * Old training data generator and trainer: https://github.com/ianfab/variant-nnue
 * Releases with built-in NNUE: https://github.com/ianfab/Fairy-Stockfish-NNUE
 
