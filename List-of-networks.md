@@ -52,7 +52,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | losalamos | [losalamos-dd80f372e2f7.nnue](https://drive.google.com/file/d/1_st5a2TOP1WtgG-WeiD5jHBMIKBnfqk0/view) | +40 | | Belzedar#8832 |
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 | | ianfab |
 | makpong | [makpong-20d44213187f.nnue](https://drive.google.com/file/d/1ImC_eoHMmW3XwQ2zqXK6yWyILjFwsKHm/view) | +745 | 2022/04/24 | Belzedar#8832 |
-| makruk  | [makruk-e14ecd7ae145.nnue](https://drive.google.com/file/d/1nqeLSEYi6YYiM1iH1F7T1MDnC2bC3ak3/view) | +199 | | ianfab | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/makruk-e14ecd7ae145)
+| makruk  | [makruk-23def9767554.nnue](https://drive.google.com/file/d/1Of6fSzUEUKlu5QosO-1hr5G_YOX9Pq7Z/view) | +235 | | Belzedar#8832 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/makruk-e14ecd7ae145)
 | makrukhouse | [makrukhouse-200da8bf0331.nnue](https://drive.google.com/file/d/1pSMfM0qAaxwPdTCNZejFvzuD5meRncB1/view) | +275 | | Belzedar#8832 |
 | massacre | [massacre-06c1f5400bba.nnue](https://drive.google.com/file/d/1u1cPi0ffvNe06IPWzQ6vC6DOZJIk88Sq/view) | +284 | 2022/04/18 | mtaktikos#8757 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#massacre-chess)
 | minishogi  | [minishogi-42cd5b0df4fe.nnue](https://drive.google.com/file/d/1kF2CSHkrHllPvpi_w6LgeU_EObVGoOp9/view) | +135 | 2022/04/28 | Belzedar#8832 | 1st place in [14th UEC cup](https://github.com/ianfab/Fairy-Stockfish/wiki/Tournament-results#14th-uec-cup-minishogi-2022)
