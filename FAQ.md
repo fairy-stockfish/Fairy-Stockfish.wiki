@@ -31,7 +31,7 @@ Since Fairy-Stockfish supports the common UCCI and UCI(-cyclone) protocols, like
 * [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip)
 
 #### Does Fairy-Stockfish follow chasing rules?
-Fairy-Stockfish only has very limited support for chasing rules. Perpetual check is prohibited, but other than that it allows any kind of chasing and repetition. Also see https://github.com/ianfab/Fairy-Stockfish/issues/55 for discussion.
+Fairy-Stockfish will have basic support for AXF chasing rules starting from version 14.0.2. Up to version 14.0.1 only perpetual check was prohibited.
 
 ## Janggi / 장기
 
