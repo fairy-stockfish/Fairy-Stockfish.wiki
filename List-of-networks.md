@@ -51,7 +51,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | knightmate  | [knightmate-79005add86eb.nnue](https://drive.google.com/file/d/1kjuWnMV0zFMiPDATo56-4A5fc8YH_4hD/view) | +361 | 2022/04/24 | Belzedar#8832 | |
 | losalamos | [losalamos-dd80f372e2f7.nnue](https://drive.google.com/file/d/1_st5a2TOP1WtgG-WeiD5jHBMIKBnfqk0/view) | +40 | | Belzedar#8832 |
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/file/d/1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x/view) | +321 | | ianfab |
-| makpong | [makpong-20d44213187f.nnue](https://drive.google.com/file/d/1ImC_eoHMmW3XwQ2zqXK6yWyILjFwsKHm/view) | +745 | 2022/04/24 | Belzedar#8832 |
+| makpong | [makpong-eae03bc9dbf8.nnue](https://drive.google.com/file/d/1iIbHaTLDvJLF2HGMEkXs4b_mi2ajqJUU/view) | +931 | 2022/04/28 | Belzedar#8832 |
 | makruk  | [makruk-23def9767554.nnue](https://drive.google.com/file/d/1Of6fSzUEUKlu5QosO-1hr5G_YOX9Pq7Z/view) | +235 | | Belzedar#8832 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/makruk-23def9767554)
 | makrukhouse | [makrukhouse-200da8bf0331.nnue](https://drive.google.com/file/d/1pSMfM0qAaxwPdTCNZejFvzuD5meRncB1/view) | +275 | | Belzedar#8832 |
 | massacre | [massacre-06c1f5400bba.nnue](https://drive.google.com/file/d/1u1cPi0ffvNe06IPWzQ6vC6DOZJIk88Sq/view) | +284 | 2022/04/18 | mtaktikos#8757 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#massacre-chess)
