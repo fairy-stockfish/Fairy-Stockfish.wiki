@@ -44,7 +44,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | horde  | [horde-28173ddccabe.nnue](https://drive.google.com/file/d/16BQztGqFIS1n_dYtmdfFVE2EexF-KagX/view) | +490 | | Belzedar#8832 |
 | janggi  | [janggi-ffbf1d95cea2.nnue](https://drive.google.com/file/d/1FBMt_XfXz8YNfcSnrh9X122hhdMGVQpi/view) | +449 | | ianfab | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/janggi-ffbf1d95cea2)
 | jesonmor | [jesonmor-ed9259390055.nnue](https://drive.google.com/file/d/1QUhX4Qu_Qo-0RyaPU1tZaA5Kvnm4dhWD/view) | +68 | | Belzedar#8832 |
-| kamikazerooks | [kamikazerooks-1d70813a4ddf.nnue](https://drive.google.com/file/d/1UPACAJR0bife-uZwlP2Oy-q15MU8Scje/view) | +962 | 2022/04/28 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#kamikaze-rooks)
+| kamikazerooks | [kamikazerooks-bd2283cb720a.nnue](https://drive.google.com/file/d/1pohX_24grssrnp1zHjKgWRQAEOWNuzOD/view) | +1570 | 2022/05/02 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#kamikaze-rooks)
 | karouk | [karouk-b32b2113c722.nnue](https://drive.google.com/file/d/1SIbElgATJE_2xUvt6iJN-Xm7lN7pDzsU/view) | +349 | 2022/04/15 | Belzedar#8832 |
 | kinglet | [kinglet-7e7b5aaa851e.nnue](https://drive.google.com/file/d/1id95-uZiDCxIO2ywhNzh8X3cvEUlXjmM/view) | +127 | | Belzedar#8832 |
 | kingofthehill  | [kingofthehill-978b86d0e6a4.nnue](https://drive.google.com/file/d/1x25r_1PgB5XqttkfR494M4rseiIm0BAV/view) | +644 | 2022/04/19 | Belzedar#8832 |
