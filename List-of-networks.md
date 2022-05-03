@@ -13,6 +13,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | amazon | [amazon-f87549144bf8.nnue](https://drive.google.com/file/d/1lY_V49wnvDQUrS_dRzLaNdmuhCNPbe2K/view) | +138 | 2022/04/24 | Belzedar#8832 |
 | asean | [asean-88c4f9118f34.nnue](https://drive.google.com/file/d/1ChM8AhBafoMeyJJDVTxBs9oJ6uIqcEnX/view) | +200 | | Belzedar#8832 |
 | atomic  | [atomic-4ecb2067c716.nnue](https://drive.google.com/file/d/1j-iHpmx37z88-3agaAM4ZAWh45hUwnJ2/view) | +601 | 2022/04/07 | Belzedar#8832 |
+| backrank | [backrank-db95f88c50c9.nnue](https://drive.google.com/file/d/1xF02gcBh7OJLiAy4apUXdNfgmswsl_7H/view) | +1165 | 2022/05/03 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#backrank)
 | breakthrough  | [breakthrough-5cd21bec7331.nnue](https://drive.google.com/file/d/1YXcyvtImYZlWe9OlMp-aoGwlvRzhcqhp/view) | +832 | 2022/04/26 | mtaktikos#8757 |
 | breakthrough6 | [breakthrough6-c20c60a05bfd.nnue](https://drive.google.com/file/d/1i1yrvaEApCC_ymcOb8FWnXJeFf5uD4Uu/view) | +355 | 2022/04/24 | mtaktikos#8757 | [6x6 version of Breakthrough](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#6x6-breakthrough)
 | breakthrough7 | [breakthrough7-814165729d80.nnue](https://drive.google.com/file/d/1zTFMBrM_zrZNBiGHdg7y3hBqA1s6QMN2/view) | +604 | 2022/04/24 | mtaktikos#8757 | [7x7 version of Breakthrough](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#7x7-breakthrough)
