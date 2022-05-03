@@ -211,3 +211,22 @@ startFen = ppppppp/ppppppp/7/7/7/PPPPPPP/PPPPPPP w 0 1
 whiteFlag = *7
 blackFlag = *1
 ```
+
+### Backrank
+```ini
+# The objective of the game is to reach the last rank with any of your pieces
+# Credits to Procyon for the definition
+[backrank:chess]
+king = -
+commoner = k
+castlingKingPiece = k
+extinctionValue = loss
+extinctionPieceTypes = k
+extinctionPseudoRoyal = true
+flagPiece = k
+promotionPieceTypes = -
+promotedPieceType = q:k r:k b:k n:k p:k
+mandatoryPiecePromotion = true
+whiteFlag = *8
+blackFlag = *1
+```
