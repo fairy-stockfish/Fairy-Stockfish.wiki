@@ -7,7 +7,7 @@
 ### NNUE
 * Variant NNUE training: https://github.com/ianfab/variant-nnue-pytorch
 * Training data generator: https://github.com/ianfab/variant-nnue-tools
-* Old training data generator and trainer: https://github.com/ianfab/variant-nnue
+* Old training data generator and trainer: https://github.com/ianfab/variant-nnue (obsolete)
 * Releases with built-in NNUE: https://github.com/ianfab/Fairy-Stockfish-NNUE
 
 ### Utilities for testing and development
@@ -28,7 +28,7 @@
 
 ### Other more specialized Stockfish variant forks (mostly superseded by Fairy-Stockfish)
 * Multi-variant Stockfish: https://github.com/ddugovic/Stockfish
-* S-Chess: https://github.com/ianfab/Seirawan-Stockfish
-* Makruk: https://github.com/ianfab/Makruk-Stockfish
-* Shatranj: https://github.com/ianfab/Shatranj-Stockfish
+* S-Chess: https://github.com/ianfab/Seirawan-Stockfish (obsolete)
+* Makruk: https://github.com/ianfab/Makruk-Stockfish (obsolete)
+* Shatranj: https://github.com/ianfab/Shatranj-Stockfish (obsolete)
 * Musketeer: https://github.com/ianfab/Musketeer-Stockfish
