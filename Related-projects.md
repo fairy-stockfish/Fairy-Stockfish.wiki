@@ -12,6 +12,7 @@
 
 ### Utilities for testing and development
 * Opening book generator: https://github.com/ianfab/bookgen
+* Opening book generator in the browser: https://github.com/ianfab/bookgen-wasm
 * Opening books: https://github.com/ianfab/books
 * Helper script for code modification: https://github.com/ianfab/fishutils
 * Cutechess binaries for fishtest: https://github.com/ianfab/FishCooking
