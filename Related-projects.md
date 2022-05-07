@@ -1,14 +1,20 @@
+### Bindings and ports
+* python binding: https://github.com/ianfab/Fairy-Stockfish#python, https://pypi.org/project/pyffish
+* javascript binding: https://github.com/ianfab/Fairy-Stockfish#javascript, https://www.npmjs.com/package/ffish
+* WASM port: https://github.com/ianfab/fairy-stockfish.wasm, https://www.npmjs.com/package/fairy-stockfish-nnue.wasm
+* Fairy-Stockfish WASM demo: https://github.com/ianfab/fairy-stockfish-nnue-wasm-demo
+
+### NNUE
+* Releases with built-in NNUE: https://github.com/ianfab/Fairy-Stockfish-NNUE
+* Variant NNUE training: https://github.com/ianfab/variant-nnue-pytorch
+* Training data generator: https://github.com/ianfab/variant-nnue-tools
+* Old training data generator and trainer: https://github.com/ianfab/variant-nnue (obsolete)
+
 ### Testing
 * Distributed testing: https://github.com/ianfab/fishtest
 * Variant-agnostic local testing: https://github.com/ianfab/variantfishtest
 * Testing for bughouse based on pyffish: https://github.com/ianfab/fairyfishtest
 * Local tuning: https://github.com/ianfab/spsa
-
-### NNUE
-* Variant NNUE training: https://github.com/ianfab/variant-nnue-pytorch
-* Training data generator: https://github.com/ianfab/variant-nnue-tools
-* Old training data generator and trainer: https://github.com/ianfab/variant-nnue (obsolete)
-* Releases with built-in NNUE: https://github.com/ianfab/Fairy-Stockfish-NNUE
 
 ### Utilities for testing and development
 * Opening book generator: https://github.com/ianfab/bookgen
@@ -22,8 +28,6 @@
 * Chess variant GUI: https://github.com/ml-research/liground
 * Minimalistic generic chess variant GUI: https://github.com/ianfab/FairyFishGUI
 * Distributed analysis with Fairy-Stockfish: https://github.com/gbtami/fairyfishnet
-* WASM port of Fairy-Stockfish: https://github.com/ianfab/fairy-stockfish.wasm
-* Fairy-Stockfish WASM demo: https://github.com/ianfab/fairy-stockfish-nnue-wasm-demo
 * Chess variant puzzle generator: https://github.com/ianfab/chess-variant-puzzler
 
 ### Other more specialized Stockfish variant forks (mostly superseded by Fairy-Stockfish)
