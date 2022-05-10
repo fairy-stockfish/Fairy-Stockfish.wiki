@@ -79,7 +79,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | threekings | [threekings-e72e1eda465f.nnue](https://drive.google.com/file/d/1X3SFN_khp_FtLXZ1_148oMWS-kLPoaH1/view) | +100 | | Belzedar#8832 |
 | torishogi | [torishogi-0c3670e88a63.nnue](https://drive.google.com/file/d/12IgQRwjzny6oRTeu_7nZapwHskk1GmZR/view) | +368 | | Belzedar#8832 |
 | twokings2 | [twokings2-7a85df6f13ff.nnue](https://drive.google.com/file/d/1ES6d6zkOip--hjDqQxfvgX41W0CfS0Ay/view) | +244 | 2022/04/20 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#two-kings-2)
-| xiangqi  | [xiangqi-bd62afd13f7c.nnue](https://drive.google.com/file/d/1gN3sVyT_Z1yH4XnLCZjBDelAC3gvi0TC/view) | +626 | 2022/04/21 | Belzedar#8832 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-bd62afd13f7c)
+| xiangqi  | [xiangqi-6f64c55fcb28.nnue](https://drive.google.com/file/d/1PyDW6bgQbvOlnIE_OEcMUNQnJiZSLCAG/view) | +640 | 2022/05/10 | Belzedar#8832 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-6f64c55fcb28)
 
 When a variant is specified as compatible to networks of a different variant, such as cambodian->makruk, the NNUE network can simply be used with the current name, it does **not** need to be renamed. E.g., `makruk-....nnue` can be directly used for cambodian as well as makruk.
 
