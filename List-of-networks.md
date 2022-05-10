@@ -69,7 +69,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | seirawan  | [seirawan-11923f7962b3.nnue](https://drive.google.com/file/d/1j_glrGiCvv_WunJhpoPjDuoTcrFbAJdD/view) | +191 | 2022/04/15 | Belzedar#8832 |
 | shatar | [shatar-9798d8353f1e.nnue](https://drive.google.com/file/d/10DF_Rj8DcGkYjtylbZ4VnHwj8slth0CU/view) | +228 | 2022/04/20 | Belzedar#8832 |
 | shatranj  | [shatranj-27f6cf35e3fc.nnue](https://drive.google.com/file/d/15LZixqirndspeF9p8HCqIv5cLHf0T0Kx/view) | +222 | 2022/04/24 | Belzedar#8832 |
-| shinobi | [shinobi-4abe32d99161.nnue](https://drive.google.com/file/d/1KQF1eIfUSAqXRMPtcKR3Ewjh56nKmZwf/view) | +400 | | Belzedar#8832 | Only compatible with Largeboards binary. |
+| shinobi | [shinobi-5136c71b83bf.nnue](https://drive.google.com/file/d/1Gvwkxs_aMP57RDYndxtwNpytyf4xHEAi/view) | +790 | 2022/05/10 | Belzedar#8832 | Only compatible with Largeboards binary. |
 | shogi  | [shogi-878ca61334a7.nnue](https://drive.google.com/file/d/1RA0mstKWi_tH98DVdLGBamEdE8FXiSgB/view) | >+1000 | | ianfab |
 | shogun | [shogun-04b4fe4bbad7.nnue](https://drive.google.com/file/d/1LirTEu-I-ACi2UA_Wpt8hMx0F3zEVFfK/view) | +263 | | Belzedar#8832 | Only compatible with Largeboards binary. |
 | shouse | [shouse-a9ca0fc73863.nnue](https://drive.google.com/file/d/1tG1seU2zmLKIlF8IkcAdkejY7aQ_Iad4/view) | +372 | 2022/04/18 | Belzedar#8832 | Seirawan + Crazyhouse
