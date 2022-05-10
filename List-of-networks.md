@@ -19,7 +19,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | breakthrough7 | [breakthrough7-814165729d80.nnue](https://drive.google.com/file/d/1zTFMBrM_zrZNBiGHdg7y3hBqA1s6QMN2/view) | +604 | 2022/04/24 | mtaktikos#8757 | [7x7 version of Breakthrough](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#7x7-breakthrough)
 | bughouse  | [bughouse-a53140c72ba2.nnue](https://drive.google.com/file/d/1rWCM32j5GQ0xZS0Ofj0jnQCfeCQGBPKQ/view) | [+338](https://www.patreon.com/posts/57647583) | | ianfab |
 | cambodian |  | |  | | Compatible with makruk networks
-| capablanca  | [capablanca-f362875966da.nnue](https://drive.google.com/file/d/1LAA03DlWfPGZHO6IBrUX2eXp6Gon4Y-_/view) | +217 | 2022/04/21 | Belzedar#8832 | Also compatible to gothic, embassy, caparandom
+| capablanca  | [capablanca-bb644ef32758.nnue](https://drive.google.com/file/d/1FbTMVSE8MA_0hrTTcTm5edYXTH8PItHR/view) | +354 | 2022/05/10 | Belzedar#8832 | Also compatible to gothic, embassy, caparandom
 | capahouse | [capahouse-9410dee8f2a3.nnue](https://drive.google.com/file/d/1xEHbRv1DBgIGDjQJKjWBb5ccw75Ynshv/view) | +100 | 2022/04/18 | mtaktikos#8757 | Capablanca + Crazyhouse
 | capture | [capture-492a6ee1f0e2.nnue](https://drive.google.com/file/d/1bqGXGfdar6M1KbdIOn83jerDIlIzqmBs/view) | +237 | 2022/04/15 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#capture-chess)
 | captureall | [captureall-319f16ac33aa.nnue](https://drive.google.com/file/d/1hOmgBNrByjXndmgCAA_48_AKwdoeDAHK/view) | +154 | 2022/04/24 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#capture-all)
