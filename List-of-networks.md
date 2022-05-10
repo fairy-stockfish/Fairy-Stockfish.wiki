@@ -71,7 +71,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | shatranj  | [shatranj-27f6cf35e3fc.nnue](https://drive.google.com/file/d/15LZixqirndspeF9p8HCqIv5cLHf0T0Kx/view) | +222 | 2022/04/24 | Belzedar#8832 |
 | shinobi | [shinobi-5136c71b83bf.nnue](https://drive.google.com/file/d/1Gvwkxs_aMP57RDYndxtwNpytyf4xHEAi/view) | +790 | 2022/05/10 | Belzedar#8832 | Only compatible with Largeboards binary. |
 | shogi  | [shogi-878ca61334a7.nnue](https://drive.google.com/file/d/1RA0mstKWi_tH98DVdLGBamEdE8FXiSgB/view) | >+1000 | | ianfab |
-| shogun | [shogun-04b4fe4bbad7.nnue](https://drive.google.com/file/d/1LirTEu-I-ACi2UA_Wpt8hMx0F3zEVFfK/view) | +263 | | Belzedar#8832 | Only compatible with Largeboards binary. |
+| shogun | [shogun-52c778c11e79.nnue](https://drive.google.com/file/d/185Z5IY6qE3Mssolj1lKK0cvPR6HZEwXJ/view) | +609 | 2022/05/10 | Belzedar#8832 | Only compatible with Largeboards binary. |
 | shouse | [shouse-a9ca0fc73863.nnue](https://drive.google.com/file/d/1tG1seU2zmLKIlF8IkcAdkejY7aQ_Iad4/view) | +372 | 2022/04/18 | Belzedar#8832 | Seirawan + Crazyhouse
 | sittuyin | [sittuyin-3c3ed74dbe54.nnue](https://drive.google.com/file/d/1ddJCD22XqZhkz1VHdrxCy1_OTYYDWf0Y/view) | +86 | | Belzedar#8832 |
 | sixthrank | [sixthrank-a4350d92b723.nnue](https://drive.google.com/file/d/1Wb4hX4OxHlSbBXSCKL06YVMt2ODnI1lu/view) | +420 | 2022/04/19 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#sixth-rank-chess)
