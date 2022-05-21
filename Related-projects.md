@@ -22,11 +22,13 @@
 * Opening books: https://github.com/ianfab/books
 * Helper script for code modification: https://github.com/ianfab/fishutils
 * Cutechess binaries for fishtest: https://github.com/ianfab/FishCooking
+* Documentation of variant standards: https://github.com/ianfab/chess-variant-standards
 
 ### Usages of Fairy-Stockfish/pyffish/ffishjs
+* Fairy-Stockfish playground in the browser: https://github.com/ianfab/fairyground
+* Minimalistic Fairy-Stockfish GUI: https://github.com/ianfab/FairyFishGUI
 * Chess variant server: https://github.com/gbtami/pychess-variants
 * Chess variant GUI: https://github.com/ml-research/liground
-* Minimalistic generic chess variant GUI: https://github.com/ianfab/FairyFishGUI
 * Distributed analysis with Fairy-Stockfish: https://github.com/gbtami/fairyfishnet
 * Chess variant puzzle generator: https://github.com/ianfab/chess-variant-puzzler
 
