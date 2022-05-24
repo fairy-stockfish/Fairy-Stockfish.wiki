@@ -66,7 +66,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | placement |  | | | | Compatible with chess (`nn-...`) networks
 | racingchess | [racingchess-2d84b5d38001.nnue](https://drive.google.com/u/0/uc?id=1_bm2ZzDBWaCToXyrDhFDyAQ7xvXQPhZw&export=download) | +492 | 2022/04/12 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#racing-chess)
 | racingkings  | [racingkings-8ede8541e245.nnue](https://drive.google.com/u/0/uc?id=1Ls7lYyno8qYCKnR_A1Ge9_Pbj4F1QVzF&export=download) | +312 | | ianfab |
-| seirawan  | [seirawan-11923f7962b3.nnue](https://drive.google.com/u/0/uc?id=1j_glrGiCvv_WunJhpoPjDuoTcrFbAJdD&export=download) | +191 | 2022/04/15 | Belzedar#8832 |
+| seirawan  | [seirawan-432c65fe71fc.nnue](https://drive.google.com/u/0/uc?id=1vZfLrkKdO1Sdo__jRPpuvrvvQD_mYsZX&export=download) | +359 | 2022/05/24 | Belzedar#8832 |
 | shatar | [shatar-9798d8353f1e.nnue](https://drive.google.com/u/0/uc?id=10DF_Rj8DcGkYjtylbZ4VnHwj8slth0CU&export=download) | +228 | 2022/04/20 | Belzedar#8832 |
 | shatranj  | [shatranj-27f6cf35e3fc.nnue](https://drive.google.com/u/0/uc?id=15LZixqirndspeF9p8HCqIv5cLHf0T0Kx&export=download) | +222 | 2022/04/24 | Belzedar#8832 |
 | shinobi | [shinobi-5136c71b83bf.nnue](https://drive.google.com/u/0/uc?id=1Gvwkxs_aMP57RDYndxtwNpytyf4xHEAi&export=download) | +790 | 2022/05/10 | Belzedar#8832 | Only compatible with Largeboards binary. |
