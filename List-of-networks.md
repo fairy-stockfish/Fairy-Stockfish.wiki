@@ -32,6 +32,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | courier | [courier-3c1762801b7a.nnue](https://drive.google.com/u/0/uc?id=1vX1CbKhUBWjkHm0V9gdKDzAhbMPKrs-T&export=download) | +54 | | Belzedar#8832 |
 | crazyhouse  | [crazyhouse-f9698b65f0cb.nnue](https://drive.google.com/u/0/uc?id=16KjOPa0acPp8EngUJNKgntS7UHIMAI2o&export=download) | +954 | 2022/05/17 | Belzedar#8832 |
 | crossing | [crossing-826f9ef7f1ee.nnue](https://drive.google.com/u/0/uc?id=1ur46ZvHatLGR02srAuD6Aw9VwmTafltU&export=download) | +308 | 2022/04/19 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#crossing)
+| dobutsu | [dobutsu-b69e434ed334.nnue](https://drive.google.com/u/0/uc?id=1RkejB62mrXj9h0QdwT9ABsA2fvNzSPMJ&export=download) | +21 | 2022/05/24 | Belzedar#8832 |
 | doublearmy | [doublearmy-85e8181920b1.nnue](https://drive.google.com/u/0/uc?id=1CXszbxxS7MJS16xV9tGsuZ-_UrJnDzyn&export=download) | +208 | 2022/04/14 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#double-army)
 | dragonfly | [dragonfly-f810e661ca8b.nnue](https://drive.google.com/u/0/uc?id=1qaFibACiHYaM9ExdqAr-Y_RGb6HI5zoC&export=download) | +424 | 2022/04/12 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#dragonfly-chess)
 | empire | [empire-751feb44316d.nnue](https://drive.google.com/u/0/uc?id=17CvRd9jxeZ21uop8DHhtHnw08hbz-sBI&export=download) | +635 | 2022/05/24 | Belzedar#8832 |
@@ -50,7 +51,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | kinglet | [kinglet-7e7b5aaa851e.nnue](https://drive.google.com/u/0/uc?id=1id95-uZiDCxIO2ywhNzh8X3cvEUlXjmM&export=download) | +127 | | Belzedar#8832 |
 | kingofthehill  | [kingofthehill-978b86d0e6a4.nnue](https://drive.google.com/u/0/uc?id=1x25r_1PgB5XqttkfR494M4rseiIm0BAV&export=download) | +644 | 2022/04/19 | Belzedar#8832 |
 | knightmate  | [knightmate-79005add86eb.nnue](https://drive.google.com/u/0/uc?id=1kjuWnMV0zFMiPDATo56-4A5fc8YH_4hD&export=download) | +361 | 2022/04/24 | Belzedar#8832 | |
-| kyotoshogi | [kyotoshogi-bd1003a29d89](https://drive.google.com/u/0/uc?id=1vj829y8S_MHJF3YPuJ28O_2o7oSU_yaz&export=download) | +127 | 2022/05/24 | Belzedar#8832 |
+| kyotoshogi | [kyotoshogi-bd1003a29d89.nnue](https://drive.google.com/u/0/uc?id=1vj829y8S_MHJF3YPuJ28O_2o7oSU_yaz&export=download) | +127 | 2022/05/24 | Belzedar#8832 |
 | losalamos | [losalamos-dd80f372e2f7.nnue](https://drive.google.com/u/0/uc?id=1_st5a2TOP1WtgG-WeiD5jHBMIKBnfqk0&export=download) | +40 | | Belzedar#8832 |
 | losers  | [losers-86d93b2d22a3.nnue](https://drive.google.com/u/0/uc?id=1k1Me13VfhehxW4qAIoVxNj7TwRr4dV_x&export=download) | +321 | | ianfab |
 | makpong | [makpong-eae03bc9dbf8.nnue](https://drive.google.com/u/0/uc?id=1iIbHaTLDvJLF2HGMEkXs4b_mi2ajqJUU&export=download) | +931 | 2022/04/28 | Belzedar#8832 |
