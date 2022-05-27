@@ -28,6 +28,7 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | checkmateless | [checkmateless-b6c205ca535b.nnue](https://drive.google.com/u/0/uc?id=1LSNQVAiriIpTXCAOKzxhtC_hmKz17S5h&export=download) | +333 | 2022/04/18 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#checkmateless-chess)
 | chennis | [chennis-88897e88b42a.nnue](https://drive.google.com/u/0/uc?id=1ELt8LhwSaB_qP9cMq6EHEvO_f4UGHbzy&export=download) | +367 | 2022/04/22 | Belzedar#8832 |
 | chess | [nn-46832cfbead3.nnue](https://tests.stockfishchess.org/api/nn/nn-46832cfbead3.nnue) | +300 | | | Net from official SF
+| chessvshp | [chessvshp-ab6490858f72.nnue](https://drive.google.com/u/0/uc?id=1QoOw0_KTNt1p2J0KaTDAK741od_H_uwK&export=download) | +174 | 2022/05/27 | Belzedar#8832 | [Custom defined variant](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#chess-vs-hoppel-poppel)
 | coregal | [coregal-fd05f101ebca.nnue](https://drive.google.com/u/0/uc?id=1dYHcHl4BHxQv_Y2topc61gSswshnY5V5&export=download) | +49 | | Belzedar#8832 |
 | courier | [courier-3c1762801b7a.nnue](https://drive.google.com/u/0/uc?id=1vX1CbKhUBWjkHm0V9gdKDzAhbMPKrs-T&export=download) | +54 | | Belzedar#8832 |
 | crazyhouse  | [crazyhouse-f9698b65f0cb.nnue](https://drive.google.com/u/0/uc?id=16KjOPa0acPp8EngUJNKgntS7UHIMAI2o&export=download) | +954 | 2022/05/17 | Belzedar#8832 |
