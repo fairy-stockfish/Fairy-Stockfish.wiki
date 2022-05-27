@@ -230,3 +230,20 @@ mandatoryPiecePromotion = true
 whiteFlag = *8
 blackFlag = *1
 ```
+
+### Chess vs Hoppel Poppel
+```ini
+# Assymetrical game combining Chess and Hoppel Poppel
+# Credits to Procyon for the definition
+[chessvshp:chess]
+soldier = s
+king = k
+bishop = b
+knight = n
+rook = r
+promotionPieceTypes = -
+knibis = i
+biskni = j
+promotionPieceTypes = nbrqij
+startFen = rijqkjir/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+```
