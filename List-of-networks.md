@@ -1,8 +1,6 @@
-If you are not familiar with NNUE yet, see the [introduction in this wiki](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE) for more information. After downloading an NNUE network you need to set the `EvalFile` parameter in Fairy-Stockfish as described in https://github.com/ianfab/Fairy-Stockfish/wiki/Settings#evalfile to enable it.
+**Note: This page will be removed soon. Please refer to https://fairy-stockfish.github.io/nnue/#current-best-nnue-networks in the future.**
 
 ### Current best NNUE networks
-
-Note: This table will be removed soon. Please refer to https://fairy-stockfish.github.io/nnue/#current-best-nnue-networks in the future.
 
 This is an alphabetical list of current best variant [NNUE](https://github.com/ianfab/Fairy-Stockfish/wiki/NNUE) networks available at [this google drive folder](https://drive.google.com/drive/folders/1m5PpiI3Kjzk_ow7F5RkwKnbO0Td-qb9J?usp=sharing) that are compatible with the latest Fairy-Stockfish release and development version. 
 
@@ -89,10 +87,3 @@ This is an alphabetical list of current best variant [NNUE](https://github.com/i
 | xiangqi  | [xiangqi-6f64c55fcb28.nnue](https://drive.google.com/u/0/uc?id=1PyDW6bgQbvOlnIE_OEcMUNQnJiZSLCAG&export=download) | +640 | 2022/05/10 | Belzedar#8832 | also available as [release with built-in NNUE](https://github.com/ianfab/Fairy-Stockfish-NNUE/releases/tag/xiangqi-6f64c55fcb28)
 
 When a variant is specified as compatible to networks of a different variant, such as cambodian->makruk, the NNUE network can simply be used with the current name, it does **not** need to be renamed. E.g., `makruk-....nnue` can be directly used for cambodian as well as makruk.
-
-### Other networks
-
-This is a list of older or experimental NNUE networks. You can also find an overview of some older networks in [this spreadsheet](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing).
-
-|  variant | network | Elo vs. classical | comment |
-|---|---|---|---|
