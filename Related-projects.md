@@ -1,3 +1,5 @@
+See the list of Fairy-Stockfish repositories at https://github.com/fairy-stockfish for everything directly part of the Fairy-Stockfish project. The list here also includes some related projects outside the scope of Fairy-Stockfish.
+
 ### Bindings and ports
 * python binding: https://github.com/ianfab/Fairy-Stockfish#python ([pypi](https://pypi.org/project/pyffish))
 * javascript binding: https://github.com/ianfab/Fairy-Stockfish#javascript ([npm](https://www.npmjs.com/package/ffish))
