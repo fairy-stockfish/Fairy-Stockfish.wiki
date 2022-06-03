@@ -6,4 +6,4 @@ See https://lichess.org/@/Fairy-Stockfish for an example of a bot set up with Fa
 ### Variants
 Fairy-Stockfish supports all lichess variants, so make sure to enable/uncomment all variants in the config.yml.
 ### NNUE
-If you want to use NNUE networks to improve the strength of your Fairy-Stockfish bot, make sure to define the `EvalFile` option in the `uci_options` section according to https://github.com/ianfab/Fairy-Stockfish/wiki/Settings#evalfile. See https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks for the strongest available variant NNUE networks.
+If you want to use NNUE networks to improve the strength of your Fairy-Stockfish bot, make sure to define the `EvalFile` option in the `uci_options` section according to https://github.com/ianfab/Fairy-Stockfish/wiki/Settings#evalfile. See https://fairy-stockfish.github.io/nnue/#current-best-nnue-networks for the strongest available variant NNUE networks.
