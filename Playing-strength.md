@@ -1,5 +1,5 @@
 ## Overview
-Fairy-Stockfish outperforms most chess variant engines, except for variants where many highly specialized engines exist (e.g., Shogi), and is the strongest engine in a large variety of variants such as Janggi, Sittuyin, Capablanca chess, etc. For some variants NNUE networks are available that can further improve playing strength, see the [list of NNUE networks](https://github.com/ianfab/Fairy-Stockfish/wiki/List-of-networks). When using NNUE evaluation Fairy-Stockfish plays at a superhuman level in all major regional chess variants, such as Xiangqi, Shogi, Janggi, and Makruk. Even in [user-defined variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration) it has never encountered before Fairy-Stockfish usually plays at master level without any adaptations.
+Fairy-Stockfish outperforms most chess variant engines, except for variants where many highly specialized engines exist (e.g., Shogi), and is the strongest engine in a large variety of variants such as Janggi, Sittuyin, Capablanca chess, etc. For some variants NNUE networks are available that can further improve playing strength, see the [list of NNUE networks](https://fairy-stockfish.github.io/nnue/#current-best-nnue-networks). When using NNUE evaluation Fairy-Stockfish plays at a superhuman level in all major regional chess variants, such as Xiangqi, Shogi, Janggi, and Makruk. Even in [user-defined variants](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration) it has never encountered before Fairy-Stockfish usually plays at master level without any adaptations.
 
 ### Chess
 For standard chess, functionality is almost identical with [official Stockfish](https://github.com/official-stockfish/Stockfish), but the slowdown (>2x) due to overhead for fairy pieces and variants leads to >100 Elo weaker performance. When using NNUE the speed difference is lower than with classical evaluation, since the variant code has much less impact on NNUE than on classical evaluation. Actually, NNUE evaluation even is faster than classical, which is why Fairy-Stockfish uses pure NNUE instead of hybrid evaluation.
@@ -24,7 +24,7 @@ With NNUE evaluation Fairy-Stockfish in Janggi is the strongest available engine
 ## Compared to engine opponents
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
 
-For variants marked with `*` a stronger NNUE network exists, see [the variant NNUE overview](https://docs.google.com/spreadsheets/d/1fgGvBKleUOI1wZZbiNhpT98qhQ7mYuQ5kar1lTQ9g3w/edit?usp=sharing), but the given test results always are for classical/handcrafted evaluation.
+For variants marked with `*` a (usually much) stronger NNUE network exists, see [the variant NNUE list](https://fairy-stockfish.github.io/nnue/#current-best-nnue-networks), but the given test results always are for classical/handcrafted evaluation as a stable reference independent of NNUE improvements.
 
 ### 8x8 version
 |  variant | relative elo | reference engine  |
