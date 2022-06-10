@@ -7,7 +7,7 @@ You can either provide the configuration file at startup, e.g., `stockfish.exe l
 In order to validate your variants.ini, run `stockfish.exe check variants.ini`/`./stockfish check variants.ini` on the command line, which should point you to potentially problematic parts of your configuration. Alternatively you can load your variant configuration file at https://fairy-stockfish-nnue-wasm.vercel.app/ in order to run the validation directly in your browser.
 
 ## Graphical user interface
-If you want to test your variant in a GUI, you can use [FairyFishGUI](https://github.com/ianfab/FairyFishGUI), which can also load variants.ini files. Alternatively you can use https://fairy-stockfish-nnue-wasm.vercel.app/analysis.html for testing it in a browser with a simple text based UI. For some variants Winboard might also work, see https://github.com/ianfab/Fairy-Stockfish/wiki/User-defined-variants-in-WinBoard.
+If you want to test your variant in a GUI, you can use [FairyFishGUI](https://github.com/ianfab/FairyFishGUI), which can also load variants.ini files. Alternatively you can use https://fairyground.vercel.app/ to test directly in the browser without the need for any downloads. For some variants Winboard might also work, see https://github.com/ianfab/Fairy-Stockfish/wiki/User-defined-variants-in-WinBoard.
 
 ## Variant configuration collection
 This is a collection of user-defined variant configurations that can be copied into a variants.ini. See the default [variants.ini](https://github.com/ianfab/Fairy-Stockfish/blob/master/src/variants.ini) for more examples. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
