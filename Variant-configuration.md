@@ -247,3 +247,10 @@ biskni = j
 promotionPieceTypes = nbrqij
 startFen = rijqkjir/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
 ```
+
+### Misere Chess
+```ini
+# Chess, but you win if you get yourself checkmated
+[Misere:chess]
+checkmateValue = win
+```
