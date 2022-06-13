@@ -254,3 +254,34 @@ startFen = rijqkjir/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
 [Misere:chess]
 checkmateValue = win
 ```
+
+### Stardust
+```ini
+# Custom variant playable in Pychess' discord server
+# Credits to Couch Tomato for the definition
+[stardust]
+maxRank = 10
+maxFile = 9
+fers = t
+immobile = p
+gold = c
+commoner = v
+customPiece1 = x:mRcW
+customPiece2 = d:FvW
+customPiece3 = r:mQ2
+customPiece4 = y:mRcD
+customPiece5 = b:mFcA
+startFen = 3tvt3/1p5p1/3XRX3/1d5d1/9/1p1t1t1p1/4d4/9/9/4C4[XXXXXYYttttttbbbd] w - - 0 1
+pieceDrops = true
+whiteDropRegion = *1 *2 *3 d4 e4 f4 d5 e5 f5 d6 e6 f6 *7 d8 e8 f8 d9 e9 f9 d10 e10 f10
+blackDropRegion = a4 b4 c4 g4 h4 i4 a5 b5 c5 g5 h5 i5 a6 b6 c6 g6 h6 i6 a8 b8 c8 g8 h8 i8 a9 b9 c9 g9 h9 i9 a10 b10 c10 g10 h10 i10
+castling = false
+extinctionValue = loss
+extinctionPieceTypes = rp
+extinctionPseudoRoyal = true
+flagPiece = r
+whiteFlag = e2
+nFoldRule = 3
+nFoldValue = draw
+stalemateValue = loss
+```
