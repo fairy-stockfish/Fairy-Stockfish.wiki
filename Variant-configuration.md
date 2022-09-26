@@ -72,7 +72,6 @@ checking = false
 ```
 
 ### Double Army
-https://vchess.club/#/variants/Doublearmy
 ```ini
 # Same as chess, but both armies are doubled. The second King is a Commoner.
 [doublearmy:chess]
@@ -100,7 +99,6 @@ promotedPieceType = l:g n:g
 
 ### Mounted
 ```ini
-# Custom variant playable in Pychess' discord server
 # Credits to Procyon for the definition
 [mounted]
 maxRank = 7
@@ -257,7 +255,6 @@ checkmateValue = win
 
 ### Stardust
 ```ini
-# Custom variant playable in Pychess' discord server
 # Credits to Couch Tomato for the definition
 [stardust]
 maxRank = 10
