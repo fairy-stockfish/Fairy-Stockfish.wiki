@@ -5,6 +5,8 @@ Compiling Fairy-Stockfish works analogous to [official Stockfish](https://github
 ### Compiling version for large boards
 In order to compile the version for large-board variants (>8x8 board) just add `largeboards=yes` to your normal `make` command, e.g., use `make build ARCH=x86-64 largeboards=yes` instead of `make build ARCH=x86-64`. It is required to do a `make clean` before compiling the large-board version in order to avoid mixing up object files of both versions.
 
+Similarly, in order to include special variants with a very high branching factor such as duck chess and game of the amazons, you need to add `all=yes` to the make command.
+
 ### Compiling on Windows
 See https://github.com/glinscott/fishtest/wiki/Building-stockfish-on-Windows for instructions on how to compile Stockfish on Windows. It works analogous for Fairy-Stockfish, you just need to clone/download this repository instead of official Stockfish, i.e., replace `https://github.com/official-stockfish/Stockfish` by `https://github.com/ianfab/Fairy-Stockfish` and `Stockfish-master` by `Fairy-Stockfish-master`.
 
