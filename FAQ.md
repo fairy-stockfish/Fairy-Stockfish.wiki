@@ -21,7 +21,7 @@ Due to its design Fairy-Stockfish has several constraints on which variants are 
 * Rectangular board (e.g., rules out Hex)
 * Board size <= 12x10 (e.g., rules out Go)
 
-If those criteria are fulfilled, there there can still be other factors that make it difficult to support in practice, but at least it should be theoretically possible. Therefore, if you want to suggest a variant that passes the above mentioned criteria and you can not find it in the [issues](https://github.com/ianfab/Fairy-Stockfish/issues) yet, feel free to create one yourself for it.
+If those criteria are fulfilled, there there can still be other factors that make it difficult to support in practice, but at least it should be theoretically possible. Therefore, if you want to suggest a variant that passes the above mentioned criteria and you can not find it in the [issues](../../issues) yet, feel free to create one yourself for it.
 
 ## Xiangqi / 象棋
 
@@ -41,7 +41,7 @@ There are three recommended GUIs for Janggi that can be used with Fairy-Stockfis
 * [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip)
 * [Gulbi](https://gulbijanggi.com/) (Korean)
 
-Also see https://github.com/ianfab/Fairy-Stockfish/wiki/Graphical-user-interfaces for more info.
+Also see [[Graphical user interfaces]] for more info.
 
 #### Which variant should I use?
 
