@@ -4,4 +4,4 @@ Fairy-Stockfish is a Stockfish fork supporting a variety of chess variants and r
 
 For feature requests and bug reports, see the [Issues](../issues) tab. If you have useful additions to this wiki, feel free to edit it.
 
-If you are not familiar with it yet, you might want to continue reading with the [Usage](Usage) section of the wiki.
+If you are not familiar with it yet, you might want to continue reading with the [[Usage]] section of the wiki.
