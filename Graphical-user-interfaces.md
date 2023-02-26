@@ -1,11 +1,11 @@
-For offline usage of Fairy-Stockfish, download the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases) or [compile it from source](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish) and use it together with one of the GUIs listed below or any other chess variant GUI that is compatible with the supported protocols. If you are unsure which version to download, use the most compatible versions [for Windows](https://github.com/ianfab/Fairy-Stockfish/releases/latest/download/fairy-stockfish-largeboard_x86-64.exe) or [for Linux](https://github.com/ianfab/Fairy-Stockfish/releases/latest/download/fairy-stockfish-largeboard_x86-64).
+For offline usage of Fairy-Stockfish, download the [latest release](../releases) or [compile it from source](./Compiling-Fairy-Stockfish) and use it together with one of the GUIs listed below or any other chess variant GUI that is compatible with the supported protocols. If you are unsure which version to download, use the most compatible versions [for Windows](../releases/latest/download/fairy-stockfish-largeboard_x86-64.exe) or [for Linux](../releases/latest/download/fairy-stockfish-largeboard_x86-64).
 
 ## Overview
 
 There are several chess variant GUIs with different strengths and weaknesses, so please check which one best suits your use case. If you want to do analysis for common chess variants, LiGround and PyChess should be good options for easy to use GUIs. If you are more interested in running engine matches, cutechess is a very good choice. For custom variants and the most feature-rich GUI you can use WinBoard/XBoard, which however is less stable than the other options. If none of these GUIs supports the variant you want to use, then you can always resort to FairyFishGUI, which by design supports all variants Fairy-Stockfish can support.
 
 ## FairyFishGUI
-[FairyFishGUI](https://github.com/ianfab/FairyFishGUI) is a minimalistic generic GUI for Fairy-Stockfish supporting the same set of variants as Fairy-Stockfish, including user-defined variants from a variants.ini file. It is very limited in its features and design, so in case one of the other below GUIs supports a variant they likely are preferable. However, for arbitrary variants this GUI can serve as a fallback when none of the other alternatives supports a given variant.
+[FairyFishGUI](https://github.com/fairy-stockfish/FairyFishGUI) is a minimalistic generic GUI for Fairy-Stockfish supporting the same set of variants as Fairy-Stockfish, including user-defined variants from a variants.ini file. It is very limited in its features and design, so in case one of the other below GUIs supports a variant they likely are preferable. However, for arbitrary variants this GUI can serve as a fallback when none of the other alternatives supports a given variant.
 
 ## LiGround
 [LiGround](https://github.com/ml-research/liground) is a modern cross-platform chess variant GUI. It supports all lichess variants, as well as all major regional variants (Xiangqi, Shogi, Janggi, Makruk). Since the project still is rather new, it is not as feature rich as the other GUIs yet. Precompiled versions for each OS can be downloaded from the [releases](https://github.com/ml-research/liground/releases).
@@ -24,7 +24,7 @@ Engines can be added via `Tools`>`Settings`. Select the `Engines` tab, click on 
 Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used in [XBoard/WinBoard](http://hgm.nubati.net). WinBoard/XBoard is the most feature rich GUI in this list, but a bit older and less stable. On Windows, it is recommended to use an [up-to-date WinBoard version](http://hgm.nubati.net/WinBoard-AA.zip).
 
 ### Setup steps on Windows
-1. Download the Fairy-Stockfish executable from the [latest release](https://github.com/ianfab/Fairy-Stockfish/releases).
+1. Download the Fairy-Stockfish executable from the [latest release](../releases).
 2. Download [WinBoard](http://hgm.nubati.net/WinBoard-AA.zip) and extract the zip archive.
 3. Open the Winboard folder and double click the winboard.exe.
 4. Click on `Engines`>`Edit Engine List...`
@@ -37,7 +37,7 @@ Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used
 * You can select other variants via `File`>`New Variant...`, or if the variant you are looking for is not in the list (as not all supported variants are displayed in the list) then you can enforce the variant by changing the default variant in the engine command from step 5 and redoing step 6. If you do this frequently, you can also copy&paste the entry in the variant list and create multiple entries for your favorite variants.
 
 ### Setup steps on Linux
-See this guide to [compile XBoard on Linux](https://github.com/ianfab/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS#linux). You can skip the `--enable-zippy` flag if you do not intend to use XBoard to run an engine on ICS/FICS.
+See this guide to [compile XBoard on Linux](./Setting-up-Fairy-Stockfish-on-FICS#linux). You can skip the `--enable-zippy` flag if you do not intend to use XBoard to run an engine on ICS/FICS.
 
 ## Shogi GUIs (USI-compatible)
 Fairy-Stockfish can be used in USI compatible GUIs to play Shogi by adding it as a USI engine. In case of problems make sure in the engine configuration that the options `Protocol` and `UCI_Variant` are set to their defaults for the USI protocol, namely `usi` and `shogi`, respectively, and that you downloaded the large-board version (`fairy-stockfish-largeboard...`).
