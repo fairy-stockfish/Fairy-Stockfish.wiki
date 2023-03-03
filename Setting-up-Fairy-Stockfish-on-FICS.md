@@ -3,7 +3,7 @@ In order to set up Fairy-Stockfish on FICS to let it play bughouse (or other sup
 ## Linux
 
 ### Setup
-0. [Download](https://github.com/ianfab/Fairy-Stockfish/releases) or [compile Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish).
+0. [Download](https://github.com/fairy-stockfish/Fairy-Stockfish/releases) or [compile Fairy-Stockfish](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Compiling-Fairy-Stockfish).
 1. Download a recent XBoard 4.9.x source code snapshot from http://hgm.nubati.net/cgi-bin/gitweb.cgi?p=xboard.git;a=shortlog;h=refs/heads/v4.9.x, e.g., to `xboard-c971f92.tar.gz`.
 2. Unpack and cd into it.
 ```

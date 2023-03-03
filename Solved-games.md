@@ -27,7 +27,7 @@ info depth 90 seldepth 85 multipv 4 score mate -42 nodes 2423491649 nps 889420 h
 ```
 
 ### Dobutsu shogi without promotion rule
-https://github.com/ianfab/Fairy-Stockfish/tree/dobutsu_no_promotion
+https://github.com/fairy-stockfish/Fairy-Stockfish/tree/dobutsu_no_promotion
 ```
 setoption name multipv value 4
 setoption name hash value 4096
@@ -91,7 +91,7 @@ info depth 56 seldepth 19 multipv 12 score mate -9 nodes 769453143010 nps 119378
 ```
 
 ### Pawns-only chess
-https://github.com/ianfab/Fairy-Stockfish/tree/pawnsonly
+https://github.com/fairy-stockfish/Fairy-Stockfish/tree/pawnsonly
 ```
 setoption name hash value 2048
 setoption name multipv value 16
@@ -186,7 +186,7 @@ info depth 245 seldepth 15 multipv 4 score mate -7 nodes 320765 nps 654622 tbhit
 ```
 
 ### Breakthrough 5x5
-Credits to @mtaktikos for the [initial analysis](https://github.com/ianfab/Fairy-Stockfish/discussions/242).
+Credits to @mtaktikos for the [initial analysis](https://github.com/fairy-stockfish/Fairy-Stockfish/discussions/242).
 ```
 load variants.ini
 setoption name hash value 1024

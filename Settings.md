@@ -19,7 +19,7 @@ The following UCI options are added or changed compared to official Stockfish. S
 
   * #### VariantPath
     The path to the configuration file for user-defined variants.
-    This parameter internally is also set by the [`load`](https://github.com/ianfab/Fairy-Stockfish/wiki/Variant-configuration#loading-variant-configuration) command, which is the preferred way of loading variants, since it helps the GUI to update its UCI_Variant selection list.
+    This parameter internally is also set by the [`load`](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Variant-configuration#loading-variant-configuration) command, which is the preferred way of loading variants, since it helps the GUI to update its UCI_Variant selection list.
 
   * #### TsumeMode
     When enabled assumes that the side without a king has to strive for a forced mate, and otherwise loses.

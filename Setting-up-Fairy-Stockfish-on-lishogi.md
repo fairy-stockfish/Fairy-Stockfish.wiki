@@ -4,7 +4,7 @@ See [@Fairy-Stockfish](https://lishogi.org/@/Fairy-Stockfish) on lishogi for an 
 
 ## Configuration
 ### NNUE
-If you want to use NNUE networks to improve the strength of your Fairy-Stockfish bot, make sure to define the `EvalFile` option in the `usi_options` section according to https://github.com/ianfab/Fairy-Stockfish/wiki/Settings#evalfile.
+If you want to use NNUE networks to improve the strength of your Fairy-Stockfish bot, make sure to define the `EvalFile` option in the `usi_options` section according to https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Settings#evalfile.
 
 You can download a [Shogi NNUE network from patreon](https://www.patreon.com/ianfab?filters[tag]=Shogi) to use together with the latest release of Fairy-Stockfish.
 
