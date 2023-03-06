@@ -282,11 +282,3 @@ nFoldRule = 3
 nFoldValue = draw
 stalemateValue = loss
 ```
-
-### Slow Pawn-Sideways Chess
-```ini
-# Chess in which pawns can move sideways but double pawn moves are forbidden
-[slowpawnsideways:chess]
-pawn = -
-customPiece1 = p:fmWsmWfcF
-```
