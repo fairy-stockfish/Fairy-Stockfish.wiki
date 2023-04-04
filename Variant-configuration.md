@@ -231,7 +231,7 @@ blackFlag = *1
 
 ### Chess vs Hoppel Poppel
 ```ini
-# Assymetrical game combining Chess and Hoppel Poppel
+# Asymmetrical game combining Chess and Hoppel Poppel
 # Credits to Procyon for the definition
 [chessvshp:chess]
 soldier = s
