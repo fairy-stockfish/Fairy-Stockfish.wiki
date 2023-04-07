@@ -18,6 +18,7 @@ Due to its design Fairy-Stockfish has several constraints on which variants are 
 * Two player (e.g., rules out four player chess)
 * Alternate turns (e.g., rules out avalanche chess)
 * Perfect information (e.g., rules out fog of war)
+* Complete information, no randomness (e.g., rules out dice chess)
 * Rectangular board (e.g., rules out Hex)
 * Board size <= 12x10 (e.g., rules out Go)
 
