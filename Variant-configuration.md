@@ -282,3 +282,37 @@ nFoldRule = 3
 nFoldValue = draw
 stalemateValue = loss
 ```
+
+### Mini HexChess
+https://www.chessvariants.com/hexagonal.dir/minihex.html  
+(shows versatility of variant definitions)  
+(unfortunately incompatible with XBoard, most likely incompatible with WinBoard)
+```ini
+# isomorphic to https://www.chessvariants.com/hexagonal.dir/minihex.html
+[minihexchess]
+maxRank = 7
+maxFile = 7
+customPiece1 = r:RfrblB
+customPiece2 = n:lfrbbrflNrflbfrblCrflbfrblZ
+customPiece3 = b:flbrBrflbfrblNN
+king = k:WFrflbfrblN
+customPiece4 = p:mfrFcfrNcrfN
+startFen = 4prb/4pkn/4ppp/7/PPP4/NKP4/BRP4 w
+mobilityRegionWhiteCustomPiece1 = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+mobilityRegionWhiteCustomPiece2 = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+mobilityRegionWhiteCustomPiece3 = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+mobilityRegionWhiteCustomPiece4 = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+mobilityRegionWhiteKing = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+mobilityRegionBlackCustomPiece1 = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+mobilityRegionBlackCustomPiece2 = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+mobilityRegionBlackCustomPiece3 = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+mobilityRegionBlackCustomPiece4 = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+mobilityRegionBlackKing = a1 b1 c1 d1 a2 b2 c2 d2 e2 a3 b3 c3 d3 e3 f3 *4 b5 c5 d5 e5 f5 g5 c6 d6 e6 f6 g6 d7 e7 f7 g7
+promotionRegionWhite = d7 e7 f7 g7 g6 g5 g4
+promotionRegionBlack = a4 a3 a2 a1 b1 c1 d1
+promotionPawnTypes = p
+promotionPieceTypes = nbr
+doubleStep = false
+castling = false
+diagonalLines =
+```
