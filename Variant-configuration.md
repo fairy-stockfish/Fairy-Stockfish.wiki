@@ -286,7 +286,8 @@ stalemateValue = loss
 ### Mini HexChess
 https://www.chessvariants.com/hexagonal.dir/minihex.html  
 (shows versatility of variant definitions)  
-(unfortunately incompatible with XBoard, most likely incompatible with WinBoard)
+(unfortunately incompatible with XBoard, most likely incompatible with WinBoard)  
+(thank you to Kang nasgor#7023 on Discord for the Betza notation for the Rook, Knight, Bishop, and King)
 ```ini
 # isomorphic to https://www.chessvariants.com/hexagonal.dir/minihex.html
 [minihexchess]
