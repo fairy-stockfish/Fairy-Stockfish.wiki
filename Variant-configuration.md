@@ -170,7 +170,7 @@ blackFlag = *4
 
 ### Two Kings 2
 ```ini
-# Slightly different implementation of Two Kings chess, playable in Pychess discord server.
+# Slightly different implementation of Two Kings chess, formerly playable in Pychess discord server.
 [twokings2:chess]
 commoner = k
 extinctionValue = loss
