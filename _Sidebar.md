@@ -14,6 +14,7 @@
   - Bots
     - [lichess](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-lichess)
     - [lishogi](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-lishogi)
+    - [playstrategy](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-playstrategy)
     - [FICS](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS)
 - Results
   - [Playing strength](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Playing-strength)
