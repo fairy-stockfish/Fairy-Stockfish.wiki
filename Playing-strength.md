@@ -16,7 +16,7 @@ When using NNUE evaluation Fairy-Stockfish plays on superhuman level, at around 
 In shogi variants (minishogi, euroshogi, etc.), it seems to be the strongest available engine, e.g., being [3x winner of the UEC cup for Minishogi](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Tournament-results). Furthermore, it is able to practically [solve small-sized shogi variants](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Solved-games) such as dobutsu, micro, and kyoto shogi.
 
 ### Xiangqi
-When using NNUE evaluation, Fairy-Stockfish plays Xiangqi at superhuman level and is only a few hundred Elo below spezialized top engines. Using classical evaluation playing strength is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level. For a Stockfish fork specialized to Xiangqi inspired by Fairy-Stockfish NNUE see [Pikafish](https://github.com/PikaCat-OuO/Pikafish).
+When using NNUE evaluation, Fairy-Stockfish plays Xiangqi at superhuman level and is only a few hundred Elo below spezialized top engines. Using classical evaluation playing strength is slightly above the level of Elephant Eye and Cyclone 0.55, at least on master level. For a Stockfish fork specialized to Xiangqi inspired by Fairy-Stockfish NNUE see [Pikafish](https://github.com/official-pikafish/Pikafish).
 
 ### Janggi
 With NNUE evaluation Fairy-Stockfish in Janggi is the strongest available engine and also stronger than pro players. Without NNUE playing strength still is at least on par with professional players as well as strong engines (such as Janggidosa), see e.g. https://www.youtube.com/playlist?list=PLGE6rVolMRXZwprT9CQYz3CAvU2Y5zNnj.
