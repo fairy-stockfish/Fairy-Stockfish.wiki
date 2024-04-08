@@ -8,7 +8,10 @@ For standard chess, functionality is almost identical with [official Stockfish](
 For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength without NNUE is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines. Strong NNUE networks are available for all lichess variants and surpass all other engines.
 
 ### Fairy chess variants
-For chess variants with fairy pieces (e.g., shatranj, makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, except for Shogi and Xiangqi, see below.
+For chess variants with fairy pieces (e.g., makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, except for Shatranj, Shogi, and Xiangqi, see below.
+
+### Shatranj
+When using NNUE evaluation, Fairy-Stockfish plays at a superhuman level. When using the classical evaluation, playing strength is around 230 Elo lower. For the current top specialized shatranj engine, see [Stormphranj](https://github.com/ciekce/stormphranj).
 
 ### Shogi
 When using NNUE evaluation Fairy-Stockfish plays on superhuman level, at around 3800 in the [shogi engine rating list](https://www.qhapaq.org/shogi/). When using the handcrafted/classical evaluation, playing strength is more than 1000 Elo lower, estimated around 2700. Compared to human players this should be on top amateur to professional level. For the top specialized shogi engine based on Stockfish, see [YaneuraOu](https://github.com/yaneurao/YaneuraOu).
