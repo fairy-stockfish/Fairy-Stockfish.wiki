@@ -24,7 +24,7 @@ With NNUE evaluation Fairy-Stockfish in Janggi is the strongest available engine
 ## Compared to engine opponents
 When no statistical uncertainty is specified, the estimate is derived from very few games (<100).
 
-For variants marked with `*` a (usually much) stronger NNUE network exists, see [the variant NNUE list](https://fairy-stockfish.github.io/nnue/#current-best-nnue-networks), but the given test results always are for classical/handcrafted evaluation as a stable reference independent of NNUE improvements.
+For test results marked with `*` a (usually much) stronger NNUE network exists, see [the variant NNUE list](https://fairy-stockfish.github.io/nnue/#current-best-nnue-networks), but the given test result is for classical/handcrafted evaluation.
 
 ### 8x8 version
 |  variant | relative elo | reference engine  |
