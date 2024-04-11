@@ -8,10 +8,7 @@ For standard chess, functionality is almost identical with [official Stockfish](
 For the [variants supported by lichess](https://lichess.org/variant) and multi-variant Stockfish (Crazyhouse, antichess, 3check, etc.), playing strength without NNUE is on par (+-200 Elo) with multi-variant Stockfish, and above other variant engines. Strong NNUE networks are available for all lichess variants and surpass all other engines.
 
 ### Fairy chess variants
-For chess variants with fairy pieces (e.g., makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, except for Shatranj, Shogi, and Xiangqi, see below.
-
-### Shatranj
-When using NNUE evaluation, Fairy-Stockfish plays at a superhuman level. When using the classical evaluation, playing strength is around 230 Elo lower. For the current top specialized shatranj engine, see [Stormphranj](https://github.com/ciekce/stormphranj).
+For chess variants with fairy pieces (e.g., makruk, sittuyin, etc.), playing strength is above all other known multi-variant engines (e.g., Sjaak II, FairyMax, Nebiyu) and at least on par with the best (non-Stockfish) engines in the respective variant, except for Shogi, and Xiangqi, and Shatranj, see below.
 
 ### Shogi
 When using NNUE evaluation Fairy-Stockfish plays on superhuman level, at around 3800 in the [shogi engine rating list](https://www.qhapaq.org/shogi/). When using the handcrafted/classical evaluation, playing strength is more than 1000 Elo lower, estimated around 2700. Compared to human players this should be on top amateur to professional level. For the top specialized shogi engine based on Stockfish, see [YaneuraOu](https://github.com/yaneurao/YaneuraOu).
@@ -51,6 +48,7 @@ For variants marked with `*` a (usually much) stronger NNUE network exists, see 
 | makruk  | +300 +-100 * | [Bilis v1.0](https://sites.google.com/site/deuteriumengine/files/makruk) |
 | makruk  | +400 +-100 * | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home) |
 | makruk  | >+400 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html) |
+| shatranj  | -82.1 +- 32.4 | [Stormphranj](https://github.com/ciekce/stormphranj)  |
 | shatranj  | >+400 * | [Tiyaga v1.0](https://sites.google.com/site/deuteriumengine/files/shatranj)  |
 | shatranj  | >+400 * | [Sjaak II](http://www.eglebbk.dds.nl/program/chess-index.html)  |
 | shatranj  | >+400 * | [NebiyuChess 1.45](https://sites.google.com/site/dshawul/home)  |
