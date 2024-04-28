@@ -22,4 +22,5 @@
   - [Solved games](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Solved-games)
 - [Contributing](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Contributing)
   - [Understanding the code](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Understanding-the-code)
+  - [New Variant Cheat Sheet](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/New-Variant-Cheat-Sheet)
   - [Related projects](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Related-projects)
