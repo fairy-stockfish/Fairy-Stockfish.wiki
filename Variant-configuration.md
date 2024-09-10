@@ -317,3 +317,41 @@ doubleStep = false
 castling = false
 diagonalLines =
 ```
+
+### Shaolinking
+Variant from autocorr (all credits to him)
+defined here
+[autocorr's github](https://github.com/autocorr/pychess-variants/blob/050cbca8a517c6ef50b1a6953e2a231adb06c7ed/variants.ini#L677)
+available on pychess-alternates: [pychess-alternates](https://pychess-alternates.onrender.com/)
+
+```ini
+[shaolinking]
+king = -
+rook = r
+bishop = b
+knight = n
+queen = q
+customPiece1 = p:fmWfceFifmnD
+customPiece2 = k:Q
+customPiece3 = g:pQ
+startFen = rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+castling = true
+castlingKingPiece = k
+promotionPieceTypes = -
+promotedPieceType = k:g
+promotionRegionWhite = *1 *2 *3 *4 *5 *6 *7 *8
+promotionRegionBlack = *8 *7 *6 *5 *4 *3 *2 *1
+mandatoryPiecePromotion = true
+pieceDemotion = true
+extinctionValue = loss
+extinctionPieceTypes = kg
+extinctionPseudoRoyal = true
+flagPiece = p
+flagRegionWhite = *8
+flagRegionBlack = *1
+nMoveRule = 50
+nFoldRule = 3
+nFoldValue = draw
+stalemateValue = loss
+chess960 = true
+```
