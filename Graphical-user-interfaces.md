@@ -2,12 +2,7 @@ For offline usage of Fairy-Stockfish, download the [latest release](../releases)
 
 ## Overview
 
-There are several chess variant GUIs with different strengths and weaknesses, so please check which one best suits your use case. If you want to do analysis for common chess variants, LiGround and PyChess should be good options for easy to use GUIs. If you are more interested in running engine matches, cutechess is a very good choice. For custom variants and the most feature-rich GUI you can use WinBoard/XBoard, which however is less stable than the other options. If none of these GUIs supports the variant you want to use, then you can always resort to [FairyFishGUI](https://github.com/fairy-stockfish/FairyFishGUI), which by design supports all variants Fairy-Stockfish can support. Another solution is [Fairyground](https://fairy-stockfish.github.io/online/) online, which by design should support almost all variants Fairy-Stockfish can support but maybe does not have the most intuitive and polished UI.
-
-## FairyFishGUI
-[FairyFishGUI](https://github.com/fairy-stockfish/FairyFishGUI) is a minimalistic generic GUI for Fairy-Stockfish supporting the same set of variants as Fairy-Stockfish, including user-defined variants from a variants.ini file. It is very limited in its features and design, so in case one of the other below GUIs supports a variant they likely are preferable. However, for arbitrary variants this GUI can serve as a fallback when none of the other alternatives supports a given variant.
-
-If you want a GUI with more features like time controlled playing and similar generality in custom variants, an alternative is to use [Fairyground](https://fairy-stockfish.github.io/online/) online which is slightly less generic than this project, but should be sufficient in most cases and has a much nicer UI.
+There are several chess variant GUIs with different strengths and weaknesses, so please check which one best suits your use case. If you want to do analysis for common chess variants, LiGround and PyChess should be good options for easy to use GUIs. If you are more interested in running engine matches, cutechess is a very good choice. For custom variants and the most feature-rich GUI you can use WinBoard/XBoard, which however is less stable than the other options. If none of these GUIs supports the variant you want to use, then you can resort to [Fairyground](https://fairy-stockfish.github.io/online/) online, which by design should support almost all variants Fairy-Stockfish can support but maybe does not have the most intuitive and polished UI.
 
 ## LiGround
 [LiGround](https://github.com/ml-research/liground) is a modern cross-platform chess variant GUI. It supports all lichess variants, as well as all major regional variants (Xiangqi, Shogi, Janggi, Makruk). Since the project still is rather new, it is not as feature rich as the other GUIs yet. Precompiled versions for each OS can be downloaded from the [releases](https://github.com/ml-research/liground/releases).
@@ -23,7 +18,7 @@ Engines can be added via `Tools`>`Settings`. Select the `Engines` tab, click on 
 [PyChess](https://pychess.github.io/download/) also supports some of the variants, including Crazyhouse, Losers, Giveaway, Three-check, King of the Hill, ASEAN, Makruk, and Sittuyin.
 
 ## XBoard/WinBoard
-Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used in [XBoard/WinBoard](http://hgm.nubati.net). WinBoard/XBoard is the most feature rich GUI in this list, but a bit older and less stable. On Windows, it is recommended to use an [up-to-date WinBoard version](http://hgm.nubati.net/WinBoard-AA.zip).
+Fairy-Stockfish also supports the CECP/XBoard protocol, so it can easily be used in [XBoard/WinBoard](http://hgm.nubati.net). WinBoard/XBoard is the most feature rich GUI in this list, but a bit older and less stable. On Windows, it is recommended to use an [up-to-date WinBoard version](http://hgm.nubati.net/WinBoard-AA.zip) [note that this download link seems to sometimes get blocked].
 
 ### Setup steps on Windows
 1. Download the Fairy-Stockfish executable from the [latest release](../releases).
