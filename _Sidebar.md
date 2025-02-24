@@ -11,6 +11,7 @@
   - [API](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/API)
   - [Variant configuration](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Variant-configuration)
     - [User-defined variants in WinBoard](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/User-defined-variants-in-WinBoard)
+    - [Variants Configuration Clarifications (WIP)](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Variants-Configuration-Clarifications-(WIP))
   - Bots
     - [lichess](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-lichess)
     - [lishogi](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-lishogi)
