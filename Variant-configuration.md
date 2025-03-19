@@ -377,6 +377,7 @@ Only some of the pawns - those corresponding to a particular themed opening in v
 5. Queen's Pawn (d2, d7)
 6. Queen's Gambit (c2, d2, d7)
 7. London System (d2, c7, d7)
+8. Semi-Tarrasch Defense (c2, d2, c7, d7)
 
 #### King's Pawn Double Step Chess
 
@@ -458,7 +459,7 @@ doubleStepRegionBlack = c7 d7
 #### Semi-Tarrasch Defense Double Step Chess
 
 ```ini
-# London System Double Step Chess
+# Semi-Tarrasch Defense Double Step Chess
 # The only pawns which are allowed to move forwards two steps are the pawns used in the Semi-Tarrasch Defense: 
 # white's c and d pawn and black's c and d pawns. 
 [semitarraschdefensedoublestep:chess]
