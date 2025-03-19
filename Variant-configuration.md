@@ -12,6 +12,17 @@ If you want to test your variant in a GUI, you can use https://fairyground.verce
 ## Variant configuration collection
 This is a collection of user-defined variant configurations that can be copied into a variants.ini. See the default [variants.ini](https://github.com/fairy-stockfish/Fairy-Stockfish/blob/master/src/variants.ini) for more examples. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
 
+### Sicilian Defense Double Step Chess
+
+```ini
+# The only pawns which are allowed to move forwards two spaces are the pawns used in the Sicilian Defense: 
+# white's e pawn and black's c pawn. 
+# Fairy-stockfish NNUE thinks the Open Sicilian is the best opening in this variant. 
+[sicilian-defense:chess]
+doubleStepRegionWhite = e2
+doubleStepRegionBlack = c7
+```
+
 ### Crowded Xiangqi
 https://yawnoc.github.io/crowded-xiangqi
 ```ini
