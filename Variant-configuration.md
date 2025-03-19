@@ -379,6 +379,7 @@ Only some of the pawns - those corresponding to a particular themed opening in v
 7. London System (d2, c7, d7)
 8. Semi-Tarrasch (c2, d2, c7, d7)
 9. Caro-Kann (d2, e2, d7)
+9. Pirc Defense (d2, e2, e7)
 
 #### King's Pawn Double Step Chess
 
@@ -477,4 +478,15 @@ doubleStepRegionBlack = c7 d7
 [carokanndoublestep:chess]
 doubleStepRegionWhite = d2 e2
 doubleStepRegionBlack = d7
+```
+
+#### Pirc Defense Double Step Chess
+
+```ini
+# Pirc Defense Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the pawns used in the Pirc Defense: 
+# white's d and e pawns and black's e pawn. 
+[pircdefensedoublestep:chess]
+doubleStepRegionWhite = d2 e2
+doubleStepRegionBlack = e7
 ```
