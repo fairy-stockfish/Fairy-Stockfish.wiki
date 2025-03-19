@@ -368,7 +368,7 @@ chess960 = true
 
 ### Openings double step chess
 
-Only some of the pawns - those corresponding to a particular themed opening in vanilla chess - can move forwards two steps. The positions in the variants that result from best play tend to look like that particular themed opening from vanilla chess. So far we have:
+Only some of the pawns - those corresponding to a particular themed opening in vanilla chess - can move forwards two steps. All the other pawns can only move forwards one step. The positions in the variants that result from best play tend to look like that particular themed opening from vanilla chess. So far we have:
 
 1. King's Pawn (e2, e7)
 2. Sicilian Defense (e2, c7)
