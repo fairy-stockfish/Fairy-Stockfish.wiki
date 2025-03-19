@@ -18,7 +18,7 @@ This is a collection of user-defined variant configurations that can be copied i
 # King's Pawn Double Step Chess
 # The only pawns which are allowed to move forwards two spaces are the king's pawns: 
 # white's e pawn and black's e pawn. 
-[siciliandefensedoublestep:chess]
+[kingspawndoublestep:chess]
 doubleStepRegionWhite = e2
 doubleStepRegionBlack = e7
 ```
