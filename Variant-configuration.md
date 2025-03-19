@@ -17,7 +17,7 @@ This is a collection of user-defined variant configurations that can be copied i
 ```ini
 # Pawn One Square Chess
 # Pawns can only move one square forwards at a time. As a result, there is no en passant either. 
-# This variant appeared in the AlphaZero paper [Assessing Game Balance with AlphaZero: Exploring Alternative Rule Sets in Chess](https://arxiv.org/abs/2009.04374)
+# This variant appeared in the AlphaZero paper 'Assessing Game Balance with AlphaZero: Exploring Alternative Rule Sets in Chess' at https://arxiv.org/abs/2009.04374
 [pawnonesquare:chess]
 doubleStep = false
 ```
