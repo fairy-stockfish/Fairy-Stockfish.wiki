@@ -519,7 +519,7 @@ doubleStepRegionBlack = c7
 #### Dutch Defense Double Step Chess
 
 ```ini
-# Franco-Benoni Double Step Chess
+# Dutch Defense Double Step Chess
 # The only pawns which are allowed to move forwards two steps are the pawns used in the Dutch Defense: 
 # white's c and d pawns and black's f pawn. 
 [dutchdefensedoublestep:chess]
