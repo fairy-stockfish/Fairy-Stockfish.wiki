@@ -374,6 +374,8 @@ Only some of the pawns - those corresponding to a particular themed opening in v
 2. Sicilian Defense (e2, c7)
 3. Reversed Sicilian (c2, e7)
 4. Symmetrical English (c2, c7)
+5. Queen's Pawn (d2, d7)
+6. Queen's Gambit (c2, d2, d7)
 
 #### King's Pawn Double Step Chess
 
@@ -417,4 +419,26 @@ doubleStepRegionBlack = e7
 [symmetricalenglishdoublestep:chess]
 doubleStepRegionWhite = c2
 doubleStepRegionBlack = c7
+```
+
+#### Queen's Pawn Double Step Chess
+
+```ini
+# Queen's Pawn Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the queen's pawns: 
+# white's d pawn and black's d pawn. 
+[queenspawndoublestep:chess]
+doubleStepRegionWhite = d2
+doubleStepRegionBlack = d7
+```
+
+#### Queen's Gambit Double Step Chess
+
+```ini
+# Queen's Gambit Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the pawns used in the Queen's Gambit: 
+# white's c and d pawns and black's d pawn. 
+[queenspawndoublestep:chess]
+doubleStepRegionWhite = c2 d2
+doubleStepRegionBlack = d7
 ```
