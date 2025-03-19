@@ -380,7 +380,7 @@ Only some of the pawns - those corresponding to a particular themed opening in v
 8. Semi-Tarrasch (c2, d2, c7, d7)
 9. Caro-Kann (d2, e2, d7)
 10. Pirc Defense (d2, e2, e7)
-11. King's Indian Defense (c2, d2, e7)
+11. King's Indian (c2, d2, e7)
 
 #### King's Pawn Double Step Chess
 
