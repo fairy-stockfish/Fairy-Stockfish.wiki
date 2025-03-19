@@ -22,39 +22,6 @@ This is a collection of user-defined variant configurations that can be copied i
 doubleStep = false
 ```
 
-### King's Pawn Double Step Chess
-
-```ini
-# King's Pawn Double Step Chess
-# The only pawns which are allowed to move forwards two steps are the king's pawns: 
-# white's e pawn and black's e pawn. 
-[kingspawndoublestep:chess]
-doubleStepRegionWhite = e2
-doubleStepRegionBlack = e7
-```
-
-### Sicilian Defense Double Step Chess
-
-```ini
-# Sicilian Defense Double Step Chess
-# The only pawns which are allowed to move forwards two steps are the pawns used in the Sicilian Defense: 
-# white's e pawn and black's c pawn. 
-[siciliandefensedoublestep:chess]
-doubleStepRegionWhite = e2
-doubleStepRegionBlack = c7
-```
-
-### Reversed Sicilian Double Step Chess
-
-```ini
-# Sicilian Defense Double Step Chess
-# The only pawns which are allowed to move forwards two steps are the pawns used in the Reversed Sicilian: 
-# white's c pawn and black's e pawn. 
-[reversedsiciliandoublestep:chess]
-doubleStepRegionWhite = c2
-doubleStepRegionBlack = e7
-```
-
 ### Crowded Xiangqi
 https://yawnoc.github.io/crowded-xiangqi
 ```ini
@@ -397,4 +364,57 @@ nFoldRule = 3
 nFoldValue = draw
 stalemateValue = loss
 chess960 = true
+```
+
+### Openings double step chess
+
+Only some of the pawns - those corresponding to a particular themed opening in vanilla chess - can move forwards two steps. The positions in the variants that result from best play tend to look like that particular themed opening from vanilla chess. So far we have:
+
+1. King's Pawn (e2, e7)
+2. Sicilian Defense (e2, c7)
+3. Reversed Sicilian (c2, e7)
+4. Symmetrical English (c2, c7)
+
+#### King's Pawn Double Step Chess
+
+```ini
+# King's Pawn Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the king's pawns: 
+# white's e pawn and black's e pawn. 
+[kingspawndoublestep:chess]
+doubleStepRegionWhite = e2
+doubleStepRegionBlack = e7
+```
+
+#### Sicilian Defense Double Step Chess
+
+```ini
+# Sicilian Defense Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the pawns used in the Sicilian Defense: 
+# white's e pawn and black's c pawn. 
+[siciliandefensedoublestep:chess]
+doubleStepRegionWhite = e2
+doubleStepRegionBlack = c7
+```
+
+#### Reversed Sicilian Double Step Chess
+
+```ini
+# Reversed Sicilian Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the pawns used in the Reversed Sicilian: 
+# white's c pawn and black's e pawn. 
+[reversedsiciliandoublestep:chess]
+doubleStepRegionWhite = c2
+doubleStepRegionBlack = e7
+```
+
+#### Symmetrical English Double Step Chess
+
+```ini
+# Symmetrical English Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the pawns used in the Symmetrical English: 
+# white's c pawn and black's c pawn. 
+[symmetricalenglishdoublestep:chess]
+doubleStepRegionWhite = c2
+doubleStepRegionBlack = c7
 ```
