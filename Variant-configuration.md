@@ -18,7 +18,7 @@ This is a collection of user-defined variant configurations that can be copied i
 # The only pawns which are allowed to move forwards two spaces are the pawns used in the Sicilian Defense: 
 # white's e pawn and black's c pawn. 
 # Fairy-stockfish NNUE thinks the Open Sicilian is the best opening in this variant. 
-[sicilian-defense:chess]
+[sicilian-defense-double-step:chess]
 doubleStepRegionWhite = e2
 doubleStepRegionBlack = c7
 ```
