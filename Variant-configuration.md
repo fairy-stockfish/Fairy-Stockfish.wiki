@@ -12,11 +12,21 @@ If you want to test your variant in a GUI, you can use https://fairyground.verce
 ## Variant configuration collection
 This is a collection of user-defined variant configurations that can be copied into a variants.ini. See the default [variants.ini](https://github.com/fairy-stockfish/Fairy-Stockfish/blob/master/src/variants.ini) for more examples. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
 
+### Pawn One Square Chess
+
+```ini
+# Pawn One Square Chess
+# Pawns can only move one square forwards at a time. As a result, there is no en passant either. 
+# This variant appeared in the AlphaZero paper [Assessing Game Balance with AlphaZero: Exploring Alternative Rule Sets in Chess](https://arxiv.org/abs/2009.04374)
+[pawnonesquare:chess]
+doubleStep = false
+```
+
 ### King's Pawn Double Step Chess
 
 ```ini
 # King's Pawn Double Step Chess
-# The only pawns which are allowed to move forwards two spaces are the king's pawns: 
+# The only pawns which are allowed to move forwards two steps are the king's pawns: 
 # white's e pawn and black's e pawn. 
 [kingspawndoublestep:chess]
 doubleStepRegionWhite = e2
@@ -27,7 +37,7 @@ doubleStepRegionBlack = e7
 
 ```ini
 # Sicilian Defense Double Step Chess
-# The only pawns which are allowed to move forwards two spaces are the pawns used in the Sicilian Defense: 
+# The only pawns which are allowed to move forwards two steps are the pawns used in the Sicilian Defense: 
 # white's e pawn and black's c pawn. 
 [siciliandefensedoublestep:chess]
 doubleStepRegionWhite = e2
