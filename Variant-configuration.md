@@ -12,15 +12,23 @@ If you want to test your variant in a GUI, you can use https://fairyground.verce
 ## Variant configuration collection
 This is a collection of user-defined variant configurations that can be copied into a variants.ini. See the default [variants.ini](https://github.com/fairy-stockfish/Fairy-Stockfish/blob/master/src/variants.ini) for more examples. **Feel free to add sections for variants you configured in order to share them with other users** (just click on edit at the top).
 
+### King's Pawn Double Step Chess
+
+```ini
+# King's Pawn Double Step Chess
+# The only pawns which are allowed to move forwards two spaces are the king's pawns: 
+# white's e pawn and black's e pawn. 
+[siciliandefensedoublestep:chess]
+doubleStepRegionWhite = e2
+doubleStepRegionBlack = e7
+```
+
 ### Sicilian Defense Double Step Chess
 
 ```ini
 # Sicilian Defense Double Step Chess
 # The only pawns which are allowed to move forwards two spaces are the pawns used in the Sicilian Defense: 
 # white's e pawn and black's c pawn. 
-# Fairy-stockfish NNUE thinks the Sicilian is the best opening in this variant by transposition: 
-# 1.e4 e6 2.Nf3 d6 3.d3 Nf6 4.Nc3 c5 in blitz time controls
-# 1.e4 e6 2.Nf3 c5 in classical time controls 
 [siciliandefensedoublestep:chess]
 doubleStepRegionWhite = e2
 doubleStepRegionBlack = c7
