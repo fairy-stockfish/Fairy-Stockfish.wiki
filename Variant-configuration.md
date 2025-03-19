@@ -454,3 +454,14 @@ doubleStepRegionBlack = d7
 doubleStepRegionWhite = d2
 doubleStepRegionBlack = c7 d7
 ```
+
+#### Semi-Tarrasch Defense Double Step Chess
+
+```ini
+# London System Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the pawns used in the Semi-Tarrasch Defense: 
+# white's c and d pawn and black's c and d pawns. 
+[semitarraschdefensedoublestep:chess]
+doubleStepRegionWhite = c2 d2
+doubleStepRegionBlack = c7 d7
+```
