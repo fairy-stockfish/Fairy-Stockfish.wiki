@@ -44,6 +44,17 @@ doubleStepRegionWhite = e2
 doubleStepRegionBlack = c7
 ```
 
+### Reversed Sicilian Double Step Chess
+
+```ini
+# Sicilian Defense Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the pawns used in the Reversed Sicilian: 
+# white's c pawn and black's e pawn. 
+[siciliandefensedoublestep:chess]
+doubleStepRegionWhite = c2
+doubleStepRegionBlack = e7
+```
+
 ### Crowded Xiangqi
 https://yawnoc.github.io/crowded-xiangqi
 ```ini
