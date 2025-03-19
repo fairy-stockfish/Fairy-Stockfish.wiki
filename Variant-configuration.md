@@ -381,7 +381,8 @@ Only some of the pawns - those corresponding to a particular themed opening in v
 9. Caro-Kann (d2, e2, d7)
 10. Pirc Defense (d2, e2, e7)
 11. King's Indian (c2, d2, e7)
-11. Franco-Benoni (c2, d2, e7)
+12. Franco-Benoni (d2, e2, c7)
+13. Dutch Defense (c2, d2, f7)
 
 #### King's Pawn Double Step Chess
 
@@ -513,4 +514,15 @@ doubleStepRegionBlack = e7
 [francobenonidoublestep:chess]
 doubleStepRegionWhite = d2 e2
 doubleStepRegionBlack = c7
+```
+
+#### Dutch Defense Double Step Chess
+
+```ini
+# Franco-Benoni Double Step Chess
+# The only pawns which are allowed to move forwards two steps are the pawns used in the Dutch Defense: 
+# white's c and d pawns and black's f pawn. 
+[dutchdefensedoublestep:chess]
+doubleStepRegionWhite = c2 d2
+doubleStepRegionBlack = f7
 ```
