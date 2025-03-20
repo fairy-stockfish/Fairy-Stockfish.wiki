@@ -377,6 +377,16 @@ tripleStepRegionWhite = *1 *2 *3 *4 *5 *6 *7 *8
 tripleStepRegionBlack = *1 *2 *3 *4 *5 *6 *7 *8
 ```
 
+### Bishop Sidestep Chess
+
+```ini
+# In addition to the usual diagonal bishop movement, bishops can also move forwards, sideways, and backwards one square as well. 
+# However, they can only capture like a bishop. 
+[bishopsidestep:chess]
+bishop = -
+customPiece1 = b:mWBcB
+```
+
 ### Openings double step chess
 
 Only some of the pawns - those corresponding to a particular themed opening in vanilla chess - can move forwards two steps. All the other pawns can only move forwards one step. The positions in the variants that result from best play tend to look like that particular themed opening from vanilla chess. So far we have:
