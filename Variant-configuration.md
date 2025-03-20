@@ -366,6 +366,17 @@ stalemateValue = loss
 chess960 = true
 ```
 
+### Super-torpedo chess
+
+```ini
+# Pawns can move two or three squares forwards anywhere on the board. 
+[supertorpedo:chess]
+doubleStepRegionWhite = *1 *2 *3 *4 *5 *6 *7 *8
+doubleStepRegionBlack = *1 *2 *3 *4 *5 *6 *7 *8
+tripleStepRegionWhite = *1 *2 *3 *4 *5 *6 *7 *8
+tripleStepRegionBlack = *1 *2 *3 *4 *5 *6 *7 *8
+```
+
 ### Openings double step chess
 
 Only some of the pawns - those corresponding to a particular themed opening in vanilla chess - can move forwards two steps. All the other pawns can only move forwards one step. The positions in the variants that result from best play tend to look like that particular themed opening from vanilla chess. So far we have:
