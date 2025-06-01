@@ -26,13 +26,16 @@
     7. If your rule adjudicates win, loss, or draw, see position.cpp -> "is_immediate_game_end(Value& result, int ply)" or "is_optional_game_end(Value& result, int ply, int countStarted)"
     8. See https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Understanding-the-code for more descriptions.
     9. Document your new setting in the comment section at the beginning on variants.ini
+    10. Do not break backwards compatibility with previous .ini files that people may have. If you are making a more flexible version of a previous configuration option, read the previous option into the new option with defaults that reflect the old behaviour.
+    11. Performance and portability are top priorities. Try to avoid excessive dependencies, or intensive computation inside main loops.
+    12. Code is indented 2 spaces for the first function level, then 4 spaces each level after that.
 5. Other functions:
     1. “movegen.cpp->generate_all” calls “movegen.cpp->generate_drops”, “movegen.cpp->generate_moves”, and “movegen.cpp->generate_pawn_moves”.
     2. “movegen.cpp->make_move_and_gating” is called by the above to encode and store the moves they generate in moveList
     3. “position.cpp->pseudo_legal” checks basic validity “position.cpp->legal” does a more extensive check, like making sure you aren’t hanging your king.
     4. “position.cpp->do_move” performs the actual change of board state, while “position.cpp->undo_move” reverses it.
 6. Testing your variant
-    1. Compile using “make”. Type “make help” to see important options.
+    1. Compile using “make”. Type “make help” to see important options. Remember that you need to run "make" from the "src" folder, the executable will be created there, and the default location for "variants.ini" is in there.
         1. “largeboards=yes” if your board is greater than 8x8. Boards greater than 10x12 are not supported.
         2. “all=yes” if your variant has a large branching factor such as “Duck Chess” or “Game of the Amazons”
         3. “debug=yes” and “optimize=no” if you’re troubleshooting
