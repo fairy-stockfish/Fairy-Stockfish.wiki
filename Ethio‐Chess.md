@@ -42,7 +42,7 @@ making it equivalent to five Knights.
 4. Queen
 
 Moves in a combined sequence:
-Bishop → Castle or Castle → Bishop in a single turn.
+Bishop → Castle or Castle → Bishop in a single turn, if the edge of the board is free or empty.
 
 5. Castle (Rook)
 
@@ -82,3 +82,7 @@ Follows the same principles as modern chess.
 Castle – Knight – Bishop – Robot – Drone – Queen – King – Drone – Robot – Bishop – Knight – Castle
 
 The White Queen must be placed on a white square.
+
++251911 44 82 69
++251941 50 53 04
+wwntgg5@gmail.com
