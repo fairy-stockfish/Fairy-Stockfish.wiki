@@ -1,7 +1,7 @@
-Fairy-Stockfish can be used on various websites online, either as the official playing and analysis engine of the site, or as a bot interacting with it. If you want to experiment with custom variants, [Fairyground](https://fairyground.vercel.app/) might be a good place to start.
+Fairy-Stockfish can be used on various websites online, either as the official playing and analysis engine of the site, or as a bot interacting with it. If you want to experiment with custom variants, [Fairyground](https://play.fairy-stockfish.org/) might be a good place to start.
 
 ## Fairyground
-[Fairyground](https://fairyground.vercel.app/) (Fairy-Stockfish playground) serves as a playground to try out Fairy-Stockfish online with custom variants, enabling game play and interactive analysis.
+[Fairyground](https://play.fairy-stockfish.org/) (Fairy-Stockfish playground) serves as a playground to try out Fairy-Stockfish online with custom variants, enabling game play and interactive analysis.
 
 ## Lichess
 [Lichess](https://lichess.org) uses Fairy-Stockfish for [play against the computer](https://lichess.org/setup/ai) in variants and for [server-side analysis](https://github.com/niklasf/fishnet). When it is online you can also play against the official Fairy-Stockfish bot on lichess https://lichess.org/@/Fairy-Stockfish, which uses the latest NNUE networks for variants. You can also [set up your own lichess bot with Fairy-Stockfish](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-lichess) if you like.

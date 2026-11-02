@@ -27,7 +27,7 @@ See the list of Fairy-Stockfish repositories at https://github.com/fairy-stockfi
 * Documentation of variant standards: https://github.com/ianfab/chess-variant-standards
 
 ### Usages of Fairy-Stockfish/pyffish/ffishjs
-* Fairy-Stockfish playground in the browser: https://github.com/ianfab/fairyground
+* Fairy-Stockfish playground in the browser: https://github.com/fairy-stockfish/fairyground
 * Minimalistic Fairy-Stockfish GUI: https://github.com/ianfab/FairyFishGUI
 * Chess variant server: https://github.com/gbtami/pychess-variants
 * Chess variant GUI: https://github.com/ml-research/liground
