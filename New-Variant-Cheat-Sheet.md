@@ -37,8 +37,7 @@
 6. Testing your variant
     1. Compile using “make”. Type “make help” to see important options. Remember that you need to run "make" from the "src" folder, the executable will be created there, and the default location for "variants.ini" is in there.
         1. “largeboards=yes” if your board is greater than 8x8. Boards greater than 10x12 are not supported.
-        2. “all=yes” if your variant has a large branching factor such as “Duck Chess” or “Game of the Amazons”
-        3. “debug=yes” and “optimize=no” if you’re troubleshooting
+        2. “debug=yes” and “optimize=no” if you’re troubleshooting
     2. You can use a GUI (see docs for your GUI if so), or run the executable directly. Useful options:
         1. “setoption name VariantPath value variants.ini”
         2. “setoption name UCI_Variant value [your_variant]”
