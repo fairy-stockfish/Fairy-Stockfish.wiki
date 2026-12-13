@@ -18,6 +18,9 @@ On [Pychess](https://www.pychess.org/) you can play various chess variants again
 ## Xichess
 [Xichess](http://www.xichess.com/) is a Xiangqi website using Fairy-Stockfish for game play and analysis.
 
+## Mistboard
+[Mistboard](https://mistboard.com/) is a Xiangqi and variants website using Fairy-Stockfish for play against the computer in Xiangqi, Duck Xiangqi and Crazyhouse Xiangqi, and for analysis in the browser.
+
 ## FICS
 To play bughouse against Fairy-Stockfish on FICS, you need to set up [Fairy-Stockfish with XBoard/Winboard zippy mode](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Setting-up-Fairy-Stockfish-on-FICS).
 
